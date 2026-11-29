@@ -20,8 +20,7 @@ jobs:
       - name: Extract project ZIP
         run: |
           set -euo pipefail
-          unzip -q TOCFLReader_iOS_project.zip
-          cd TOCFLReader_iOS_FINAL
+          unzip -q -o TOCFLReader_iOS_project.zip -x ".github/*"
           test -f project.yml
           test -f TOCFLReader/LessonsData.swift
           test -f TOCFLReader/TOCFLReaderApp.swift
@@ -30,11 +29,9 @@ jobs:
         run: brew install xcodegen
 
       - name: Generate Xcode project
-        working-directory: TOCFLReader_iOS_FINAL
         run: xcodegen generate --spec project.yml
 
       - name: Build iOS app
-        working-directory: TOCFLReader_iOS_FINAL
         run: |
           set -euo pipefail
           xcodebuild \
@@ -47,7 +44,6 @@ jobs:
             CODE_SIGNING_ALLOWED=NO
 
       - name: Package IPA
-        working-directory: TOCFLReader_iOS_FINAL
         run: |
           set -euo pipefail
           APP="build/Build/Products/Release-iphoneos/TOCFLReader.app"
@@ -62,6 +58,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: TOCFLReader-unsigned-IPA
-          path: TOCFLReader_iOS_FINAL/TOCFLReader-unsigned.ipa
+          path: TOCFLReader-unsigned.ipa
           if-no-files-found: error
           retention-days: 14
