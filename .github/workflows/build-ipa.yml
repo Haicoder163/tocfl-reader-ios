@@ -1,0 +1,67 @@
+
+name: Build TOCFL Reader IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Extract project ZIP
+        run: |
+          set -euo pipefail
+          unzip -q TOCFLReader_iOS_project.zip
+          cd TOCFLReader_iOS_FINAL
+          test -f project.yml
+          test -f TOCFLReader/LessonsData.swift
+          test -f TOCFLReader/TOCFLReaderApp.swift
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        working-directory: TOCFLReader_iOS_FINAL
+        run: xcodegen generate --spec project.yml
+
+      - name: Build iOS app
+        working-directory: TOCFLReader_iOS_FINAL
+        run: |
+          set -euo pipefail
+          xcodebuild \
+            -project TOCFLReader.xcodeproj \
+            -scheme TOCFLReader \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Package IPA
+        working-directory: TOCFLReader_iOS_FINAL
+        run: |
+          set -euo pipefail
+          APP="build/Build/Products/Release-iphoneos/TOCFLReader.app"
+          test -d "$APP"
+          mkdir -p Payload
+          cp -R "$APP" Payload/
+          zip -qry TOCFLReader-unsigned.ipa Payload
+          test -s TOCFLReader-unsigned.ipa
+          unzip -t TOCFLReader-unsigned.ipa
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: TOCFLReader-unsigned-IPA
+          path: TOCFLReader_iOS_FINAL/TOCFLReader-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 14
