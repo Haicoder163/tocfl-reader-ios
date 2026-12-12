@@ -11,6 +11,27 @@ private enum ThemePalette {
     }
 }
 
+struct StudyBackdrop: View {
+    var body: some View {
+        ZStack(alignment: .topTrailing) {
+            Color(uiColor: .systemGroupedBackground)
+            Circle()
+                .fill(Color.accentColor.opacity(0.07))
+                .frame(width: 250, height: 250)
+                .blur(radius: 45)
+                .offset(x: 100, y: -110)
+            Circle()
+                .fill(Color(red: 0.18, green: 0.57, blue: 0.49).opacity(0.045))
+                .frame(width: 210, height: 210)
+                .blur(radius: 40)
+                .offset(x: -150, y: 250)
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .ignoresSafeArea()
+        .accessibilityHidden(true)
+    }
+}
+
 private enum MainTab: Hashable {
     case home, lessons, review, notebook, tutor, settings
 }
@@ -99,7 +120,7 @@ struct HomeDashboardView: View {
                 .padding(.top, 12)
                 .padding(.bottom, 28)
             }
-            .background(Color(uiColor: .systemGroupedBackground))
+            .background(StudyBackdrop())
             .navigationTitle("TOCFL Reader")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -453,7 +474,7 @@ struct ReviewHubView: View {
                 }
                 .padding(16)
             }
-            .background(Color(uiColor: .systemGroupedBackground))
+            .background(StudyBackdrop())
             .navigationTitle("Ôn tập")
         }
         .onAppear { resetPractice() }

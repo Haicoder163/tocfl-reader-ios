@@ -95,9 +95,20 @@ final class LessonStore: ObservableObject {
     @Published private(set) var reviewRecords: [ReviewRecord] = []
     @Published private(set) var grammarMistakes: [GrammarMistake] = []
     @Published private(set) var dailyActivity: [String: Int] = [:]
+    private(set) var allVocabulary: [Phrase] = []
+    private(set) var allExamples: [Phrase] = []
     @Published var dailyGoal: Int = 10 {
         didSet { UserDefaults.standard.set(dailyGoal, forKey: dailyGoalKey) }
     }
+
+    private let dayKeyFormatter: DateFormatter = {
+        let formatter = DateFormatter()
+        formatter.calendar = Calendar(identifier: .gregorian)
+        formatter.locale = Locale(identifier: "en_US_POSIX")
+        formatter.timeZone = .current
+        formatter.dateFormat = "yyyy-MM-dd"
+        return formatter
+    }()
 
     private let reviewRecordsKey = "tocfl.reviewRecords.v1"
     private let grammarMistakesKey = "tocfl.grammarMistakes.v1"
@@ -156,6 +167,9 @@ final class LessonStore: ObservableObject {
                 return
             }
             lessons = (book1 + book2)
+            var seenVocabulary = Set<String>()
+            allVocabulary = lessons.flatMap(\.vocabulary).filter { seenVocabulary.insert($0.id).inserted }
+            allExamples = lessons.flatMap(\.examples)
             loadingError = nil
         } catch {
             loadingError = "Không đọc được cấu trúc dữ liệu bài học: \(error.localizedDescription)"
@@ -185,15 +199,6 @@ final class LessonStore: ObservableObject {
 
     func saveSelfCheck(_ values: Set<Int>, for lessonID: Int) {
         UserDefaults.standard.set(Array(values).sorted(), forKey: "tocfl.selfCheck.\(lessonID)")
-    }
-
-    var allVocabulary: [Phrase] {
-        var seen = Set<String>()
-        return lessons.flatMap(\.vocabulary).filter { seen.insert($0.id).inserted }
-    }
-
-    var allExamples: [Phrase] {
-        lessons.flatMap(\.examples)
     }
 
     func isSaved(_ phrase: Phrase) -> Bool {
@@ -264,12 +269,8 @@ final class LessonStore: ObservableObject {
     }
 
     private var todayKey: String {
-        let f = DateFormatter()
-        f.calendar = Calendar(identifier: .gregorian)
-        f.locale = Locale(identifier: "en_US_POSIX")
-        f.timeZone = .current
-        f.dateFormat = "yyyy-MM-dd"
-        return f.string(from: Date())
+        dayKeyFormatter.timeZone = .current
+        return dayKeyFormatter.string(from: Date())
     }
 
     var todayActivityCount: Int { dailyActivity[todayKey] ?? 0 }

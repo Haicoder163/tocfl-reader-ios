@@ -171,7 +171,7 @@ struct LessonListeningView: View {
                 }
                 .padding(16)
             }
-            .background(Color(uiColor: .systemGroupedBackground))
+            .background(StudyBackdrop())
             .navigationTitle("Nghe theo bài")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .navigationBarTrailing) { Button("Đóng") { speech.stop(); dismiss() } } }
@@ -269,7 +269,7 @@ struct ListeningLabView: View {
                 }
                 .padding(16)
             }
-            .background(Color(uiColor: .systemGroupedBackground))
+            .background(StudyBackdrop())
             .navigationTitle("Listening Lab")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -367,6 +367,7 @@ struct ListeningLabView: View {
         .padding(16)
         .frame(maxWidth: .infinity)
         .background(Color(uiColor: .secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 18))
+        .animation(.spring(response: 0.32, dampingFraction: 0.82), value: answered)
     }
 
     private var rateLabel: String { String(format: "%.2fx", Double(rate / AVSpeechUtteranceDefaultSpeechRate)) }
@@ -383,8 +384,10 @@ struct ListeningLabView: View {
                 let isCorrect = option.id == line.id
                 Button {
                     guard !answered else { return }
-                    selectedOption = option.id
-                    answered = true
+                    withAnimation(.spring(response: 0.32, dampingFraction: 0.8)) {
+                        selectedOption = option.id
+                        answered = true
+                    }
                     attemptCount += 1
                     if isCorrect { correctCount += 1 }
                     else if !mistakeIDs.contains(line.id) { mistakeIDs.append(line.id); UserDefaults.standard.set(mistakeIDs, forKey: "tocfl.listening.mistakes.v1") }
@@ -408,6 +411,7 @@ struct ListeningLabView: View {
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .background(optionBackground(isSelected: isSelected, isCorrect: isCorrect), in: RoundedRectangle(cornerRadius: 12))
                     .overlay(RoundedRectangle(cornerRadius: 12).stroke(Color(uiColor: .separator).opacity(0.25)))
+                    .contentShape(RoundedRectangle(cornerRadius: 12))
                 }
                 .buttonStyle(.plain)
                 .disabled(answered)
@@ -417,10 +421,12 @@ struct ListeningLabView: View {
                     .font(.subheadline.bold())
                     .foregroundStyle(selectedOption == line.id ? .green : .orange)
                     .padding(.top, 4)
+                    .transition(.opacity.combined(with: .move(edge: .top)))
             }
         }
         .padding(16)
         .background(Color(uiColor: .secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 18))
+        .animation(.spring(response: 0.32, dampingFraction: 0.82), value: answered)
     }
 
     private func optionBackground(isSelected: Bool, isCorrect: Bool) -> Color {

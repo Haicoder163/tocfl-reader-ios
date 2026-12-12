@@ -153,7 +153,7 @@ private struct A2TrainingView: View {
                 Text("Ngân hàng bổ sung gồm 15 câu Listening và 16 câu Reading do ứng dụng biên soạn theo các dạng bài Band A công bố bởi SC-TOP. Audio dùng TTS; phần giải thích bằng tiếng Việt. Đây không phải câu hỏi gốc hoặc ngân hàng CAT đã hiệu chuẩn.")
                     .font(.caption).foregroundStyle(.secondary)
             }.padding(16)
-        }.background(Color(uiColor: .systemGroupedBackground))
+        }.background(StudyBackdrop())
     }
 
     private func examView(_ section: CATSection) -> some View {
@@ -210,11 +210,13 @@ private struct A2TrainingView: View {
                         ForEach(question.options.indices, id: \.self) { option in
                             Button {
                                 guard selectedAnswer == nil else { return }
-                                selectedAnswer = option
-                                answeredCount += 1
-                                let isCorrect = option == question.answer
-                                if isCorrect { correct += 1; ability = min(5, ability + 1) }
-                                else { ability = max(1, ability - 1) }
+                                withAnimation(.spring(response: 0.32, dampingFraction: 0.8)) {
+                                    selectedAnswer = option
+                                    answeredCount += 1
+                                    let isCorrect = option == question.answer
+                                    if isCorrect { correct += 1; ability = min(5, ability + 1) }
+                                    else { ability = max(1, ability - 1) }
+                                }
                                 if selectedMode == .exam {
                                     // Exam mode records the answer without revealing correctness.
                                 }
@@ -237,6 +239,7 @@ private struct A2TrainingView: View {
                                 .padding(13).frame(maxWidth: .infinity, alignment: .leading)
                                 .background(optionBackground(option, question), in: RoundedRectangle(cornerRadius: 13))
                                 .overlay(RoundedRectangle(cornerRadius: 13).stroke(selectedAnswer == option ? Color.accentColor : Color.clear, lineWidth: 1.5))
+                                .contentShape(RoundedRectangle(cornerRadius: 13))
                             }.buttonStyle(.plain).disabled(selectedAnswer != nil)
                         }
                         if selectedMode == .practice, let choice = selectedAnswer {
@@ -248,9 +251,11 @@ private struct A2TrainingView: View {
                             }
                             .padding(13).frame(maxWidth: .infinity, alignment: .leading)
                             .background(Color(uiColor: .secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 12))
+                            .transition(.opacity.combined(with: .move(edge: .top)))
                         } else if selectedMode == .exam, selectedAnswer != nil {
                             Label("Đã ghi nhận câu trả lời", systemImage: "checkmark.circle")
                                 .font(.subheadline).foregroundStyle(.secondary)
+                                .transition(.opacity.combined(with: .move(edge: .top)))
                         }
                     }.padding(.vertical, 8)
                 }
@@ -268,7 +273,7 @@ private struct A2TrainingView: View {
             }
         }
         .padding(16)
-        .background(Color(uiColor: .systemGroupedBackground))
+        .background(StudyBackdrop())
     }
 
     private func optionBackground(_ option: Int, _ question: CATQuestion) -> Color {

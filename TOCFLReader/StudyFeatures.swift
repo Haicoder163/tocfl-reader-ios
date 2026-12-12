@@ -84,7 +84,7 @@ struct PracticeView: View {
                 }
                 .padding(16)
             }
-            .background(Color(uiColor: .systemGroupedBackground))
+            .background(StudyBackdrop())
             .navigationTitle("Luyện tập")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -117,7 +117,9 @@ struct PracticeView: View {
                 ForEach(options) { option in
                     Button {
                         guard selectedID == nil else { return }
-                        selectedID = option.id
+                        withAnimation(.spring(response: 0.32, dampingFraction: 0.78)) {
+                            selectedID = option.id
+                        }
                         store.recordQuiz(correct: option.id == phrase.id)
                     } label: {
                         HStack {
@@ -132,6 +134,7 @@ struct PracticeView: View {
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .background(Color(uiColor: .tertiarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 12))
                         .overlay(RoundedRectangle(cornerRadius: 12).stroke(selectedID == option.id ? (option.id == phrase.id ? Color.green : Color.red).opacity(0.55) : Color.clear, lineWidth: 1.5))
+                        .contentShape(RoundedRectangle(cornerRadius: 12))
                     }
                     .buttonStyle(.plain)
                     .disabled(selectedID != nil)
@@ -147,6 +150,7 @@ struct PracticeView: View {
                     .padding(12)
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .background(Color(uiColor: .tertiarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 12))
+                    .transition(.opacity.combined(with: .move(edge: .top)))
                     Button(action: prepareQuestion) {
                         Label("Câu tiếp theo", systemImage: "arrow.right.circle.fill")
                             .frame(maxWidth: .infinity).padding(.vertical, 3)
@@ -160,6 +164,7 @@ struct PracticeView: View {
         }
         .padding(16)
         .background(Color(uiColor: .secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 18))
+        .animation(.spring(response: 0.32, dampingFraction: 0.82), value: selectedID)
     }
 
     private var translationPractice: some View {
@@ -182,6 +187,7 @@ struct PracticeView: View {
                     Label(translationWasCorrect ? "Khớp đáp án mẫu!" : "Đối chiếu đáp án mẫu", systemImage: translationWasCorrect ? "checkmark.circle.fill" : "lightbulb.fill")
                         .font(.subheadline.bold())
                         .foregroundStyle(translationWasCorrect ? .green : .orange)
+                        .transition(.opacity.combined(with: .move(edge: .top)))
                     Text(phrase.zh).font(.title3.bold())
                     Text(phrase.py).font(.subheadline).foregroundStyle(.secondary)
                     Text("Lưu ý: Có thể có cách diễn đạt khác đúng; hãy so sánh với câu mẫu thay vì chỉ dựa vào khớp ký tự.")
@@ -194,9 +200,12 @@ struct PracticeView: View {
                 } else {
                     Button {
                         let typed = translationInput.trimmingCharacters(in: .whitespacesAndNewlines)
-                        translationWasCorrect = typed == phrase.zh
-                        store.recordQuiz(correct: translationWasCorrect)
-                        showTranslationAnswer = true
+                        let isCorrect = typed == phrase.zh
+                        withAnimation(.spring(response: 0.32, dampingFraction: 0.82)) {
+                            translationWasCorrect = isCorrect
+                            showTranslationAnswer = true
+                        }
+                        store.recordQuiz(correct: isCorrect)
                     } label: {
                         Label("Kiểm tra đáp án", systemImage: "checkmark.circle")
                             .frame(maxWidth: .infinity).padding(.vertical, 3)
@@ -211,6 +220,7 @@ struct PracticeView: View {
         }
         .padding(16)
         .background(Color(uiColor: .secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 18))
+        .animation(.spring(response: 0.32, dampingFraction: 0.82), value: showTranslationAnswer)
     }
 
     private func prepareQuestion() {
