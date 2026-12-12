@@ -1,9 +1,11 @@
 import SwiftUI
+import PDFKit
+import WebKit
 
-/// Official SC-TOP public practice resources. Links open the original publisher's files/pages;
-/// the app does not re-host or modify copyrighted test PDFs/audio.
+/// Official SC-TOP resources are displayed in-app; the app does not re-host or modify them.
 struct OfficialTOCFLResourcesView: View {
     @Environment(\.dismiss) private var dismiss
+    @State private var selectedResource: ResourceLink?
 
     private let resources: [ResourceGroup] = [
         ResourceGroup(
@@ -76,7 +78,7 @@ struct OfficialTOCFLResourcesView: View {
                     VStack(alignment: .leading, spacing: 7) {
                         Label("Nguồn chính thức SC-TOP", systemImage: "checkmark.seal.fill")
                             .font(.headline).foregroundStyle(.green)
-                        Text("Đây là các liên kết trực tiếp đến đề Band A tập 3–5, audio và đáp án từ máy chủ SC-TOP; ứng dụng không tự sửa nội dung gốc.")
+                        Text("Tài liệu và audio mở ngay trong ứng dụng, lấy trực tiếp từ máy chủ SC-TOP; ứng dụng không lưu trữ hoặc sửa nội dung gốc.")
                             .font(.footnote).foregroundStyle(.secondary)
                     }
                     .padding(.vertical, 4)
@@ -84,7 +86,9 @@ struct OfficialTOCFLResourcesView: View {
                 ForEach(resources) { group in
                     Section {
                         ForEach(group.items) { item in
-                            Link(destination: URL(string: item.url)!) {
+                            Button {
+                                selectedResource = item
+                            } label: {
                                 HStack(spacing: 12) {
                                     Image(systemName: item.symbol)
                                         .font(.title3).foregroundStyle(Color.accentColor)
@@ -94,11 +98,12 @@ struct OfficialTOCFLResourcesView: View {
                                         Text(item.detail).font(.caption).foregroundStyle(.secondary)
                                     }
                                     Spacer(minLength: 4)
-                                    Image(systemName: "arrow.up.right.square")
+                                    Image(systemName: "chevron.right")
                                         .font(.caption).foregroundStyle(.secondary)
                                 }
                                 .padding(.vertical, 4)
                             }
+                            .buttonStyle(.plain)
                         }
                     } header: {
                         VStack(alignment: .leading, spacing: 3) {
@@ -114,6 +119,9 @@ struct OfficialTOCFLResourcesView: View {
             }
             .navigationTitle("SC-TOP 官方題庫")
             .navigationBarTitleDisplayMode(.inline)
+            .sheet(item: $selectedResource) { resource in
+                OfficialResourceViewer(resource: resource)
+            }
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {
                     Button("關閉") { dismiss() }
@@ -136,4 +144,238 @@ private struct ResourceLink: Identifiable {
     let detail: String
     let symbol: String
     let url: String
+}
+
+private struct OfficialResourceViewer: View {
+    let resource: ResourceLink
+    @Environment(\.dismiss) private var dismiss
+    @State private var document: PDFDocument?
+    @State private var loadError: String?
+    @State private var webError: String?
+    @State private var downloadedArchive: URL?
+    @State private var isDownloadingArchive = false
+    @State private var retryCount = 0
+
+    private var resourceURL: URL? { URL(string: resource.url) }
+    private var isPDF: Bool { resourceURL?.pathExtension.lowercased() == "pdf" }
+    private var isArchive: Bool { resourceURL?.pathExtension.lowercased() == "rar" }
+
+    var body: some View {
+        NavigationStack {
+            Group {
+                if let url = resourceURL {
+                    if isPDF {
+                        pdfContent
+                    } else if isArchive {
+                        archiveContent(url: url)
+                    } else if let webError {
+                        VStack(spacing: 12) {
+                            Image(systemName: "wifi.exclamationmark").font(.largeTitle)
+                            Text("Không tải được nội dung").font(.headline)
+                            Text(webError).font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center)
+                            Button("Thử lại") {
+                                self.webError = nil
+                                retryCount += 1
+                            }
+                        }
+                        .padding()
+                        .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    } else {
+                        OfficialWebView(url: url, loadError: $webError)
+                            .id(retryCount)
+                    }
+                } else {
+                    VStack(spacing: 10) {
+                        Image(systemName: "link").font(.largeTitle)
+                        Text("Đường dẫn không hợp lệ").font(.headline)
+                        Text(resource.title).font(.footnote).foregroundStyle(.secondary)
+                    }
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+                }
+            }
+            .navigationTitle(resource.title)
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Đóng") { dismiss() }
+                }
+            }
+            .task(id: retryCount) {
+                guard isPDF, let url = resourceURL else { return }
+                await loadPDF(from: url)
+            }
+        }
+    }
+
+    @ViewBuilder
+    private var pdfContent: some View {
+        if let document {
+            OfficialPDFView(document: document)
+        } else if let loadError {
+            VStack(spacing: 12) {
+                Image(systemName: "doc.questionmark").font(.largeTitle)
+                Text("Không mở được tài liệu").font(.headline)
+                Text(loadError).font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center)
+                Button("Thử lại") {
+                    self.loadError = nil
+                    retryCount += 1
+                }
+            }
+            .padding()
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+        } else {
+            ProgressView("Đang tải PDF…")
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+        }
+    }
+
+    @MainActor
+    private func loadPDF(from url: URL) async {
+        document = nil
+        loadError = nil
+        do {
+            let (data, response) = try await URLSession.shared.data(from: url)
+            if let response = response as? HTTPURLResponse,
+               !(200...299).contains(response.statusCode) {
+                throw URLError(.badServerResponse)
+            }
+            guard let pdf = PDFDocument(data: data) else {
+                throw URLError(.cannotDecodeContentData)
+            }
+            document = pdf
+        } catch is CancellationError {
+            return
+        } catch {
+            loadError = error.localizedDescription
+        }
+    }
+
+    @ViewBuilder
+    private func archiveContent(url: URL) -> some View {
+        VStack(spacing: 16) {
+            Image(systemName: "archivebox").font(.system(size: 48)).foregroundStyle(.tint)
+            Text("Gói audio chính thức").font(.headline)
+            Text("Tải tệp vào ứng dụng trước, sau đó dùng nút chia sẻ để lưu vào Tệp hoặc mở bằng ứng dụng giải nén.")
+                .font(.subheadline).foregroundStyle(.secondary).multilineTextAlignment(.center)
+            if let downloadedArchive {
+                ShareLink(item: downloadedArchive) {
+                    Label("Lưu hoặc chia sẻ tệp audio", systemImage: "square.and.arrow.up")
+                }
+                .buttonStyle(.borderedProminent)
+            } else if isDownloadingArchive {
+                ProgressView("Đang tải gói audio…")
+            } else {
+                Button {
+                    Task { await downloadArchive(from: url) }
+                } label: {
+                    Label("Tải gói audio", systemImage: "arrow.down.circle")
+                }
+                .buttonStyle(.borderedProminent)
+            }
+            if let loadError {
+                Text(loadError).font(.footnote).foregroundStyle(.red).multilineTextAlignment(.center)
+            }
+        }
+        .padding(24)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+    }
+
+    @MainActor
+    private func downloadArchive(from url: URL) async {
+        isDownloadingArchive = true
+        loadError = nil
+        defer { isDownloadingArchive = false }
+        do {
+            let (temporaryURL, response) = try await URLSession.shared.download(from: url)
+            if let response = response as? HTTPURLResponse,
+               !(200...299).contains(response.statusCode) {
+                throw URLError(.badServerResponse)
+            }
+            guard let cachesURL = FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask).first else {
+                throw URLError(.fileDoesNotExist)
+            }
+            let destination = cachesURL.appendingPathComponent(url.lastPathComponent)
+            if FileManager.default.fileExists(atPath: destination.path) {
+                try FileManager.default.removeItem(at: destination)
+            }
+            try FileManager.default.copyItem(at: temporaryURL, to: destination)
+            downloadedArchive = destination
+        } catch is CancellationError {
+            return
+        } catch {
+            loadError = error.localizedDescription
+        }
+    }
+}
+
+private struct OfficialPDFView: UIViewRepresentable {
+    let document: PDFDocument
+
+    func makeUIView(context: Context) -> PDFView {
+        let view = PDFView()
+        view.autoScales = true
+        view.displayMode = .singlePageContinuous
+        view.displayDirection = .vertical
+        view.document = document
+        return view
+    }
+
+    func updateUIView(_ uiView: PDFView, context: Context) {
+        if uiView.document !== document {
+            uiView.document = document
+        }
+    }
+}
+
+private struct OfficialWebView: UIViewRepresentable {
+    let url: URL
+    @Binding var loadError: String?
+
+    func makeUIView(context: Context) -> WKWebView {
+        let view = WKWebView()
+        view.navigationDelegate = context.coordinator
+        view.load(URLRequest(url: url))
+        return view
+    }
+
+    func updateUIView(_ uiView: WKWebView, context: Context) {}
+
+    func makeCoordinator() -> Coordinator {
+        Coordinator(loadError: $loadError)
+    }
+
+    final class Coordinator: NSObject, WKNavigationDelegate {
+        @Binding private var loadError: String?
+
+        init(loadError: Binding<String?>) {
+            _loadError = loadError
+        }
+
+        func webView(_ webView: WKWebView, didStartProvisionalNavigation navigation: WKNavigation!) {
+            loadError = nil
+        }
+
+        func webView(_ webView: WKWebView, didFailProvisionalNavigation navigation: WKNavigation!, withError error: Error) {
+            guard (error as NSError).code != NSURLErrorCancelled else { return }
+            loadError = error.localizedDescription
+        }
+
+        func webView(_ webView: WKWebView, didFail navigation: WKNavigation!, withError error: Error) {
+            guard (error as NSError).code != NSURLErrorCancelled else { return }
+            loadError = error.localizedDescription
+        }
+
+        func webView(
+            _ webView: WKWebView,
+            decidePolicyFor navigationAction: WKNavigationAction,
+            decisionHandler: @escaping (WKNavigationActionPolicy) -> Void
+        ) {
+            if navigationAction.targetFrame == nil {
+                webView.load(navigationAction.request)
+                decisionHandler(.cancel)
+            } else {
+                decisionHandler(.allow)
+            }
+        }
+    }
 }

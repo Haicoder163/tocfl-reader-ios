@@ -29,6 +29,24 @@ private enum CATMockDocument: String, Identifiable {
     }
 }
 
+private func catMockResourceURL(
+    named name: String,
+    fileExtension: String,
+    set: CATMockSet
+) -> URL? {
+    let subdirectory = "CATResources/\(set.folder)"
+    if let url = Bundle.main.url(forResource: name, withExtension: fileExtension, subdirectory: subdirectory) {
+        return url
+    }
+
+    guard let resourceURL = Bundle.main.resourceURL else { return nil }
+    let fallbackURL = resourceURL
+        .appendingPathComponent("CATResources", isDirectory: true)
+        .appendingPathComponent(set.folder, isDirectory: true)
+        .appendingPathComponent("\(name).\(fileExtension)")
+    return FileManager.default.fileExists(atPath: fallbackURL.path) ? fallbackURL : nil
+}
+
 struct CATOfficialMockTestsView: View {
     @State private var selectedSet: CATMockSet?
 
@@ -174,14 +192,17 @@ private struct CATPDFDocumentView: View {
     var body: some View {
         NavigationStack {
             Group {
-                if let url = Bundle.main.url(forResource: document.rawValue, withExtension: "pdf", subdirectory: "CATResources/\(set.folder)") {
-                    CATPDFKitView(url: url)
+                if let url = catMockResourceURL(named: document.rawValue, fileExtension: "pdf", set: set),
+                   let pdf = PDFDocument(url: url) {
+                    CATPDFKitView(url: url, document: pdf)
                 } else {
                     VStack(spacing: 10) {
                         Image(systemName: "doc.questionmark").font(.largeTitle)
-                        Text("Không tìm thấy PDF").font(.headline)
-                        Text("Tệp \(document.rawValue).pdf chưa được đóng gói đúng.").font(.footnote).foregroundStyle(.secondary)
+                        Text("Không mở được PDF").font(.headline)
+                        Text("Tệp \(document.rawValue).pdf của bộ đề \(set.number) bị thiếu hoặc không hợp lệ trong ứng dụng.")
+                            .font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center)
                     }
+                    .padding()
                 }
             }
             .navigationTitle(document.title)
@@ -193,17 +214,19 @@ private struct CATPDFDocumentView: View {
 
 private struct CATPDFKitView: UIViewRepresentable {
     let url: URL
+    let document: PDFDocument
+
     func makeUIView(context: Context) -> PDFView {
         let view = PDFView()
         view.autoScales = true
         view.displayMode = .singlePageContinuous
         view.displayDirection = .vertical
         view.usePageViewController(true, withViewOptions: nil)
-        view.document = PDFDocument(url: url)
+        view.document = document
         return view
     }
     func updateUIView(_ uiView: PDFView, context: Context) {
-        if uiView.document?.documentURL != url { uiView.document = PDFDocument(url: url) }
+        if uiView.document?.documentURL != url { uiView.document = document }
     }
 }
 
@@ -214,6 +237,7 @@ private final class CATMockAudioPlayer: ObservableObject {
     @Published var showPlayer = false
     @Published var duration: TimeInterval = 0
     @Published var currentTime: TimeInterval = 0
+    @Published var loadError: String?
     private var player: AVAudioPlayer?
     private var timer: Timer?
     var currentSet = 0
@@ -221,10 +245,27 @@ private final class CATMockAudioPlayer: ObservableObject {
     func load(set: CATMockSet, track: Int, autoplay: Bool = false) {
         currentSet = set.number
         currentTrack = min(56, max(1, track))
-        guard let url = Bundle.main.url(forResource: String(format: "audio_%03d", currentTrack), withExtension: "mp3", subdirectory: "CATResources/\(set.folder)"),
-              let next = try? AVAudioPlayer(contentsOf: url) else {
-            player = nil; isPlaying = false; return
+        let filename = String(format: "audio_%03d", currentTrack)
+        guard let url = catMockResourceURL(named: filename, fileExtension: "mp3", set: set) else {
+            player = nil
+            isPlaying = false
+            duration = 0
+            currentTime = 0
+            loadError = "Không tìm thấy \(filename).mp3 trong bộ đề \(set.number)."
+            return
         }
+        let next: AVAudioPlayer
+        do {
+            next = try AVAudioPlayer(contentsOf: url)
+        } catch {
+            player = nil
+            isPlaying = false
+            duration = 0
+            currentTime = 0
+            loadError = "Không phát được audio: \(error.localizedDescription)"
+            return
+        }
+        loadError = nil
         player = next
         player?.prepareToPlay()
         duration = player?.duration ?? 0
@@ -269,6 +310,9 @@ private struct CATMockAudioView: View {
                 VStack(spacing: 10) {
                     Image(systemName: "headphones.circle.fill").font(.system(size: 58)).foregroundStyle(.tint)
                     Text("Audio Track \(player.currentTrack) / 56").font(.title3.bold())
+                    if let loadError = player.loadError {
+                        Text(loadError).font(.footnote).foregroundStyle(.red).multilineTextAlignment(.center)
+                    }
                     Slider(value: Binding(get: { player.currentTime }, set: { player.seek($0) }), in: 0...max(1, player.duration))
                     HStack {
                         Text(time(player.currentTime))
