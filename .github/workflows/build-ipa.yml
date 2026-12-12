@@ -1,29 +1,23 @@
-
-name: Build TOCFL Reader IPA
+name: Build unsigned IPA
 
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, master]
 
 permissions:
   contents: read
+  actions: write
 
 jobs:
   build:
     runs-on: macos-15
-
     steps:
-      - name: Checkout repository
+      - name: Checkout source
         uses: actions/checkout@v4
 
-      - name: Extract project ZIP
-        run: |
-          set -euo pipefail
-          unzip -q -o TOCFLReader_iOS_project.zip -x ".github/*"
-          test -f project.yml
-          test -f TOCFLReader/LessonsData.swift
-          test -f TOCFLReader/TOCFLReaderApp.swift
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
 
       - name: Install XcodeGen
         run: brew install xcodegen
@@ -31,7 +25,7 @@ jobs:
       - name: Generate Xcode project
         run: xcodegen generate --spec project.yml
 
-      - name: Build iOS app
+      - name: Build for iPhone (unsigned)
         run: |
           set -euo pipefail
           xcodebuild \
@@ -43,18 +37,46 @@ jobs:
             -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO
 
-      - name: Package IPA
+      - name: Verify Xcode-compiled app icon
         run: |
           set -euo pipefail
-          APP="build/Build/Products/Release-iphoneos/TOCFLReader.app"
-          test -d "$APP"
+          APP_PATH="build/Build/Products/Release-iphoneos/TOCFLReader.app"
+          test -s "$APP_PATH/Assets.car"
+          test -s "$APP_PATH/Info.plist"
+          python3 - "$APP_PATH/Info.plist" <<'PYICON'
+          import plistlib, sys
+          with open(sys.argv[1], "rb") as f:
+              p = plistlib.load(f)
+          assert p.get("CFBundleIconName") == "AppIcon", p.get("CFBundleIconName")
+          icons = p.get("CFBundleIcons", {}).get("CFBundlePrimaryIcon", {})
+          assert icons.get("CFBundleIconName") == "AppIcon", icons
+          print("Xcode-generated primary icon metadata verified")
+          PYICON
+          echo "Assets.car and Xcode-generated icon metadata verified."
+
+      - name: Package unsigned IPA
+        run: |
+          set -euo pipefail
+          APP_PATH="build/Build/Products/Release-iphoneos/TOCFLReader.app"
+          echo "Checking built app: $APP_PATH"
+          test -d "$APP_PATH"
           mkdir -p Payload
-          cp -R "$APP" Payload/
-          zip -qry TOCFLReader-unsigned.ipa Payload
+          cp -R "$APP_PATH" Payload/
+          /usr/bin/zip -qry TOCFLReader-unsigned.ipa Payload
           test -s TOCFLReader-unsigned.ipa
           unzip -t TOCFLReader-unsigned.ipa
+          unzip -p TOCFLReader-unsigned.ipa Payload/TOCFLReader.app/Info.plist > /tmp/ipa-Info.plist
+          python3 - <<'PYIPA'
+          import plistlib
+          with open("/tmp/ipa-Info.plist", "rb") as f:
+              p = plistlib.load(f)
+          assert p.get("CFBundleIconName") == "AppIcon"
+          assert p.get("CFBundleIcons", {}).get("CFBundlePrimaryIcon", {}).get("CFBundleIconName") == "AppIcon"
+          print("Packaged IPA primary icon metadata verified")
+          PYIPA
+          unzip -l TOCFLReader-unsigned.ipa | head -30
 
-      - name: Upload IPA
+      - name: Upload IPA artifact
         uses: actions/upload-artifact@v4
         with:
           name: TOCFLReader-unsigned-IPA

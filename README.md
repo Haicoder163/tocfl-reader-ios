@@ -1,4 +1,4 @@
-# TOCFL Reader iOS — v5
+# TOCFL Reader iOS — Build 21
 
 Ứng dụng đọc và ôn tập tiếng Trung Phồn thể, chạy offline trên iPhone.
 
@@ -177,3 +177,76 @@ Audio source and redistribution decisions are documented in [`source-data/OPEN_A
 Build number: **17**. The Home dashboard has been refreshed with a Taiwan-inspired hero panel, a prominent continue-learning action, quick links to existing Lessons/Review/Notebook areas, a circular 30-lesson progress indicator, daily goal progress, and due-review cards. Existing tabs, routes, app data keys, study features, AppIcon, project identity, and workflow path are retained. The ZIP remains named `TOCFLReader_iOS_project.zip`.
 
 Validation in this environment covers Swift syntax parsing, JSON/asset catalog integrity, lesson count, AppIcon hash preservation, and ZIP integrity. A full iOS SDK build and device runtime test must still be confirmed through GitHub Actions and the iPhone.
+
+
+## Build 20 — CAT Reliability & Listening Review
+
+- CAT Listening audio has one playback owner per question; question identity forces a clean player lifecycle and prevents duplicate initial playback.
+- Listening answer countdown pauses while synthesized speech is playing, so the response window does not consume the audio playback itself.
+- CAT results distinguish answered questions from skipped/timed-out questions; the denominator no longer incorrectly includes unanswered items.
+- Listening Lab uses a shuffled question deck and avoids repeating an item until the deck is exhausted.
+- Incorrect and timed-out Listening Lab items are persisted locally and can be opened again from the mistake-review section.
+- Build number: 19.
+
+All existing lesson content, five-tab navigation, AppIcon, and legacy UserDefaults keys are retained. Audio remains on-device iOS speech synthesis; no external audio dataset or API is bundled.
+
+
+## Build 20 — Lesson Listening
+
+- Added a lesson-linked listening library for all existing lessons.
+- Original textbook audio opens on the publisher/source website (Volume 1 or Volume 2); audio is not downloaded, bundled, or redistributed by this app.
+- Offline supplemental TTS for each dialogue line, full dialogue, and core vocabulary using iOS `AVSpeechSynthesizer` with `zh-TW` voice preference.
+- Optional Pinyin and Vietnamese meaning toggles; selectable lesson and book; speech stops when changing lesson or leaving the screen.
+- Offline speech availability depends on an appropriate Chinese voice being installed on the iPhone.
+
+
+## Build 21 — Textbook Study Library
+
+- Imports all 559 Book 1 and 581 Book 2 vocabulary cards from the user's existing flashcard decks, retaining Traditional Chinese, Pinyin, Vietnamese meaning, and lesson assignment.
+- Adds per-book/per-lesson vocabulary search and offline zh-TW system speech.
+- Adds a direct link to NTNU MTC's official textbook resource page for original textbook audio and teaching materials.
+- Marks existing app-authored dialogues/readings as supplemental practice instead of presenting them as verbatim textbook content.
+- Keeps the verified Book 1 Lesson 1 dialogue from the user's supplied original slide.
+- Removes the ambiguous SwiftUI `.toolbar` usage from the textbook study screen; the screen uses an explicit in-view close control.
+- Build number: 21.
+
+
+## Build 22 — CAT UX refresh
+
+- Added two explicit CAT workflows: Practice Mode (immediate correctness/explanation and replayable listening audio) and Exam Simulation Mode (does not reveal correctness during the session).
+- Added pause/resume control; the session clock stops while paused.
+- Added a confirmation dialog before ending a session.
+- Replaced automatic 0.75-second question advance with an explicit Next button, preventing the user from missing feedback or being rushed.
+- Added clearer section labels, mode descriptions, progress and answered/skipped counters, and a result accuracy percentage.
+- Preserved existing CAT question generation, adaptive difficulty heuristic, result UserDefaults keys, lesson data, and other app features.
+- Important limitation: the current question bank is still derived from in-app lesson dialogues/passages and TTS. The 1–5 difficulty heuristic is not a calibrated Rasch/IRT model and scores are not official TOCFL CAT scores.
+- Build number: 22.
+
+
+## Build 23 — CAT / A2 separation
+
+- Added separate Exam Center landing with distinct CAT Simulation and A2 Training entry points.
+- Renamed the existing lesson-derived bilingual practice bank to A2 Training; it is no longer presented as official CAT simulation. Existing practice questions, explanations, audio TTS, and lesson-derived content are retained.
+- Added a CAT specification screen reflecting SC-TOP published guidance: four listening item types, five reading item types, approximately 35 items per section, about 50 minutes listening, 60 minutes reading, and 10 seconds after each listening audio.
+- CAT Simulation is intentionally gated pending a verified Chinese-only item bank with authorized audio/images, answer keys, and calibrated difficulty metadata. This prevents Vietnamese translation distractors and uncalibrated difficulty labels from being misrepresented as official CAT.
+- Build number: 23; minimum iOS: 16.0; bundle identifier unchanged.
+
+### Build 24 — SC-TOP Official Resources
+The Exam Center now includes an in-app resource hub linking to SC-TOP's official Band A Series 5 Vietnamese/Traditional Chinese Listening and Reading materials, online listening audio, downloadable audio archive, listening script and answer keys. The hub also links to SC-TOP's mock-test catalogue and CAT information page. Official materials remain hosted by SC-TOP; the app does not re-host them. Band A mock papers are practice resources and must not be represented as the complete calibrated CAT question bank.
+
+
+## Build26 — CAT practice launch and resource expansion
+- Enabled the CAT practice entry point using the existing in-app question bank; the previous CAT information card now opens a timed Chinese-only practice session.
+- Kept A2 Training as a separate entry point with Vietnamese explanations and replay support.
+- Added a segmented mode selector inside the shared practice screen.
+- CAT mode uses Traditional Chinese UI labels, hides Vietnamese explanations during the session, and retains the 10-second listening response window.
+- Added direct SC-TOP Band A Series 3 and Series 4 links for Listening PDFs, audio pages, answer keys, and Reading PDFs/answer keys alongside Series 5.
+- Existing question bank remains 15 Listening + 16 Reading app-authored A2 practice questions; no official SC-TOP questions or audio have been copied into the app.
+- CAT is a practice/mock mode, not an official score predictor.
+- Bundle ID and existing app data keys retained. Build number: 26.
+
+## Build 27 - CAT mock test packs
+
+The CAT Exam Center now contains **CAT 真題題庫** with three offline Band A mock-test packs. Each pack includes Listening and Reading question PDFs, separate answer PDFs, a Listening script PDF, and 56 MP3 audio tracks. PDF documents open in the app using PDFKit; audio tracks can be selected and played in the built-in player. Answer sheets remain hidden until the learner chooses to reveal them.
+
+The supplied source documents are retained as PDF/audio resources. They are not yet parsed into per-question interactive items, so this release does not claim automatic answer scoring for these three packs. Build number 27; Bundle ID `vn.hai.tocflreader`; iOS 16.0 deployment target.

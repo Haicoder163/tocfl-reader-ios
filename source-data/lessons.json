@@ -1,0 +1,5448 @@
+[
+  {
+    "id": 1,
+    "book": 1,
+    "lesson": 1,
+    "title": "歡迎你來臺灣！",
+    "topic": "Làm quen, giới thiệu bản thân",
+    "goals": [
+      "Chào hỏi và làm quen.",
+      "Giới thiệu họ tên, quốc tịch, quê quán.",
+      "Nói ngôn ngữ mình biết và lý do học tiếng Trung."
+    ],
+    "examples": [
+      {
+        "zh": "你好！很高興認識你。",
+        "py": "Nǐ hǎo! Hěn gāoxìng rènshi nǐ.",
+        "vi": "Xin chào! Rất vui được làm quen với bạn."
+      },
+      {
+        "zh": "我叫阮玉海，是越南人。",
+        "py": "Wǒ jiào Ruǎn Yù Hǎi, shì Yuènán rén.",
+        "vi": "Tôi tên Nguyễn Ngọc Hải, là người Việt Nam."
+      },
+      {
+        "zh": "我來自越南北寧省。",
+        "py": "Wǒ láizì Yuènán Běiníng shěng.",
+        "vi": "Tôi đến từ tỉnh Bắc Ninh, Việt Nam."
+      },
+      {
+        "zh": "我會說越南語，也會說一點兒中文。",
+        "py": "Wǒ huì shuō Yuènányǔ, yě huì shuō yìdiǎnr Zhōngwén.",
+        "vi": "Tôi biết nói tiếng Việt và một chút tiếng Trung."
+      },
+      {
+        "zh": "你是哪國人？你從哪裡來？",
+        "py": "Nǐ shì nǎ guó rén? Nǐ cóng nǎlǐ lái?",
+        "vi": "Bạn là người nước nào? Bạn đến từ đâu?"
+      },
+      {
+        "zh": "我正在學中文，希望以後可以去臺灣讀書。",
+        "py": "Wǒ zhèngzài xué Zhōngwén, xīwàng yǐhòu kěyǐ qù Táiwān dúshū.",
+        "vi": "Tôi đang học tiếng Trung, hy vọng sau này có thể đến Đài Loan học tập."
+      },
+      {
+        "zh": "請你再介紹一下自己，好嗎？",
+        "py": "Qǐng nǐ zài jièshào yíxià zìjǐ, hǎo ma?",
+        "vi": "Bạn giới thiệu lại bản thân một chút được không?"
+      },
+      {
+        "zh": "我希望以後能用中文和朋友聊天。",
+        "py": "Wǒ xīwàng yǐhòu néng yòng Zhōngwén hé péngyǒu liáotiān.",
+        "vi": "Tôi hy vọng sau này có thể dùng tiếng Trung trò chuyện với bạn bè."
+      }
+    ],
+    "paragraph": {
+      "zh": "我叫阮玉海，是越南人，來自北寧省。我會說越南語，也會說一點兒中文。現在我正在學中文。我覺得中文很有意思，雖然有時候不容易，但是我每天都努力練習。很高興認識大家！",
+      "py": "Wǒ jiào Ruǎn Yù Hǎi, shì Yuènán rén, láizì Běiníng shěng. Wǒ huì shuō Yuènányǔ, yě huì shuō yìdiǎnr Zhōngwén. Xiànzài wǒ zhèngzài xué Zhōngwén. Wǒ juéde Zhōngwén hěn yǒu yìsi, suīrán yǒu shíhou bù róngyì, dànshì wǒ měitiān dōu nǔlì liànxí. Hěn gāoxìng rènshi dàjiā!",
+      "vi": "Tôi tên Nguyễn Ngọc Hải, là người Việt Nam, đến từ tỉnh Bắc Ninh. Tôi biết nói tiếng Việt và một chút tiếng Trung. Hiện tại tôi đang học tiếng Trung. Tôi thấy tiếng Trung thú vị; dù đôi khi không dễ nhưng ngày nào tôi cũng cố gắng luyện tập. Rất vui được làm quen với mọi người!"
+    },
+    "coach": "Trong đoạn nói, ghép tên + quốc tịch + quê quán + ngôn ngữ + lý do học thành một bài giới thiệu 45–60 giây.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "請問你叫什麼名字？",
+        "py": "Qǐngwèn nǐ jiào shénme míngzi?",
+        "vi": "Cho hỏi bạn tên gì?"
+      },
+      {
+        "who": "Hải",
+        "zh": "我叫阮玉海，來自越南北寧。",
+        "py": "Wǒ jiào Ruǎn Yù Hǎi, láizì Yuènán Běiníng.",
+        "vi": "Tôi tên Nguyễn Ngọc Hải, đến từ Bắc Ninh, Việt Nam."
+      },
+      {
+        "who": "A",
+        "zh": "你會說中文嗎？",
+        "py": "Nǐ huì shuō Zhōngwén ma?",
+        "vi": "Bạn biết nói tiếng Trung không?"
+      },
+      {
+        "who": "Hải",
+        "zh": "我會說一點兒，但是還不太流利。",
+        "py": "Wǒ huì shuō yìdiǎnr, dànshì hái bú tài liúlì.",
+        "vi": "Tôi biết nói một chút, nhưng vẫn chưa lưu loát lắm."
+      }
+    ],
+    "tasks": [
+      "Tự giới thiệu 8–10 câu.",
+      "Trả lời 5 câu hỏi làm quen.",
+      "Thu âm bài nói khoảng một phút.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "認識",
+        "py": "rènshi",
+        "vi": "làm quen"
+      },
+      {
+        "zh": "來自",
+        "py": "láizì",
+        "vi": "đến từ"
+      },
+      {
+        "zh": "國家",
+        "py": "guójiā",
+        "vi": "quốc gia"
+      },
+      {
+        "zh": "語言",
+        "py": "yǔyán",
+        "vi": "ngôn ngữ"
+      },
+      {
+        "zh": "希望",
+        "py": "xīwàng",
+        "vi": "hy vọng"
+      },
+      {
+        "zh": "名字",
+        "py": "míngzi",
+        "vi": "tên"
+      },
+      {
+        "zh": "介紹",
+        "py": "jièshào",
+        "vi": "giới thiệu"
+      },
+      {
+        "zh": "流利",
+        "py": "liúlì",
+        "vi": "lưu loát"
+      },
+      {
+        "zh": "練習",
+        "py": "liànxí",
+        "vi": "luyện tập"
+      },
+      {
+        "zh": "姓名",
+        "py": "xìngmíng",
+        "vi": "họ tên"
+      },
+      {
+        "zh": "目前",
+        "py": "mùqián",
+        "vi": "hiện tại"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      }
+    ],
+    "grammar": {
+      "title": "是……",
+      "explain": "Dùng 是 để xác nhận danh tính, nghề nghiệp hoặc quốc tịch: 我是越南人。Không đặt 是 trước tính từ miêu tả thông thường.\n\n【A2 深入補充｜Giải thích mở rộng】\nCách dùng: 是 nối chủ ngữ với danh từ/cụm danh từ để xác định người hoặc sự vật. Mẫu phủ định thường dùng 不是; câu hỏi có thể dùng 是不是 hoặc 嗎 tùy ngữ cảnh. Lưu ý: không đặt 是 trước tính từ miêu tả đơn giản trong câu vị ngữ tính từ.",
+      "pattern": "A 是 B = A là B."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "我在語言中心認識了新朋友。他來自臺灣，我們常常一起練習中文。",
+        "py": "Wǒ zài yǔyán zhōngxīn rènshi le xīn péngyǒu. Tā láizì Táiwān, wǒmen chángcháng yìqǐ liànxí Zhōngwén.",
+        "vi": "Tôi quen một người bạn mới ở trung tâm ngôn ngữ. Bạn ấy đến từ Đài Loan, chúng tôi thường cùng nhau luyện tiếng Trung."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "book": 1,
+    "lesson": 2,
+    "title": "我的家人",
+    "topic": "Gia đình và người thân",
+    "goals": [
+      "Nói gia đình có bao nhiêu người.",
+      "Giới thiệu bố mẹ, anh chị em, tuổi và nghề nghiệp.",
+      "Hỏi và trả lời về gia đình người khác."
+    ],
+    "examples": [
+      {
+        "zh": "我家有四個人。",
+        "py": "Wǒ jiā yǒu sì ge rén.",
+        "vi": "Nhà tôi có bốn người."
+      },
+      {
+        "zh": "我家有爸爸、媽媽、妹妹和我。",
+        "py": "Wǒ jiā yǒu bàba, māma, mèimei hé wǒ.",
+        "vi": "Nhà tôi có bố, mẹ, em gái và tôi."
+      },
+      {
+        "zh": "我爸爸是工程師。",
+        "py": "Wǒ bàba shì gōngchéngshī.",
+        "vi": "Bố tôi là kỹ sư."
+      },
+      {
+        "zh": "我妹妹今年十八歲，還在上學。",
+        "py": "Wǒ mèimei jīnnián shíbā suì, hái zài shàngxué.",
+        "vi": "Em gái tôi năm nay 18 tuổi, vẫn đang đi học."
+      },
+      {
+        "zh": "你家有幾個人？你有兄弟姐妹嗎？",
+        "py": "Nǐ jiā yǒu jǐ ge rén? Nǐ yǒu xiōngdì jiěmèi ma?",
+        "vi": "Nhà bạn có mấy người? Bạn có anh chị em không?"
+      },
+      {
+        "zh": "我們一家人常常一起吃晚飯。",
+        "py": "Wǒmen yì jiā rén chángcháng yìqǐ chī wǎnfàn.",
+        "vi": "Gia đình tôi thường cùng nhau ăn tối."
+      },
+      {
+        "zh": "我家有四個人，大家都住在一起。",
+        "py": "Wǒ jiā yǒu sì ge rén, dàjiā dōu zhù zài yìqǐ.",
+        "vi": "Nhà tôi có bốn người, mọi người đều sống cùng nhau."
+      },
+      {
+        "zh": "我沒有姐姐，但是我有一個妹妹。",
+        "py": "Wǒ méiyǒu jiějie, dànshì wǒ yǒu yí ge mèimei.",
+        "vi": "Tôi không có chị gái, nhưng tôi có một em gái."
+      }
+    ],
+    "paragraph": {
+      "zh": "我家有四個人：爸爸、媽媽、妹妹和我。爸爸平常很忙，媽媽常常在家做飯。妹妹還在上學。我們一家人的感情很好，週末有時間的時候，常常一起吃飯、聊天。",
+      "py": "Wǒ jiā yǒu sì ge rén: bàba, māma, mèimei hé wǒ. Bàba píngcháng hěn máng, māma chángcháng zài jiā zuò fàn. Mèimei hái zài shàngxué. Wǒmen yì jiā rén de gǎnqíng hěn hǎo, zhōumò yǒu shíjiān de shíhou, chángcháng yìqǐ chīfàn, liáotiān.",
+      "vi": "Gia đình tôi có bốn người: bố, mẹ, em gái và tôi. Bố thường bận, mẹ thường nấu ăn ở nhà. Em gái vẫn đi học. Tình cảm gia đình tôi rất tốt; cuối tuần có thời gian, chúng tôi thường ăn cơm và trò chuyện cùng nhau."
+    },
+    "coach": "Giới thiệu từng người theo mẫu: quan hệ + tuổi + nghề nghiệp + đặc điểm tính cách.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "你家有幾個人？",
+        "py": "Nǐ jiā yǒu jǐ ge rén?",
+        "vi": "Nhà bạn có mấy người?"
+      },
+      {
+        "who": "B",
+        "zh": "我家有四個人。你呢？",
+        "py": "Wǒ jiā yǒu sì ge rén. Nǐ ne?",
+        "vi": "Nhà tôi có bốn người. Còn bạn?"
+      },
+      {
+        "who": "A",
+        "zh": "你爸爸做什麼工作？",
+        "py": "Nǐ bàba zuò shénme gōngzuò?",
+        "vi": "Bố bạn làm nghề gì?"
+      },
+      {
+        "who": "B",
+        "zh": "他是工程師，在工廠工作。",
+        "py": "Tā shì gōngchéngshī, zài gōngchǎng gōngzuò.",
+        "vi": "Ông ấy là kỹ sư, làm việc tại nhà máy."
+      }
+    ],
+    "tasks": [
+      "Giới thiệu ít nhất ba thành viên.",
+      "Dùng 有 nói số lượng, 是 nói nghề nghiệp.",
+      "Nói 45–60 giây về gia đình.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "家人",
+        "py": "jiārén",
+        "vi": "người nhà"
+      },
+      {
+        "zh": "父母",
+        "py": "fùmǔ",
+        "vi": "cha mẹ"
+      },
+      {
+        "zh": "哥哥",
+        "py": "gēge",
+        "vi": "anh trai"
+      },
+      {
+        "zh": "妹妹",
+        "py": "mèimei",
+        "vi": "em gái"
+      },
+      {
+        "zh": "一起",
+        "py": "yìqǐ",
+        "vi": "cùng nhau"
+      },
+      {
+        "zh": "兄弟姊妹",
+        "py": "xiōngdì jiěmèi",
+        "vi": "anh chị em"
+      },
+      {
+        "zh": "家庭",
+        "py": "jiātíng",
+        "vi": "gia đình"
+      },
+      {
+        "zh": "照顧",
+        "py": "zhàogù",
+        "vi": "chăm sóc"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      },
+      {
+        "zh": "所以",
+        "py": "suǒyǐ",
+        "vi": "cho nên"
+      },
+      {
+        "zh": "但是",
+        "py": "dànshì",
+        "vi": "nhưng"
+      },
+      {
+        "zh": "已經",
+        "py": "yǐjīng",
+        "vi": "đã"
+      }
+    ],
+    "grammar": {
+      "title": "有 / 沒有",
+      "explain": "有 diễn tả sở hữu hoặc tồn tại; 沒有 phủ định. Hỏi: 你有兄弟姊妹嗎？\n\n【A2 深入補充｜Giải thích mở rộng】\n有 biểu thị sở hữu hoặc sự tồn tại; 沒有 phủ định 有. Khi giới thiệu thành viên gia đình, thường dùng 我家有…… hoặc 我有一個……。 Phân biệt: 不 có thể phủ định thói quen/ý muốn, còn 沒有 phủ định sự sở hữu hoặc việc chưa xảy ra.",
+      "pattern": "Chủ ngữ + 有／沒有 + danh từ."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "我家有五個人，爸爸、媽媽、哥哥、妹妹和我。週末我們常常一起吃飯，也會互相關心。",
+        "py": "Wǒ jiā yǒu wǔ ge rén, bàba, māma, gēge, mèimei hé wǒ. Zhōumò wǒmen chángcháng yìqǐ chīfàn, yě huì hùxiāng guānxīn.",
+        "vi": "Nhà tôi có năm người: bố, mẹ, anh trai, em gái và tôi. Cuối tuần chúng tôi thường ăn cùng nhau và quan tâm lẫn nhau."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "book": 1,
+    "lesson": 3,
+    "title": "週末做什麼？",
+    "topic": "Cuối tuần, sở thích và lời mời",
+    "goals": [
+      "Nói hoạt động thường làm lúc rảnh.",
+      "Nói thích/không thích làm gì và vì sao.",
+      "Hỏi lịch rảnh, rủ bạn đi chơi."
+    ],
+    "examples": [
+      {
+        "zh": "週末我喜歡在家看電影。",
+        "py": "Zhōumò wǒ xǐhuān zài jiā kàn diànyǐng.",
+        "vi": "Cuối tuần tôi thích xem phim ở nhà."
+      },
+      {
+        "zh": "我有時候跟朋友一起吃飯。",
+        "py": "Wǒ yǒu shíhou gēn péngyǒu yìqǐ chīfàn.",
+        "vi": "Thỉnh thoảng tôi ăn cơm cùng bạn bè."
+      },
+      {
+        "zh": "你週末通常做什麼？",
+        "py": "Nǐ zhōumò tōngcháng zuò shénme?",
+        "vi": "Cuối tuần bạn thường làm gì?"
+      },
+      {
+        "zh": "你有空嗎？我們一起去看電影，好嗎？",
+        "py": "Nǐ yǒu kòng ma? Wǒmen yìqǐ qù kàn diànyǐng, hǎo ma?",
+        "vi": "Bạn rảnh không? Chúng ta cùng đi xem phim nhé?"
+      },
+      {
+        "zh": "我不太喜歡運動，但是喜歡散步。",
+        "py": "Wǒ bú tài xǐhuān yùndòng, dànshì xǐhuān sànbù.",
+        "vi": "Tôi không thích thể thao lắm nhưng thích đi dạo."
+      },
+      {
+        "zh": "如果你有時間，我們可以一起喝咖啡。",
+        "py": "Rúguǒ nǐ yǒu shíjiān, wǒmen kěyǐ yìqǐ hē kāfēi.",
+        "vi": "Nếu bạn có thời gian, chúng ta có thể cùng uống cà phê."
+      },
+      {
+        "zh": "你週末有空的話，我們一起去爬山吧。",
+        "py": "Nǐ zhōumò yǒu kòng de huà, wǒmen yìqǐ qù páshān ba.",
+        "vi": "Nếu cuối tuần bạn rảnh, chúng ta cùng đi leo núi nhé."
+      },
+      {
+        "zh": "我今天想在家休息，不想出門。",
+        "py": "Wǒ jīntiān xiǎng zài jiā xiūxi, bù xiǎng chūmén.",
+        "vi": "Hôm nay tôi muốn nghỉ ở nhà, không muốn ra ngoài."
+      }
+    ],
+    "paragraph": {
+      "zh": "星期六我比較忙，因為要整理房間、買東西。星期天我常常在家看電影或看書。有時候我會跟朋友出去吃飯。如果朋友有空，我們也會一起去咖啡店聊天。我覺得週末最重要的是休息。",
+      "py": "Xīngqíliù wǒ bǐjiào máng, yīnwèi yào zhěnglǐ fángjiān, mǎi dōngxi. Xīngqítiān wǒ chángcháng zài jiā kàn diànyǐng huò kàn shū. Yǒu shíhou wǒ huì gēn péngyǒu chūqù chīfàn. Rúguǒ péngyǒu yǒu kòng, wǒmen yě huì yìqǐ qù kāfēidiàn liáotiān. Wǒ juéde zhōumò zuì zhòngyào de shì xiūxi.",
+      "vi": "Thứ Bảy tôi khá bận vì phải dọn phòng và mua đồ. Chủ nhật tôi thường ở nhà xem phim hoặc đọc sách. Đôi khi tôi ra ngoài ăn với bạn. Nếu bạn bè rảnh, chúng tôi cùng đến quán cà phê trò chuyện. Tôi thấy điều quan trọng nhất cuối tuần là nghỉ ngơi."
+    },
+    "coach": "Mở rộng câu bằng thời gian + hoạt động + người cùng làm + lý do/cảm nhận.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "這個週末你有空嗎？",
+        "py": "Zhège zhōumò nǐ yǒu kòng ma?",
+        "vi": "Cuối tuần này bạn rảnh không?"
+      },
+      {
+        "who": "B",
+        "zh": "星期六不行，星期天可以。",
+        "py": "Xīngqíliù bù xíng, xīngqítiān kěyǐ.",
+        "vi": "Thứ Bảy không được, Chủ nhật thì được."
+      },
+      {
+        "who": "A",
+        "zh": "那我們星期天一起去看電影吧！",
+        "py": "Nà wǒmen xīngqítiān yìqǐ qù kàn diànyǐng ba!",
+        "vi": "Vậy Chủ nhật cùng đi xem phim nhé!"
+      },
+      {
+        "who": "B",
+        "zh": "好啊！幾點見面？",
+        "py": "Hǎo a! Jǐ diǎn jiànmiàn?",
+        "vi": "Được! Mấy giờ gặp?"
+      }
+    ],
+    "tasks": [
+      "Nói ba hoạt động cuối tuần.",
+      "Mời bạn và phản hồi lời mời.",
+      "Nói 6–8 câu về cuối tuần.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "週末",
+        "py": "zhōumò",
+        "vi": "cuối tuần"
+      },
+      {
+        "zh": "有空",
+        "py": "yǒu kòng",
+        "vi": "rảnh"
+      },
+      {
+        "zh": "興趣",
+        "py": "xìngqù",
+        "vi": "sở thích"
+      },
+      {
+        "zh": "看電影",
+        "py": "kàn diànyǐng",
+        "vi": "xem phim"
+      },
+      {
+        "zh": "邀請",
+        "py": "yāoqǐng",
+        "vi": "mời"
+      },
+      {
+        "zh": "爬山",
+        "py": "páshān",
+        "vi": "leo núi"
+      },
+      {
+        "zh": "運動",
+        "py": "yùndòng",
+        "vi": "vận động"
+      },
+      {
+        "zh": "約",
+        "py": "yuē",
+        "vi": "hẹn"
+      },
+      {
+        "zh": "參加",
+        "py": "cānjiā",
+        "vi": "tham gia"
+      },
+      {
+        "zh": "活動",
+        "py": "huódòng",
+        "vi": "hoạt động"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      },
+      {
+        "zh": "所以",
+        "py": "suǒyǐ",
+        "vi": "cho nên"
+      }
+    ],
+    "grammar": {
+      "title": "想 / 要 / 可以",
+      "explain": "想 nói mong muốn; 要 nhấn mạnh ý định; 可以 hỏi hoặc xin phép. 想一起去看電影嗎？\n\n【A2 深入補充｜Giải thích mở rộng】\n想 thiên về mong muốn/ý định; 要 có thể biểu thị dự định hoặc nhu cầu mạnh hơn; 可以 hỏi hoặc cho phép khả năng. Khi mời bạn, dùng 你想不想……？ hoặc 你有沒有空？ để lời nói tự nhiên.",
+      "pattern": "想／要／可以 + động từ."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "這個週末我有空，想邀請朋友去公園走走。如果天氣好，我們還可以一起拍照。",
+        "py": "Zhège zhōumò wǒ yǒu kòng, xiǎng yāoqǐng péngyǒu qù gōngyuán zǒuzou. Rúguǒ tiānqì hǎo, wǒmen hái kěyǐ yìqǐ pāizhào.",
+        "vi": "Cuối tuần này tôi rảnh, muốn mời bạn đi dạo công viên. Nếu thời tiết đẹp, chúng tôi còn có thể chụp ảnh cùng nhau."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "book": 1,
+    "lesson": 4,
+    "title": "請問一共多少錢？",
+    "topic": "Mua sắm, hỏi giá và thanh toán",
+    "goals": [
+      "Hỏi giá và tổng số tiền.",
+      "Nói số lượng, màu sắc, kích thước.",
+      "Chọn, mua và thanh toán sản phẩm."
+    ],
+    "examples": [
+      {
+        "zh": "請問，這個多少錢？",
+        "py": "Qǐngwèn, zhège duōshǎo qián?",
+        "vi": "Xin hỏi, cái này bao nhiêu tiền?"
+      },
+      {
+        "zh": "這件衣服五百塊。",
+        "py": "Zhè jiàn yīfu wǔ bǎi kuài.",
+        "vi": "Bộ quần áo này 500 Đài tệ."
+      },
+      {
+        "zh": "我要買兩件。",
+        "py": "Wǒ yào mǎi liǎng jiàn.",
+        "vi": "Tôi muốn mua hai cái."
+      },
+      {
+        "zh": "有沒有大一點兒的？",
+        "py": "Yǒu méiyǒu dà yìdiǎnr de?",
+        "vi": "Có cái nào lớn hơn một chút không?"
+      },
+      {
+        "zh": "我想要藍色的，不要黑色的。",
+        "py": "Wǒ xiǎng yào lán sè de, bú yào hēi sè de.",
+        "vi": "Tôi muốn màu xanh, không muốn màu đen."
+      },
+      {
+        "zh": "一共多少錢？我用現金付。",
+        "py": "Yígòng duōshǎo qián? Wǒ yòng xiànjīn fù.",
+        "vi": "Tổng cộng bao nhiêu? Tôi trả tiền mặt."
+      },
+      {
+        "zh": "這件衣服有打折嗎？",
+        "py": "Zhè jiàn yīfu yǒu dǎzhé ma?",
+        "vi": "Bộ quần áo này có giảm giá không?"
+      },
+      {
+        "zh": "我付一千元，麻煩你找我錢。",
+        "py": "Wǒ fù yì qiān yuán, máfan nǐ zhǎo wǒ qián.",
+        "vi": "Tôi trả 1.000 Đài tệ, phiền bạn thối tiền giúp tôi."
+      }
+    ],
+    "paragraph": {
+      "zh": "今天我想買一件衣服和一雙鞋子。我先問店員衣服多少錢，再看看有沒有別的顏色。我喜歡藍色，所以想買藍色的。如果兩件一起買比較便宜，我就一起買。最後，我問一共多少錢，然後付錢。",
+      "py": "Jīntiān wǒ xiǎng mǎi yí jiàn yīfu hé yì shuāng xiézi. Wǒ xiān wèn diànyuán yīfu duōshǎo qián, zài kànkan yǒu méiyǒu bié de yánsè. Wǒ xǐhuān lán sè, suǒyǐ xiǎng mǎi lán sè de. Rúguǒ liǎng jiàn yìqǐ mǎi bǐjiào piányi, wǒ jiù yìqǐ mǎi. Zuìhòu, wǒ wèn yígòng duōshǎo qián, ránhòu fù qián.",
+      "vi": "Hôm nay tôi muốn mua một bộ quần áo và một đôi giày. Tôi hỏi giá trước, rồi xem có màu khác không. Tôi thích màu xanh nên muốn mua màu xanh. Nếu mua hai món cùng lúc rẻ hơn thì tôi sẽ mua luôn. Cuối cùng tôi hỏi tổng tiền rồi thanh toán."
+    },
+    "coach": "Tập hội thoại mua hai món hàng: hỏi giá, màu, kích thước, xin giảm giá và thanh toán.",
+    "dialogue": [
+      {
+        "who": "客人",
+        "zh": "請問，這件衣服多少錢？",
+        "py": "Qǐngwèn, zhè jiàn yīfu duōshǎo qián?",
+        "vi": "Xin hỏi, bộ quần áo này bao nhiêu?"
+      },
+      {
+        "who": "店員",
+        "zh": "五百塊。",
+        "py": "Wǔ bǎi kuài.",
+        "vi": "500 Đài tệ."
+      },
+      {
+        "who": "客人",
+        "zh": "有沒有大一點兒的？我想要藍色的。",
+        "py": "Yǒu méiyǒu dà yìdiǎnr de? Wǒ xiǎng yào lán sè de.",
+        "vi": "Có cái lớn hơn không? Tôi muốn màu xanh."
+      },
+      {
+        "who": "店員",
+        "zh": "有，這件很適合你。",
+        "py": "Yǒu, zhè jiàn hěn shìhé nǐ.",
+        "vi": "Có, cái này rất hợp với bạn."
+      }
+    ],
+    "tasks": [
+      "Hỏi giá, màu và kích thước.",
+      "Đóng vai mua hàng với ngân sách 1.000 Đài tệ.",
+      "Tạo hội thoại ít nhất 6 lượt.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "多少",
+        "py": "duōshǎo",
+        "vi": "bao nhiêu"
+      },
+      {
+        "zh": "便宜",
+        "py": "piányí",
+        "vi": "rẻ"
+      },
+      {
+        "zh": "價格",
+        "py": "jiàgé",
+        "vi": "giá cả"
+      },
+      {
+        "zh": "試穿",
+        "py": "shìchuān",
+        "vi": "thử đồ"
+      },
+      {
+        "zh": "付錢",
+        "py": "fù qián",
+        "vi": "trả tiền"
+      },
+      {
+        "zh": "打折",
+        "py": "dǎzhé",
+        "vi": "giảm giá"
+      },
+      {
+        "zh": "現金",
+        "py": "xiànjīn",
+        "vi": "tiền mặt"
+      },
+      {
+        "zh": "信用卡",
+        "py": "xìnyòngkǎ",
+        "vi": "thẻ tín dụng"
+      },
+      {
+        "zh": "找錢",
+        "py": "zhǎo qián",
+        "vi": "trả lại tiền thừa"
+      },
+      {
+        "zh": "收據",
+        "py": "shōujù",
+        "vi": "hóa đơn"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      },
+      {
+        "zh": "所以",
+        "py": "suǒyǐ",
+        "vi": "cho nên"
+      }
+    ],
+    "grammar": {
+      "title": "一共 + số lượng",
+      "explain": "一共 hỏi hoặc nêu tổng số tiền/số lượng. 一共多少錢？\n\n【A2 深入補充｜Giải thích mở rộng】\n一共 đặt trước số tiền hoặc số lượng tổng cộng: 一共多少錢？ Khi hỏi giá từng món dùng 多少錢; khi hỏi tổng hóa đơn dùng 一共. Chú ý lượng từ và đơn vị tiền 元/塊.",
+      "pattern": "一共 + số lượng / tiền."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "我買了兩件衣服和一雙鞋，店員說今天打折。結帳時我用信用卡付錢，總共花了一千元。",
+        "py": "Wǒ mǎi le liǎng jiàn yīfu hé yì shuāng xié, diànyuán shuō jīntiān dǎzhé. Jiézhàng shí wǒ yòng xìnyòngkǎ fùqián, zǒnggòng huā le yìqiān yuán.",
+        "vi": "Tôi mua hai chiếc áo và một đôi giày, nhân viên nói hôm nay giảm giá. Khi thanh toán tôi dùng thẻ tín dụng, tổng cộng hết một nghìn Đài tệ."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "book": 1,
+    "lesson": 5,
+    "title": "牛肉麵真好吃",
+    "topic": "Món ăn, khẩu vị và gọi món",
+    "goals": [
+      "Nói món ăn yêu thích và hương vị.",
+      "Hỏi người khác thích ăn/uống gì.",
+      "Gọi món và yêu cầu điều chỉnh món ăn."
+    ],
+    "examples": [
+      {
+        "zh": "我最喜歡吃牛肉麵。",
+        "py": "Wǒ zuì xǐhuān chī niúròumiàn.",
+        "vi": "Tôi thích ăn mì bò nhất."
+      },
+      {
+        "zh": "越南河粉很好吃。",
+        "py": "Yuènán héfěn hěn hǎochī.",
+        "vi": "Phở Việt Nam rất ngon."
+      },
+      {
+        "zh": "你喜歡吃辣的嗎？",
+        "py": "Nǐ xǐhuān chī là de ma?",
+        "vi": "Bạn thích ăn cay không?"
+      },
+      {
+        "zh": "這個有一點兒辣。",
+        "py": "Zhège yǒu yìdiǎnr là.",
+        "vi": "Món này hơi cay."
+      },
+      {
+        "zh": "我要一碗牛肉麵和一杯茶。",
+        "py": "Wǒ yào yì wǎn niúròumiàn hé yì bēi chá.",
+        "vi": "Tôi muốn một bát mì bò và một cốc trà."
+      },
+      {
+        "zh": "請不要放太多辣椒。",
+        "py": "Qǐng bú yào fàng tài duō làjiāo.",
+        "vi": "Làm ơn đừng cho quá nhiều ớt."
+      },
+      {
+        "zh": "這家餐廳的牛肉麵又香又好吃。",
+        "py": "Zhè jiā cāntīng de niúròumiàn yòu xiāng yòu hǎochī.",
+        "vi": "Mì bò của nhà hàng này vừa thơm vừa ngon."
+      },
+      {
+        "zh": "我不太能吃辣，可以做得不辣嗎？",
+        "py": "Wǒ bú tài néng chī là, kěyǐ zuò de bú là ma?",
+        "vi": "Tôi không ăn cay giỏi lắm, có thể làm không cay được không?"
+      }
+    ],
+    "paragraph": {
+      "zh": "我很喜歡越南菜，尤其是河粉和春捲。河粉的湯很好喝，春捲也很香。我不太能吃辣，所以點菜的時候常常請店員不要放太多辣椒。週末有時間，我喜歡跟朋友去餐廳吃飯，也會介紹越南菜給外國朋友。",
+      "py": "Wǒ hěn xǐhuān Yuènán cài, yóuqí shì héfěn hé chūnjuǎn. Héfěn de tāng hěn hǎo hē, chūnjuǎn yě hěn xiāng. Wǒ bú tài néng chī là, suǒyǐ diǎn cài de shíhou chángcháng qǐng diànyuán bú yào fàng tài duō làjiāo. Zhōumò yǒu shíjiān, wǒ xǐhuān gēn péngyǒu qù cāntīng chīfàn, yě huì jièshào Yuènán cài gěi wàiguó péngyǒu.",
+      "vi": "Tôi rất thích món Việt Nam, đặc biệt là phở và gỏi cuốn. Nước phở ngon, gỏi cuốn thơm. Tôi không ăn cay giỏi nên thường nhờ nhân viên đừng cho nhiều ớt. Cuối tuần tôi thích đi ăn với bạn và giới thiệu món Việt cho bạn nước ngoài."
+    },
+    "coach": "Mở rộng câu theo mẫu: món ăn + hương vị + mức độ yêu thích + lý do.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "你想吃什麼？",
+        "py": "Nǐ xiǎng chī shénme?",
+        "vi": "Bạn muốn ăn gì?"
+      },
+      {
+        "who": "B",
+        "zh": "我想吃牛肉麵。你呢？",
+        "py": "Wǒ xiǎng chī niúròumiàn. Nǐ ne?",
+        "vi": "Tôi muốn ăn mì bò. Còn bạn?"
+      },
+      {
+        "who": "A",
+        "zh": "我要雞肉飯。這裡的菜好吃嗎？",
+        "py": "Wǒ yào jīròufàn. Zhèlǐ de cài hǎochī ma?",
+        "vi": "Tôi muốn cơm gà. Món ở đây ngon không?"
+      },
+      {
+        "who": "B",
+        "zh": "很好吃，而且不太貴。",
+        "py": "Hěn hǎochī, érqiě bú tài guì.",
+        "vi": "Rất ngon, hơn nữa không đắt lắm."
+      }
+    ],
+    "tasks": [
+      "Giới thiệu món ăn yêu thích.",
+      "Gọi món và yêu cầu ít cay/không hành.",
+      "Nói 1 phút về thói quen ăn uống.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "牛肉麵",
+        "py": "niúròumiàn",
+        "vi": "mì bò"
+      },
+      {
+        "zh": "好吃",
+        "py": "hǎochī",
+        "vi": "ngon"
+      },
+      {
+        "zh": "點菜",
+        "py": "diǎn cài",
+        "vi": "gọi món"
+      },
+      {
+        "zh": "味道",
+        "py": "wèidào",
+        "vi": "hương vị"
+      },
+      {
+        "zh": "辣",
+        "py": "là",
+        "vi": "cay"
+      },
+      {
+        "zh": "服務生",
+        "py": "fúwùshēng",
+        "vi": "nhân viên phục vụ"
+      },
+      {
+        "zh": "菜單",
+        "py": "càidān",
+        "vi": "thực đơn"
+      },
+      {
+        "zh": "口味",
+        "py": "kǒuwèi",
+        "vi": "khẩu vị"
+      },
+      {
+        "zh": "甜",
+        "py": "tián",
+        "vi": "ngọt"
+      },
+      {
+        "zh": "服務員",
+        "py": "fúwùyuán",
+        "vi": "nhân viên phục vụ"
+      },
+      {
+        "zh": "結帳",
+        "py": "jiézhàng",
+        "vi": "thanh toán"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      }
+    ],
+    "grammar": {
+      "title": "很 + tính từ；太……了",
+      "explain": "很好吃 là rất ngon; 太辣了 là cay quá. Lưu ý 很 thường giúp câu miêu tả tự nhiên.\n\n【A2 深入補充｜Giải thích mở rộng】\n很 + tính từ thường làm vị ngữ miêu tả; 太……了 nhấn mạnh mức độ, có thể mang sắc thái quá mức. Phân biệt 太貴了 (đắt quá) với 很貴 (rất đắt). Khi gọi món, có thể dùng 我要一份…… hoặc 請給我……。",
+      "pattern": "Chủ ngữ + 很／太 + tính từ."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "我們先看菜單，再決定要點什麼。朋友不吃辣，所以我點了一份不辣的魚和一碗湯。",
+        "py": "Wǒmen xiān kàn càidān, zài juédìng yào diǎn shénme. Péngyǒu bù chī là, suǒyǐ wǒ diǎn le yí fèn bú là de yú hé yì wǎn tāng.",
+        "vi": "Chúng tôi xem thực đơn trước rồi quyết định gọi món. Bạn tôi không ăn cay nên tôi gọi một phần cá không cay và một bát canh."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "book": 1,
+    "lesson": 6,
+    "title": "他們學校在山上",
+    "topic": "Vị trí và môi trường xung quanh",
+    "goals": [
+      "Miêu tả vị trí nhà, trường và cửa hàng.",
+      "Dùng từ chỉ vị trí: bên cạnh, đối diện, gần, xa.",
+      "Nói một nơi có những gì."
+    ],
+    "examples": [
+      {
+        "zh": "我的學校在市中心。",
+        "py": "Wǒ de xuéxiào zài shì zhōngxīn.",
+        "vi": "Trường tôi ở trung tâm thành phố."
+      },
+      {
+        "zh": "便利商店在學校旁邊。",
+        "py": "Biànlì shāngdiàn zài xuéxiào pángbiān.",
+        "vi": "Cửa hàng tiện lợi ở cạnh trường."
+      },
+      {
+        "zh": "銀行在郵局對面。",
+        "py": "Yínháng zài yóujú duìmiàn.",
+        "vi": "Ngân hàng ở đối diện bưu điện."
+      },
+      {
+        "zh": "你家附近有超市嗎？",
+        "py": "Nǐ jiā fùjìn yǒu chāoshì ma?",
+        "vi": "Gần nhà bạn có siêu thị không?"
+      },
+      {
+        "zh": "我們學校離車站很近。",
+        "py": "Wǒmen xuéxiào lí chēzhàn hěn jìn.",
+        "vi": "Trường chúng tôi cách nhà ga rất gần."
+      },
+      {
+        "zh": "從我家走到便利商店只要五分鐘。",
+        "py": "Cóng wǒ jiā zǒu dào biànlì shāngdiàn zhǐ yào wǔ fēnzhōng.",
+        "vi": "Từ nhà tôi đi bộ đến cửa hàng chỉ mất năm phút."
+      },
+      {
+        "zh": "圖書館在教室的旁邊。",
+        "py": "Túshūguǎn zài jiàoshì de pángbiān.",
+        "vi": "Thư viện ở bên cạnh phòng học."
+      },
+      {
+        "zh": "從宿舍走到學校大概十分鐘。",
+        "py": "Cóng sùshè zǒu dào xuéxiào dàgài shí fēnzhōng.",
+        "vi": "Đi bộ từ ký túc xá đến trường khoảng mười phút."
+      }
+    ],
+    "paragraph": {
+      "zh": "我住的地方不在市中心，但是很方便。家附近有超市、餐廳和便利商店。便利商店在我家前面，公車站在超市旁邊。從家裡走到公車站大概需要五分鐘。我喜歡這個地方，因為生活很方便，也不太吵。",
+      "py": "Wǒ zhù de dìfang bú zài shì zhōngxīn, dànshì hěn fāngbiàn. Jiā fùjìn yǒu chāoshì, cāntīng hé biànlì shāngdiàn. Biànlì shāngdiàn zài wǒ jiā qiánmiàn, gōngchēzhàn zài chāoshì pángbiān. Cóng jiālǐ zǒu dào gōngchēzhàn dàgài xūyào wǔ fēnzhōng. Wǒ xǐhuān zhège dìfang, yīnwèi shēnghuó hěn fāngbiàn, yě bú tài chǎo.",
+      "vi": "Nơi tôi sống không ở trung tâm nhưng tiện lợi. Gần nhà có siêu thị, nhà hàng và cửa hàng tiện lợi. Cửa hàng ở phía trước nhà, trạm xe buýt cạnh siêu thị. Đi bộ đến trạm xe buýt mất khoảng năm phút. Tôi thích nơi này vì tiện và không quá ồn."
+    },
+    "coach": "Miêu tả nơi ở theo thứ tự: vị trí chung → địa điểm gần đó → khoảng cách → cảm nhận.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "附近有便利商店嗎？",
+        "py": "Fùjìn yǒu biànlì shāngdiàn ma?",
+        "vi": "Gần đây có cửa hàng tiện lợi không?"
+      },
+      {
+        "who": "B",
+        "zh": "有，在銀行旁邊。",
+        "py": "Yǒu, zài yínháng pángbiān.",
+        "vi": "Có, ở cạnh ngân hàng."
+      },
+      {
+        "who": "A",
+        "zh": "離這裡遠不遠？",
+        "py": "Lí zhèlǐ yuǎn bu yuǎn?",
+        "vi": "Cách đây xa không?"
+      },
+      {
+        "who": "B",
+        "zh": "不遠，走路三分鐘。",
+        "py": "Bù yuǎn, zǒulù sān fēnzhōng.",
+        "vi": "Không xa, đi bộ ba phút."
+      }
+    ],
+    "tasks": [
+      "Miêu tả trường hoặc khu phố.",
+      "Dùng 在、旁邊、對面、附近、離……近/遠.",
+      "Vẽ sơ đồ và thuyết minh vị trí.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "學校",
+        "py": "xuéxiào",
+        "vi": "trường học"
+      },
+      {
+        "zh": "附近",
+        "py": "fùjìn",
+        "vi": "gần đây"
+      },
+      {
+        "zh": "山上",
+        "py": "shānshàng",
+        "vi": "trên núi"
+      },
+      {
+        "zh": "旁邊",
+        "py": "pángbiān",
+        "vi": "bên cạnh"
+      },
+      {
+        "zh": "環境",
+        "py": "huánjìng",
+        "vi": "môi trường"
+      },
+      {
+        "zh": "宿舍",
+        "py": "sùshè",
+        "vi": "ký túc xá"
+      },
+      {
+        "zh": "教室",
+        "py": "jiàoshì",
+        "vi": "phòng học"
+      },
+      {
+        "zh": "操場",
+        "py": "cāochǎng",
+        "vi": "sân vận động"
+      },
+      {
+        "zh": "遠",
+        "py": "yuǎn",
+        "vi": "xa"
+      },
+      {
+        "zh": "對面",
+        "py": "duìmiàn",
+        "vi": "đối diện"
+      },
+      {
+        "zh": "前面",
+        "py": "qiánmiàn",
+        "vi": "phía trước"
+      },
+      {
+        "zh": "後面",
+        "py": "hòumiàn",
+        "vi": "phía sau"
+      }
+    ],
+    "grammar": {
+      "title": "在 + địa điểm",
+      "explain": "在 biểu thị vị trí; A 在 B 的旁邊 diễn tả A ở cạnh B.\n\n【A2 深入補充｜Giải thích mở rộng】\n在 + địa điểm có thể chỉ vị trí tồn tại hoặc nơi diễn ra hành động. Câu hỏi thường dùng 在哪裡？; khi mô tả vị trí, dùng A 在 B 的旁邊/對面. Không nhầm 在 (ở/đang) với 有 (có/tồn tại).",
+      "pattern": "Chủ ngữ + 在 + địa điểm."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "我家附近有一間便利商店，對面是公園。從我家走到捷運站只要五分鐘，很方便。",
+        "py": "Wǒ jiā fùjìn yǒu yì jiān biànlì shāngdiàn, duìmiàn shì gōngyuán. Cóng wǒ jiā zǒu dào jiéyùn zhàn zhǐ yào wǔ fēnzhōng, hěn fāngbiàn.",
+        "vi": "Gần nhà tôi có một cửa hàng tiện lợi, đối diện là công viên. Từ nhà đi bộ đến ga MRT chỉ mất năm phút, rất thuận tiện."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "book": 1,
+    "lesson": 7,
+    "title": "早上九點去KTV",
+    "topic": "Giờ giấc, lịch trình và hẹn gặp",
+    "goals": [
+      "Nói giờ và lịch sinh hoạt trong ngày.",
+      "Hỏi người khác khi nào rảnh.",
+      "Sắp xếp cuộc hẹn và xác nhận thời gian."
+    ],
+    "examples": [
+      {
+        "zh": "我每天早上七點起床。",
+        "py": "Wǒ měitiān zǎoshang qī diǎn qǐchuáng.",
+        "vi": "Mỗi ngày tôi thức dậy lúc 7 giờ."
+      },
+      {
+        "zh": "我八點半去上課。",
+        "py": "Wǒ bā diǎn bàn qù shàngkè.",
+        "vi": "Tôi đi học lúc 8 giờ rưỡi."
+      },
+      {
+        "zh": "你幾點下班？",
+        "py": "Nǐ jǐ diǎn xiàbān?",
+        "vi": "Bạn tan làm lúc mấy giờ?"
+      },
+      {
+        "zh": "我們晚上七點見面。",
+        "py": "Wǒmen wǎnshang qī diǎn jiànmiàn.",
+        "vi": "Chúng ta gặp lúc 7 giờ tối."
+      },
+      {
+        "zh": "我先吃晚飯，再複習中文。",
+        "py": "Wǒ xiān chī wǎnfàn, zài fùxí Zhōngwén.",
+        "vi": "Tôi ăn tối trước rồi ôn tiếng Trung."
+      },
+      {
+        "zh": "你星期幾有空？",
+        "py": "Nǐ xīngqí jǐ yǒu kòng?",
+        "vi": "Bạn rảnh vào thứ mấy?"
+      },
+      {
+        "zh": "我們約好早上九點在捷運站見面。",
+        "py": "Wǒmen yuē hǎo zǎoshang jiǔ diǎn zài jiéyùnzhàn jiànmiàn.",
+        "vi": "Chúng ta hẹn gặp lúc 9 giờ sáng ở ga tàu điện."
+      },
+      {
+        "zh": "電影七點半開始，別遲到喔。",
+        "py": "Diànyǐng qī diǎn bàn kāishǐ, bié chídào o.",
+        "vi": "Phim bắt đầu lúc 7 giờ rưỡi, đừng đến muộn nhé."
+      }
+    ],
+    "paragraph": {
+      "zh": "我平常早上六點半起床，七點吃早餐，八點出門。白天我上課或工作，下午五點左右回家。晚上我先吃晚飯，再複習中文。有時候我會看電影或跟朋友聊天。大概十一點半，我就準備睡覺了。",
+      "py": "Wǒ píngcháng zǎoshang liù diǎn bàn qǐchuáng, qī diǎn chī zǎocān, bā diǎn chūmén. Báitiān wǒ shàngkè huò gōngzuò, xiàwǔ wǔ diǎn zuǒyòu huí jiā. Wǎnshang wǒ xiān chī wǎnfàn, zài fùxí Zhōngwén. Yǒu shíhou wǒ huì kàn diànyǐng huò gēn péngyǒu liáotiān. Dàgài shíyī diǎn bàn, wǒ jiù zhǔnbèi shuìjiào le.",
+      "vi": "Tôi thường thức dậy lúc 6:30, ăn sáng lúc 7 giờ và ra khỏi nhà lúc 8 giờ. Ban ngày tôi học hoặc làm, khoảng 5 giờ chiều về nhà. Buổi tối tôi ăn tối rồi ôn tiếng Trung. Đôi khi tôi xem phim hoặc trò chuyện với bạn. Khoảng 11:30 tôi chuẩn bị ngủ."
+    },
+    "coach": "Đọc lịch trình rồi tự thay giờ, hoạt động và ngày trong tuần để nói về một ngày thật của mày.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "你今天晚上有空嗎？",
+        "py": "Nǐ jīntiān wǎnshang yǒu kòng ma?",
+        "vi": "Tối nay bạn rảnh không?"
+      },
+      {
+        "who": "B",
+        "zh": "有啊，怎麼了？",
+        "py": "Yǒu a, zěnme le?",
+        "vi": "Có, sao vậy?"
+      },
+      {
+        "who": "A",
+        "zh": "我們九點去KTV唱歌，好不好？",
+        "py": "Wǒmen jiǔ diǎn qù KTV chànggē, hǎo bu hǎo?",
+        "vi": "Chúng ta đi KTV hát lúc 9 giờ nhé?"
+      },
+      {
+        "who": "B",
+        "zh": "好！八點半在捷運站見。",
+        "py": "Hǎo! Bā diǎn bàn zài jiéyùnzhàn jiàn.",
+        "vi": "Được! 8:30 gặp ở ga tàu điện ngầm."
+      }
+    ],
+    "tasks": [
+      "Kể lịch trình với sáu mốc giờ.",
+      "Hẹn bạn và xác nhận địa điểm.",
+      "Nói một phút về một ngày thường.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "早上",
+        "py": "zǎoshang",
+        "vi": "buổi sáng"
+      },
+      {
+        "zh": "晚上",
+        "py": "wǎnshang",
+        "vi": "buổi tối"
+      },
+      {
+        "zh": "點鐘",
+        "py": "diǎnzhōng",
+        "vi": "giờ"
+      },
+      {
+        "zh": "約",
+        "py": "yuē",
+        "vi": "hẹn"
+      },
+      {
+        "zh": "準時",
+        "py": "zhǔnshí",
+        "vi": "đúng giờ"
+      },
+      {
+        "zh": "中午",
+        "py": "zhōngwǔ",
+        "vi": "buổi trưa"
+      },
+      {
+        "zh": "遲到",
+        "py": "chídào",
+        "vi": "đến muộn"
+      },
+      {
+        "zh": "時間",
+        "py": "shíjiān",
+        "vi": "thời gian"
+      },
+      {
+        "zh": "下午",
+        "py": "xiàwǔ",
+        "vi": "buổi chiều"
+      },
+      {
+        "zh": "約會",
+        "py": "yuēhuì",
+        "vi": "cuộc hẹn"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      },
+      {
+        "zh": "所以",
+        "py": "suǒyǐ",
+        "vi": "cho nên"
+      }
+    ],
+    "grammar": {
+      "title": "時刻 biểu thị thời gian",
+      "explain": "Nói giờ trước, hành động sau: 我早上九點去學校。Thêm 分 để nói phút.\n\n【A2 深入補充｜Giải thích mở rộng】\nTừ chỉ thời gian thường đứng trước động từ hoặc sau chủ ngữ: 我明天上午九點有課. Nói giờ cụ thể dùng 點 và 分; 半 là 30 phút. Khi hẹn, thêm 先/再 hoặc 幾點見面 để làm rõ lịch.",
+      "pattern": "Thời gian + chủ ngữ + động từ."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "我明天上午九點有課，下午要去看醫生。為了不遲到，我打算早一點出門。",
+        "py": "Wǒ míngtiān shàngwǔ jiǔ diǎn yǒu kè, xiàwǔ yào qù kàn yīshēng. Wèile bú chídào, wǒ dǎsuàn zǎo yìdiǎn chūmén.",
+        "vi": "Sáng mai tôi có lớp lúc 9 giờ, buổi chiều phải đi khám bác sĩ. Để không đến muộn, tôi dự định ra ngoài sớm hơn một chút."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "book": 1,
+    "lesson": 8,
+    "title": "坐火車去臺南",
+    "topic": "Phương tiện và cách di chuyển",
+    "goals": [
+      "Nói đi đâu bằng phương tiện gì.",
+      "Hỏi thời gian, giá vé và cách đi.",
+      "So sánh phương tiện nhanh/chậm, rẻ/đắt."
+    ],
+    "examples": [
+      {
+        "zh": "我坐火車去臺南。",
+        "py": "Wǒ zuò huǒchē qù Táinán.",
+        "vi": "Tôi đi tàu hỏa đến Đài Nam."
+      },
+      {
+        "zh": "我每天騎機車上班。",
+        "py": "Wǒ měitiān qí jīchē shàngbān.",
+        "vi": "Mỗi ngày tôi đi xe máy đến chỗ làm."
+      },
+      {
+        "zh": "你怎麼去學校？",
+        "py": "Nǐ zěnme qù xuéxiào?",
+        "vi": "Bạn đến trường bằng cách nào?"
+      },
+      {
+        "zh": "從臺北到臺南要多久？",
+        "py": "Cóng Táiběi dào Táinán yào duō jiǔ?",
+        "vi": "Từ Đài Bắc đến Đài Nam mất bao lâu?"
+      },
+      {
+        "zh": "坐高鐵比較快，但是比較貴。",
+        "py": "Zuò gāotiě bǐjiào kuài, dànshì bǐjiào guì.",
+        "vi": "Đi tàu cao tốc nhanh hơn nhưng đắt hơn."
+      },
+      {
+        "zh": "我想買一張火車票。",
+        "py": "Wǒ xiǎng mǎi yì zhāng huǒchēpiào.",
+        "vi": "Tôi muốn mua một vé tàu."
+      },
+      {
+        "zh": "我們先坐火車到臺南，再搭公車去市區。",
+        "py": "Wǒmen xiān zuò huǒchē dào Táinán, zài dā gōngchē qù shìqū.",
+        "vi": "Chúng tôi đi tàu đến Đài Nam trước, sau đó đi xe buýt vào trung tâm."
+      },
+      {
+        "zh": "請問，下一班車幾點出發？",
+        "py": "Qǐngwèn, xià yì bān chē jǐ diǎn chūfā?",
+        "vi": "Xin hỏi chuyến xe tiếp theo khởi hành lúc mấy giờ?"
+      }
+    ],
+    "paragraph": {
+      "zh": "我平常騎機車去上課或上班，因為很方便。如果要去比較遠的地方，我會坐火車。坐火車不用自己開車，也可以在路上休息。不過，假日買票的人很多，所以我通常會先買票。",
+      "py": "Wǒ píngcháng qí jīchē qù shàngkè huò shàngbān, yīnwèi hěn fāngbiàn. Rúguǒ yào qù bǐjiào yuǎn de dìfang, wǒ huì zuò huǒchē. Zuò huǒchē bú yòng zìjǐ kāichē, yě kěyǐ zài lùshang xiūxi. Búguò, jiàrì mǎi piào de rén hěn duō, suǒyǐ wǒ tōngcháng huì xiān mǎi piào.",
+      "vi": "Thường ngày tôi đi xe máy đến trường hoặc chỗ làm vì tiện. Nếu đi xa, tôi đi tàu hỏa. Đi tàu không cần tự lái và có thể nghỉ ngơi. Tuy nhiên ngày nghỉ đông người mua vé nên tôi thường mua vé trước."
+    },
+    "coach": "Giải thích cách đi từ nhà đến trường/công ty và lý do chọn phương tiện.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "你要怎麼去臺南？",
+        "py": "Nǐ yào zěnme qù Táinán?",
+        "vi": "Bạn định đi Đài Nam bằng cách nào?"
+      },
+      {
+        "who": "B",
+        "zh": "我想坐火車去。",
+        "py": "Wǒ xiǎng zuò huǒchē qù.",
+        "vi": "Tôi muốn đi tàu hỏa."
+      },
+      {
+        "who": "A",
+        "zh": "要坐多久？",
+        "py": "Yào zuò duō jiǔ?",
+        "vi": "Đi mất bao lâu?"
+      },
+      {
+        "who": "B",
+        "zh": "大概三個小時。",
+        "py": "Dàgài sān ge xiǎoshí.",
+        "vi": "Khoảng ba tiếng."
+      }
+    ],
+    "tasks": [
+      "Kể cách đi đến một nơi.",
+      "So sánh xe máy, xe buýt và tàu.",
+      "Đóng vai mua vé và hỏi giờ tàu.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "火車",
+        "py": "huǒchē",
+        "vi": "tàu hỏa"
+      },
+      {
+        "zh": "捷運",
+        "py": "jiéyùn",
+        "vi": "tàu điện MRT"
+      },
+      {
+        "zh": "車站",
+        "py": "chēzhàn",
+        "vi": "nhà ga"
+      },
+      {
+        "zh": "搭車",
+        "py": "dā chē",
+        "vi": "đi xe"
+      },
+      {
+        "zh": "到達",
+        "py": "dàodá",
+        "vi": "đến nơi"
+      },
+      {
+        "zh": "火車站",
+        "py": "huǒchēzhàn",
+        "vi": "ga xe lửa"
+      },
+      {
+        "zh": "高鐵",
+        "py": "gāotiě",
+        "vi": "tàu cao tốc"
+      },
+      {
+        "zh": "車票",
+        "py": "chēpiào",
+        "vi": "vé xe"
+      },
+      {
+        "zh": "出發",
+        "py": "chūfā",
+        "vi": "khởi hành"
+      },
+      {
+        "zh": "公車",
+        "py": "gōngchē",
+        "vi": "xe buýt"
+      },
+      {
+        "zh": "換車",
+        "py": "huàn chē",
+        "vi": "đổi xe"
+      },
+      {
+        "zh": "交通",
+        "py": "jiāotōng",
+        "vi": "giao thông"
+      }
+    ],
+    "grammar": {
+      "title": "搭 + phương tiện + 去 + nơi",
+      "explain": "Dùng 搭火車／坐公車 để nói phương tiện; 去 chỉ hướng đến nơi.\n\n【A2 深入補充｜Giải thích mở rộng】\n搭 + phương tiện + 去 + địa điểm diễn tả cách di chuyển: 我搭捷運去學校. Có thể thay 搭 bằng 坐 tùy phương tiện và thói quen vùng miền. Không bỏ giới từ 去 khi cần nêu điểm đến.",
+      "pattern": "搭／坐 + phương tiện + 去 + địa điểm."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "今天下雨，我決定搭公車去公司。到了車站以後，我才發現要先換車。",
+        "py": "Jīntiān xiàyǔ, wǒ juédìng dā gōngchē qù gōngsī. Dào le chēzhàn yǐhòu, wǒ cái fāxiàn yào xiān huàn chē.",
+        "vi": "Hôm nay trời mưa, tôi quyết định đi xe buýt đến công ty. Sau khi đến bến xe, tôi mới phát hiện phải đổi xe trước."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "book": 1,
+    "lesson": 9,
+    "title": "放假去哪裡玩？",
+    "topic": "Kỳ nghỉ và kế hoạch vui chơi",
+    "goals": [
+      "Nói dự định trong kỳ nghỉ.",
+      "Nói đi đâu, với ai, bao lâu và làm gì.",
+      "Rủ bạn và thảo luận kế hoạch."
+    ],
+    "examples": [
+      {
+        "zh": "放假的時候，我想去臺南玩。",
+        "py": "Fàngjià de shíhou, wǒ xiǎng qù Táinán wán.",
+        "vi": "Khi nghỉ lễ, tôi muốn đến Đài Nam chơi."
+      },
+      {
+        "zh": "你想去哪裡旅行？",
+        "py": "Nǐ xiǎng qù nǎlǐ lǚxíng?",
+        "vi": "Bạn muốn đi du lịch đâu?"
+      },
+      {
+        "zh": "我想跟朋友一起去。",
+        "py": "Wǒ xiǎng gēn péngyǒu yìqǐ qù.",
+        "vi": "Tôi muốn đi cùng bạn bè."
+      },
+      {
+        "zh": "我們打算住兩個晚上。",
+        "py": "Wǒmen dǎsuàn zhù liǎng ge wǎnshang.",
+        "vi": "Chúng tôi dự định ở hai đêm."
+      },
+      {
+        "zh": "如果天氣好，我們就去海邊。",
+        "py": "Rúguǒ tiānqì hǎo, wǒmen jiù qù hǎibiān.",
+        "vi": "Nếu thời tiết đẹp thì chúng ta đi biển."
+      },
+      {
+        "zh": "我想先訂旅館，再買車票。",
+        "py": "Wǒ xiǎng xiān dìng lǚguǎn, zài mǎi chēpiào.",
+        "vi": "Tôi muốn đặt khách sạn trước rồi mua vé."
+      },
+      {
+        "zh": "暑假我打算和朋友去花蓮旅行。",
+        "py": "Shǔjià wǒ dǎsuàn hé péngyǒu qù Huālián lǚxíng.",
+        "vi": "Kỳ nghỉ hè tôi dự định đi du lịch Hoa Liên với bạn."
+      },
+      {
+        "zh": "那裡的風景很漂亮，我想多拍一些照片。",
+        "py": "Nàlǐ de fēngjǐng hěn piàoliang, wǒ xiǎng duō pāi yìxiē zhàopiàn.",
+        "vi": "Phong cảnh ở đó rất đẹp, tôi muốn chụp thêm nhiều ảnh."
+      }
+    ],
+    "paragraph": {
+      "zh": "下個月我有三天假期，打算跟朋友去旅行。我們想去海邊，也想吃當地的美食。我們會先找旅館，再安排每天的行程。如果時間夠，我們還想去附近的景點看看。我很期待這次旅行。",
+      "py": "Xià ge yuè wǒ yǒu sān tiān jiàqī, dǎsuàn gēn péngyǒu qù lǚxíng. Wǒmen xiǎng qù hǎibiān, yě xiǎng chī dāngdì de měishí. Wǒmen huì xiān zhǎo lǚguǎn, zài ānpái měitiān de xíngchéng. Rúguǒ shíjiān gòu, wǒmen hái xiǎng qù fùjìn de jǐngdiǎn kànkan. Wǒ hěn qīdài zhè cì lǚxíng.",
+      "vi": "Tháng sau tôi có ba ngày nghỉ và dự định đi du lịch cùng bạn. Chúng tôi muốn ra biển và ăn món ngon địa phương. Chúng tôi sẽ tìm khách sạn rồi sắp xếp lịch trình. Nếu đủ thời gian, chúng tôi muốn thăm điểm tham quan gần đó. Tôi rất mong chờ chuyến đi."
+    },
+    "coach": "Phát triển kế hoạch theo 5 ý: thời gian, địa điểm, người đi cùng, phương tiện, hoạt động.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "放假你想去哪裡玩？",
+        "py": "Fàngjià nǐ xiǎng qù nǎlǐ wán?",
+        "vi": "Nghỉ lễ bạn muốn đi đâu?"
+      },
+      {
+        "who": "B",
+        "zh": "我想去臺南，聽說那裡的小吃很好吃。",
+        "py": "Wǒ xiǎng qù Táinán, tīngshuō nàlǐ de xiǎochī hěn hǎochī.",
+        "vi": "Tôi muốn đi Đài Nam, nghe nói đồ ăn vặt ở đó ngon."
+      },
+      {
+        "who": "A",
+        "zh": "你要跟誰去？",
+        "py": "Nǐ yào gēn shéi qù?",
+        "vi": "Bạn đi với ai?"
+      },
+      {
+        "who": "B",
+        "zh": "我打算跟兩個朋友一起去。",
+        "py": "Wǒ dǎsuàn gēn liǎng ge péngyǒu yìqǐ qù.",
+        "vi": "Tôi dự định đi cùng hai người bạn."
+      }
+    ],
+    "tasks": [
+      "Lập kế hoạch chuyến đi 2–3 ngày.",
+      "Nói thời gian, địa điểm và hoạt động.",
+      "Nói 8–10 câu về kỳ nghỉ lý tưởng.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "放假",
+        "py": "fàngjià",
+        "vi": "nghỉ lễ"
+      },
+      {
+        "zh": "旅行",
+        "py": "lǚxíng",
+        "vi": "du lịch"
+      },
+      {
+        "zh": "打算",
+        "py": "dǎsuàn",
+        "vi": "dự định"
+      },
+      {
+        "zh": "風景",
+        "py": "fēngjǐng",
+        "vi": "phong cảnh"
+      },
+      {
+        "zh": "旅館",
+        "py": "lǚguǎn",
+        "vi": "khách sạn"
+      },
+      {
+        "zh": "海邊",
+        "py": "hǎibiān",
+        "vi": "bờ biển"
+      },
+      {
+        "zh": "拍照",
+        "py": "pāizhào",
+        "vi": "chụp ảnh"
+      },
+      {
+        "zh": "計畫",
+        "py": "jìhuà",
+        "vi": "kế hoạch"
+      },
+      {
+        "zh": "假期",
+        "py": "jiàqī",
+        "vi": "kỳ nghỉ"
+      },
+      {
+        "zh": "參觀",
+        "py": "cānguān",
+        "vi": "tham quan"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      },
+      {
+        "zh": "所以",
+        "py": "suǒyǐ",
+        "vi": "cho nên"
+      }
+    ],
+    "grammar": {
+      "title": "打算 + động từ",
+      "explain": "打算 diễn tả dự định; 可以 kết hợp để nói kế hoạch có khả năng thực hiện.\n\n【A2 深入補充｜Giải thích mở rộng】\n打算 + động từ/cụm động từ biểu thị kế hoạch đã suy nghĩ. Có thể nói 打算去哪裡？ hoặc 我打算跟朋友去旅行. Phân biệt 打算 (dự định) với 想 (muốn) ở sắc thái kế hoạch cụ thể.",
+      "pattern": "Chủ ngữ + 打算 + động từ."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "暑假時我們打算去臺南旅行，想參觀古蹟，也想吃當地的小吃。出發以前，我會先訂旅館。",
+        "py": "Shǔjià shí wǒmen dǎsuàn qù Táinán lǚxíng, xiǎng cānguān gǔjī, yě xiǎng chī dāngdì de xiǎochī. Chūfā yǐqián, wǒ huì xiān dìng lǚguǎn.",
+        "vi": "Vào kỳ nghỉ hè chúng tôi dự định du lịch Đài Nam, muốn tham quan di tích và ăn món địa phương. Trước khi xuất phát, tôi sẽ đặt khách sạn trước."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "book": 1,
+    "lesson": 10,
+    "title": "臺灣的水果很好吃",
+    "topic": "Trái cây, hương vị và so sánh",
+    "goals": [
+      "Gọi tên trái cây và miêu tả vị.",
+      "Nói thích/không thích loại nào và vì sao.",
+      "So sánh kích thước, giá cả và hương vị."
+    ],
+    "examples": [
+      {
+        "zh": "我最喜歡吃芒果。",
+        "py": "Wǒ zuì xǐhuān chī mángguǒ.",
+        "vi": "Tôi thích ăn xoài nhất."
+      },
+      {
+        "zh": "這個西瓜很甜。",
+        "py": "Zhège xīguā hěn tián.",
+        "vi": "Quả dưa hấu này rất ngọt."
+      },
+      {
+        "zh": "檸檬有一點兒酸。",
+        "py": "Níngméng yǒu yìdiǎnr suān.",
+        "vi": "Chanh hơi chua."
+      },
+      {
+        "zh": "這個蘋果比那個大。",
+        "py": "Zhège píngguǒ bǐ nàge dà.",
+        "vi": "Quả táo này to hơn quả kia."
+      },
+      {
+        "zh": "哪一種水果比較便宜？",
+        "py": "Nǎ yì zhǒng shuǐguǒ bǐjiào piányi?",
+        "vi": "Loại trái cây nào rẻ hơn?"
+      },
+      {
+        "zh": "一公斤多少錢？",
+        "py": "Yì gōngjīn duōshǎo qián?",
+        "vi": "Một ký bao nhiêu tiền?"
+      },
+      {
+        "zh": "這裡的芒果比我家鄉的甜。",
+        "py": "Zhèlǐ de mángguǒ bǐ wǒ jiāxiāng de tián.",
+        "vi": "Xoài ở đây ngọt hơn ở quê tôi."
+      },
+      {
+        "zh": "夏天吃冰涼的西瓜最舒服。",
+        "py": "Xiàtiān chī bīngliáng de xīguā zuì shūfu.",
+        "vi": "Mùa hè ăn dưa hấu mát lạnh là dễ chịu nhất."
+      }
+    ],
+    "paragraph": {
+      "zh": "我喜歡吃很多種水果，最喜歡的是芒果和西瓜。芒果很甜，西瓜又多汁又便宜。跟蘋果比起來，我覺得芒果更好吃。不過，水果有時候很貴，所以我常常買當季的水果。",
+      "py": "Wǒ xǐhuān chī hěn duō zhǒng shuǐguǒ, zuì xǐhuān de shì mángguǒ hé xīguā. Mángguǒ hěn tián, xīguā yòu duōzhī yòu piányi. Gēn píngguǒ bǐ qǐlái, wǒ juéde mángguǒ gèng hǎochī. Búguò, shuǐguǒ yǒu shíhou hěn guì, suǒyǐ wǒ chángcháng mǎi dāngjì de shuǐguǒ.",
+      "vi": "Tôi thích nhiều loại trái cây, thích nhất là xoài và dưa hấu. Xoài ngọt, dưa hấu vừa nhiều nước vừa rẻ. So với táo, tôi thấy xoài ngon hơn. Tuy nhiên trái cây đôi khi đắt nên tôi thường mua trái cây đúng mùa."
+    },
+    "coach": "So sánh hai loại trái cây theo vị, kích thước và giá tiền.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "你喜歡吃什麼水果？",
+        "py": "Nǐ xǐhuān chī shénme shuǐguǒ?",
+        "vi": "Bạn thích ăn trái cây gì?"
+      },
+      {
+        "who": "B",
+        "zh": "我最喜歡吃芒果。",
+        "py": "Wǒ zuì xǐhuān chī mángguǒ.",
+        "vi": "Tôi thích xoài nhất."
+      },
+      {
+        "who": "A",
+        "zh": "芒果甜不甜？",
+        "py": "Mángguǒ tián bu tián?",
+        "vi": "Xoài có ngọt không?"
+      },
+      {
+        "who": "B",
+        "zh": "很甜！你要不要買一個？",
+        "py": "Hěn tián! Nǐ yào bú yào mǎi yí ge?",
+        "vi": "Rất ngọt! Bạn muốn mua một quả không?"
+      }
+    ],
+    "tasks": [
+      "Miêu tả ba loại trái cây.",
+      "Dùng 比 để so sánh.",
+      "Đóng vai mua trái cây ở chợ.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "水果",
+        "py": "shuǐguǒ",
+        "vi": "trái cây"
+      },
+      {
+        "zh": "甜",
+        "py": "tián",
+        "vi": "ngọt"
+      },
+      {
+        "zh": "酸",
+        "py": "suān",
+        "vi": "chua"
+      },
+      {
+        "zh": "新鮮",
+        "py": "xīnxiān",
+        "vi": "tươi"
+      },
+      {
+        "zh": "比較",
+        "py": "bǐjiào",
+        "vi": "tương đối / hơn"
+      },
+      {
+        "zh": "西瓜",
+        "py": "xīguā",
+        "vi": "dưa hấu"
+      },
+      {
+        "zh": "葡萄",
+        "py": "pútao",
+        "vi": "nho"
+      },
+      {
+        "zh": "甜度",
+        "py": "tiándù",
+        "vi": "độ ngọt"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      },
+      {
+        "zh": "所以",
+        "py": "suǒyǐ",
+        "vi": "cho nên"
+      },
+      {
+        "zh": "但是",
+        "py": "dànshì",
+        "vi": "nhưng"
+      },
+      {
+        "zh": "已經",
+        "py": "yǐjīng",
+        "vi": "đã"
+      }
+    ],
+    "grammar": {
+      "title": "A 比 B + tính từ",
+      "explain": "比 dùng so sánh hai đối tượng: 香蕉比蘋果便宜。Không thêm 很 ngay sau 比 trong mẫu cơ bản.\n\n【A2 深入補充｜Giải thích mở rộng】\nA 比 B + tính từ dùng so sánh hơn. Không thêm 很 ngay sau 比 trong mẫu cơ bản. Muốn nói kém hơn có thể dùng 沒有 A 那麼……; mức độ chênh lệch dùng 多了/一點兒.",
+      "pattern": "A + 比 + B + tính từ."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "市場裡有很多新鮮水果，我最喜歡葡萄和西瓜。這個西瓜比那個大，而且很甜。",
+        "py": "Shìchǎng lǐ yǒu hěn duō xīnxiān shuǐguǒ, wǒ zuì xǐhuān pútáo hé xīguā. Zhège xīguā bǐ nàge dà, érqiě hěn tián.",
+        "vi": "Trong chợ có nhiều trái cây tươi, tôi thích nho và dưa hấu nhất. Quả dưa hấu này to hơn quả kia và rất ngọt."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "book": 1,
+    "lesson": 11,
+    "title": "我要租房子",
+    "topic": "Thuê nhà và miêu tả nơi ở",
+    "goals": [
+      "Nói muốn thuê nhà/phòng và tiêu chí.",
+      "Hỏi tiền thuê, vị trí, diện tích, tiện nghi.",
+      "Trao đổi với chủ nhà."
+    ],
+    "examples": [
+      {
+        "zh": "我要租一間房子。",
+        "py": "Wǒ yào zū yì jiān fángzi.",
+        "vi": "Tôi muốn thuê một căn nhà/phòng."
+      },
+      {
+        "zh": "這間房子一個月多少錢？",
+        "py": "Zhè jiān fángzi yí ge yuè duōshǎo qián?",
+        "vi": "Căn nhà này một tháng bao nhiêu tiền?"
+      },
+      {
+        "zh": "我想租離公司近一點兒的房子。",
+        "py": "Wǒ xiǎng zū lí gōngsī jìn yìdiǎnr de fángzi.",
+        "vi": "Tôi muốn thuê nhà gần công ty hơn."
+      },
+      {
+        "zh": "房間裡有床和衣櫃嗎？",
+        "py": "Fángjiān lǐ yǒu chuáng hé yīguì ma?",
+        "vi": "Trong phòng có giường và tủ quần áo không?"
+      },
+      {
+        "zh": "附近有超市和公車站嗎？",
+        "py": "Fùjìn yǒu chāoshì hé gōngchēzhàn ma?",
+        "vi": "Gần đây có siêu thị và trạm xe buýt không?"
+      },
+      {
+        "zh": "水電費包括在房租裡嗎？",
+        "py": "Shuǐdiàn fèi bāokuò zài fángzū lǐ ma?",
+        "vi": "Tiền điện nước đã bao gồm trong tiền thuê chưa?"
+      },
+      {
+        "zh": "這間房子離學校很近，走路就到了。",
+        "py": "Zhè jiān fángzi lí xuéxiào hěn jìn, zǒulù jiù dào le.",
+        "vi": "Căn nhà này rất gần trường, đi bộ là tới."
+      },
+      {
+        "zh": "請問房租包括水電費嗎？",
+        "py": "Qǐngwèn fángzū bāokuò shuǐdiànfèi ma?",
+        "vi": "Xin hỏi tiền thuê nhà có bao gồm điện nước không?"
+      }
+    ],
+    "paragraph": {
+      "zh": "如果我要在臺灣讀書，我想租一間離學校近的房子。房間不用很大，但是要乾淨、安靜。附近最好有便利商店和公車站。我也想先問清楚房租、水電費和押金，再決定要不要租。",
+      "py": "Rúguǒ wǒ yào zài Táiwān dúshū, wǒ xiǎng zū yì jiān lí xuéxiào jìn de fángzi. Fángjiān bú yòng hěn dà, dànshì yào gānjìng, ānjìng. Fùjìn zuì hǎo yǒu biànlì shāngdiàn hé gōngchēzhàn. Wǒ yě xiǎng xiān wèn qīngchu fángzū, shuǐdiàn fèi hé yājīn, zài juédìng yào bú yào zū.",
+      "vi": "Nếu học ở Đài Loan, tôi muốn thuê nhà gần trường. Phòng không cần lớn nhưng phải sạch và yên tĩnh. Gần đó nên có cửa hàng tiện lợi và trạm xe buýt. Tôi muốn hỏi rõ tiền thuê, điện nước và tiền đặt cọc trước khi quyết định."
+    },
+    "coach": "Tập mô tả căn phòng mong muốn: vị trí, giá, tiện nghi, môi trường và lý do.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "這間房子可以租嗎？",
+        "py": "Zhè jiān fángzi kěyǐ zū ma?",
+        "vi": "Căn nhà này có thể thuê không?"
+      },
+      {
+        "who": "B",
+        "zh": "可以，一個月一萬塊。",
+        "py": "Kěyǐ, yí ge yuè yí wàn kuài.",
+        "vi": "Được, một tháng 10.000."
+      },
+      {
+        "who": "A",
+        "zh": "水電費要另外付嗎？",
+        "py": "Shuǐdiàn fèi yào lìngwài fù ma?",
+        "vi": "Tiền điện nước trả riêng à?"
+      },
+      {
+        "who": "B",
+        "zh": "對，水電費要另外付。",
+        "py": "Duì, shuǐdiàn fèi yào lìngwài fù.",
+        "vi": "Đúng, tiền điện nước trả riêng."
+      }
+    ],
+    "tasks": [
+      "Nêu năm tiêu chí thuê nhà.",
+      "Hỏi giá, điện nước, tiền cọc và vị trí.",
+      "Đóng vai xem phòng.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "租",
+        "py": "zū",
+        "vi": "thuê"
+      },
+      {
+        "zh": "房子",
+        "py": "fángzi",
+        "vi": "nhà"
+      },
+      {
+        "zh": "房間",
+        "py": "fángjiān",
+        "vi": "phòng"
+      },
+      {
+        "zh": "房租",
+        "py": "fángzū",
+        "vi": "tiền thuê nhà"
+      },
+      {
+        "zh": "廚房",
+        "py": "chúfáng",
+        "vi": "nhà bếp"
+      },
+      {
+        "zh": "浴室",
+        "py": "yùshì",
+        "vi": "phòng tắm"
+      },
+      {
+        "zh": "押金",
+        "py": "yājīn",
+        "vi": "tiền đặt cọc"
+      },
+      {
+        "zh": "房東",
+        "py": "fángdōng",
+        "vi": "chủ nhà"
+      },
+      {
+        "zh": "房客",
+        "py": "fángkè",
+        "vi": "người thuê nhà"
+      },
+      {
+        "zh": "客廳",
+        "py": "kètīng",
+        "vi": "phòng khách"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      },
+      {
+        "zh": "所以",
+        "py": "suǒyǐ",
+        "vi": "cho nên"
+      }
+    ],
+    "grammar": {
+      "title": "想租 / 要租",
+      "explain": "租 là thuê; lượng từ 間 dùng cho phòng: 一間房子／一間房間.\n\n【A2 深入補充｜Giải thích mở rộng】\n想租/要租 + loại nhà hoặc căn hộ. Khi hỏi điều kiện thuê, dùng 房租多少？、有沒有家具？、可以養寵物嗎？ Chú ý phân biệt 想 (mong muốn) và 要 (nhu cầu/dự định rõ hơn).",
+      "pattern": "Động từ + tân ngữ; số + 間 + danh từ."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "我想租一間有廚房的房子，最好離公司近一點。看房子時，我會先問房租和押金。",
+        "py": "Wǒ xiǎng zū yì jiān yǒu chúfáng de fángzi, zuì hǎo lí gōngsī jìn yìdiǎn. Kàn fángzi shí, wǒ huì xiān wèn fángzū hé yājīn.",
+        "vi": "Tôi muốn thuê một căn nhà có bếp, tốt nhất là gần công ty hơn một chút. Khi xem nhà, tôi sẽ hỏi tiền thuê và tiền đặt cọc trước."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "book": 1,
+    "lesson": 12,
+    "title": "你計畫在臺灣學多久的中文？",
+    "topic": "Thời lượng học và kế hoạch học tiếng Trung",
+    "goals": [
+      "Nói học một việc trong bao lâu.",
+      "Hỏi thời lượng của hành động.",
+      "Kể quá trình học và kế hoạch tương lai."
+    ],
+    "examples": [
+      {
+        "zh": "我學中文學了兩年。",
+        "py": "Wǒ xué Zhōngwén xué le liǎng nián.",
+        "vi": "Tôi học tiếng Trung được hai năm."
+      },
+      {
+        "zh": "你學中文多久了？",
+        "py": "Nǐ xué Zhōngwén duō jiǔ le?",
+        "vi": "Bạn học tiếng Trung bao lâu rồi?"
+      },
+      {
+        "zh": "我每天學一個小時。",
+        "py": "Wǒ měitiān xué yí ge xiǎoshí.",
+        "vi": "Mỗi ngày tôi học một tiếng."
+      },
+      {
+        "zh": "我打算在臺灣學一年中文。",
+        "py": "Wǒ dǎsuàn zài Táiwān xué yì nián Zhōngwén.",
+        "vi": "Tôi dự định học tiếng Trung ở Đài Loan một năm."
+      },
+      {
+        "zh": "學中文最難的是聽力和發音。",
+        "py": "Xué Zhōngwén zuì nán de shì tīnglì hé fāyīn.",
+        "vi": "Phần khó nhất là nghe và phát âm."
+      },
+      {
+        "zh": "我希望可以說得更流利。",
+        "py": "Wǒ xīwàng kěyǐ shuō de gèng liúlì.",
+        "vi": "Tôi hy vọng có thể nói lưu loát hơn."
+      },
+      {
+        "zh": "你打算在臺灣學中文學多久？",
+        "py": "Nǐ dǎsuàn zài Táiwān xué Zhōngwén xué duōjiǔ?",
+        "vi": "Bạn dự định học tiếng Trung ở Đài Loan trong bao lâu?"
+      },
+      {
+        "zh": "我希望一年以後中文能進步很多。",
+        "py": "Wǒ xīwàng yì nián yǐhòu Zhōngwén néng jìnbù hěn duō.",
+        "vi": "Tôi hy vọng sau một năm tiếng Trung sẽ tiến bộ nhiều."
+      }
+    ],
+    "paragraph": {
+      "zh": "剛開始學中文的時候，我覺得漢字和聲調很難。現在我每天背單字、讀課文，也練習聽力和口說。我計畫繼續學中文，希望以後可以在臺灣生活和讀書，跟當地人自然地聊天。",
+      "py": "Gāng kāishǐ xué Zhōngwén de shíhou, wǒ juéde Hànzì hé shēngdiào hěn nán. Xiànzài wǒ měitiān bèi dānzì, dú kèwén, yě liànxí tīnglì hé kǒushuō. Wǒ jìhuà jìxù xué Zhōngwén, xīwàng yǐhòu kěyǐ zài Táiwān shēnghuó hé dúshū, gēn dāngdì rén zìrán de liáotiān.",
+      "vi": "Lúc mới học tiếng Trung, tôi thấy chữ Hán và thanh điệu rất khó. Hiện tại mỗi ngày tôi học từ mới, đọc bài khóa và luyện nghe nói. Tôi dự định tiếp tục học, hy vọng sau này có thể sống và học tập ở Đài Loan, trò chuyện tự nhiên với người địa phương."
+    },
+    "coach": "Nói theo ba mốc: lúc mới học → cách học hiện tại → mục tiêu sắp tới.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "你計畫在臺灣學多久的中文？",
+        "py": "Nǐ jìhuà zài Táiwān xué duō jiǔ de Zhōngwén?",
+        "vi": "Bạn dự định học tiếng Trung ở Đài Loan bao lâu?"
+      },
+      {
+        "who": "B",
+        "zh": "我想先學一年。",
+        "py": "Wǒ xiǎng xiān xué yì nián.",
+        "vi": "Tôi muốn học trước một năm."
+      },
+      {
+        "who": "A",
+        "zh": "你每天學多久？",
+        "py": "Nǐ měitiān xué duō jiǔ?",
+        "vi": "Mỗi ngày bạn học bao lâu?"
+      },
+      {
+        "who": "B",
+        "zh": "我每天至少學一個小時。",
+        "py": "Wǒ měitiān zhìshǎo xué yí ge xiǎoshí.",
+        "vi": "Mỗi ngày tôi học ít nhất một tiếng."
+      }
+    ],
+    "tasks": [
+      "Nói thời gian học và thời gian học mỗi ngày.",
+      "Giải thích phần khó nhất và cách cải thiện.",
+      "Trình bày kế hoạch học tập một phút.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "計畫",
+        "py": "jìhuà",
+        "vi": "kế hoạch"
+      },
+      {
+        "zh": "多久",
+        "py": "duōjiǔ",
+        "vi": "bao lâu"
+      },
+      {
+        "zh": "學期",
+        "py": "xuéqí",
+        "vi": "học kỳ"
+      },
+      {
+        "zh": "繼續",
+        "py": "jìxù",
+        "vi": "tiếp tục"
+      },
+      {
+        "zh": "程度",
+        "py": "chéngdù",
+        "vi": "trình độ"
+      },
+      {
+        "zh": "半年",
+        "py": "bàn nián",
+        "vi": "nửa năm"
+      },
+      {
+        "zh": "課程",
+        "py": "kèchéng",
+        "vi": "khóa học"
+      },
+      {
+        "zh": "進步",
+        "py": "jìnbù",
+        "vi": "tiến bộ"
+      },
+      {
+        "zh": "複習",
+        "py": "fùxí",
+        "vi": "ôn tập"
+      },
+      {
+        "zh": "生詞",
+        "py": "shēngcí",
+        "vi": "từ mới"
+      },
+      {
+        "zh": "課文",
+        "py": "kèwén",
+        "vi": "bài khóa"
+      },
+      {
+        "zh": "每天",
+        "py": "měitiān",
+        "vi": "mỗi ngày"
+      },
+      {
+        "zh": "花時間",
+        "py": "huā shíjiān",
+        "vi": "dành thời gian"
+      }
+    ],
+    "grammar": {
+      "title": "多久",
+      "explain": "多久 hỏi khoảng thời gian; 學了多久 hỏi thời gian đã học, 學多久 hỏi dự kiến/khoảng thời gian.\n\n【A2 深入補充｜Giải thích mở rộng】\n多久 hỏi khoảng thời gian kéo dài: 你學中文學了多久？ Trả lời bằng thời lượng như 三個月、兩年. Phân biệt 多久 (bao lâu) với 什麼時候 (khi nào).",
+      "pattern": "Động từ + 多久."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "我每天花一個小時學中文，先複習生詞，再讀課文。最近我覺得聽力和閱讀都進步了。",
+        "py": "Wǒ měitiān huā yí ge xiǎoshí xué Zhōngwén, xiān fùxí shēngcí, zài dú kèwén. Zuìjìn wǒ juéde tīnglì hé yuèdú dōu jìnbù le.",
+        "vi": "Mỗi ngày tôi dành một tiếng học tiếng Trung, trước tiên ôn từ mới rồi đọc bài khóa. Gần đây tôi cảm thấy kỹ năng nghe và đọc đều tiến bộ."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "book": 1,
+    "lesson": 13,
+    "title": "生日快樂",
+    "topic": "Ngày sinh, tuổi và tiệc sinh nhật",
+    "goals": [
+      "Nói ngày sinh và tuổi.",
+      "Hỏi ngày sinh người khác.",
+      "Kể hoạt động, quà tặng và lời chúc sinh nhật."
+    ],
+    "examples": [
+      {
+        "zh": "我的生日是六月二十九號。",
+        "py": "Wǒ de shēngrì shì liù yuè èrshíjiǔ hào.",
+        "vi": "Sinh nhật tôi là ngày 29 tháng 6."
+      },
+      {
+        "zh": "你幾月幾號生日？",
+        "py": "Nǐ jǐ yuè jǐ hào shēngrì?",
+        "vi": "Sinh nhật bạn ngày tháng mấy?"
+      },
+      {
+        "zh": "我今年二十一歲。",
+        "py": "Wǒ jīnnián èrshíyī suì.",
+        "vi": "Năm nay tôi 21 tuổi."
+      },
+      {
+        "zh": "生日快樂！",
+        "py": "Shēngrì kuàilè!",
+        "vi": "Chúc mừng sinh nhật!"
+      },
+      {
+        "zh": "朋友送我一本書。",
+        "py": "Péngyǒu sòng wǒ yì běn shū.",
+        "vi": "Bạn tặng tôi một quyển sách."
+      },
+      {
+        "zh": "去年生日我跟家人一起吃飯。",
+        "py": "Qùnián shēngrì wǒ gēn jiārén yìqǐ chīfàn.",
+        "vi": "Sinh nhật năm ngoái tôi ăn cơm cùng gia đình."
+      },
+      {
+        "zh": "你想怎麼慶祝你的生日？",
+        "py": "Nǐ xiǎng zěnme qìngzhù nǐ de shēngrì?",
+        "vi": "Bạn muốn tổ chức sinh nhật như thế nào?"
+      },
+      {
+        "zh": "朋友送我一本中文書當生日禮物。",
+        "py": "Péngyǒu sòng wǒ yì běn Zhōngwén shū dāng shēngrì lǐwù.",
+        "vi": "Bạn tặng tôi một quyển sách tiếng Trung làm quà sinh nhật."
+      }
+    ],
+    "paragraph": {
+      "zh": "我的生日是六月二十九號。今年生日的時候，我想跟家人和朋友一起吃飯。如果有時間，我們可以去餐廳，也可以在家裡買蛋糕。我不需要很貴的禮物，只希望大家平安、健康，能一起度過開心的一天。",
+      "py": "Wǒ de shēngrì shì liù yuè èrshíjiǔ hào. Jīnnián shēngrì de shíhou, wǒ xiǎng gēn jiārén hé péngyǒu yìqǐ chīfàn. Rúguǒ yǒu shíjiān, wǒmen kěyǐ qù cāntīng, yě kěyǐ zài jiālǐ mǎi dàngāo. Wǒ bú xūyào hěn guì de lǐwù, zhǐ xīwàng dàjiā píng'ān, jiànkāng, néng yìqǐ dùguò kāixīn de yì tiān.",
+      "vi": "Sinh nhật tôi là ngày 29 tháng 6. Năm nay tôi muốn ăn cơm cùng gia đình và bạn bè. Nếu có thời gian, chúng tôi có thể đến nhà hàng hoặc mua bánh kem về nhà. Tôi không cần quà đắt tiền, chỉ hy vọng mọi người bình an, khỏe mạnh và có một ngày vui."
+    },
+    "coach": "Kể sinh nhật gần nhất: ngày nào, với ai, làm gì, nhận quà gì và cảm thấy thế nào.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "你的生日是什麼時候？",
+        "py": "Nǐ de shēngrì shì shénme shíhou?",
+        "vi": "Sinh nhật bạn khi nào?"
+      },
+      {
+        "who": "B",
+        "zh": "六月二十九號。",
+        "py": "Liù yuè èrshíjiǔ hào.",
+        "vi": "Ngày 29 tháng 6."
+      },
+      {
+        "who": "A",
+        "zh": "你今年想怎麼過生日？",
+        "py": "Nǐ jīnnián xiǎng zěnme guò shēngrì?",
+        "vi": "Năm nay bạn muốn tổ chức thế nào?"
+      },
+      {
+        "who": "B",
+        "zh": "我想跟朋友一起吃飯、唱歌。",
+        "py": "Wǒ xiǎng gēn péngyǒu yìqǐ chīfàn, chànggē.",
+        "vi": "Tôi muốn ăn uống và ca hát cùng bạn bè."
+      }
+    ],
+    "tasks": [
+      "Nói ngày sinh và tuổi.",
+      "Kể sinh nhật năm trước hoặc kế hoạch năm nay.",
+      "Viết và đọc đoạn 6–8 câu.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "生日",
+        "py": "shēngrì",
+        "vi": "sinh nhật"
+      },
+      {
+        "zh": "年紀",
+        "py": "niánjì",
+        "vi": "tuổi tác"
+      },
+      {
+        "zh": "蛋糕",
+        "py": "dàngāo",
+        "vi": "bánh kem"
+      },
+      {
+        "zh": "禮物",
+        "py": "lǐwù",
+        "vi": "quà"
+      },
+      {
+        "zh": "聚會",
+        "py": "jùhuì",
+        "vi": "buổi tụ họp"
+      },
+      {
+        "zh": "慶祝",
+        "py": "qìngzhù",
+        "vi": "chúc mừng"
+      },
+      {
+        "zh": "歲",
+        "py": "suì",
+        "vi": "tuổi"
+      },
+      {
+        "zh": "派對",
+        "py": "pàiduì",
+        "vi": "bữa tiệc"
+      },
+      {
+        "zh": "祝福",
+        "py": "zhùfú",
+        "vi": "lời chúc"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      },
+      {
+        "zh": "所以",
+        "py": "suǒyǐ",
+        "vi": "cho nên"
+      },
+      {
+        "zh": "但是",
+        "py": "dànshì",
+        "vi": "nhưng"
+      }
+    ],
+    "grammar": {
+      "title": "幾歲 / 多大",
+      "explain": "幾歲 thường hỏi tuổi; 生日快到了 diễn tả sinh nhật sắp đến.\n\n【A2 深入補充｜Giải thích mở rộng】\n幾歲 thường dùng hỏi tuổi trẻ em hoặc ngữ cảnh thân mật; 多大 dùng rộng hơn, lịch sự hơn tùy ngữ cảnh. Khi nói sinh nhật dùng 生日是幾月幾號？; tuổi thường nói 我二十歲.",
+      "pattern": "Chủ ngữ + 幾歲？／多大？"
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "下星期是妹妹的生日，我想買一個蛋糕和一份禮物。晚上我們會在家裡一起慶祝。",
+        "py": "Xià xīngqí shì mèimei de shēngrì, wǒ xiǎng mǎi yí ge dàngāo hé yí fèn lǐwù. Wǎnshàng wǒmen huì zài jiālǐ yìqǐ qìngzhù.",
+        "vi": "Tuần sau là sinh nhật em gái, tôi muốn mua một chiếc bánh kem và một món quà. Buổi tối chúng tôi sẽ cùng chúc mừng ở nhà."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "book": 1,
+    "lesson": 14,
+    "title": "天氣這麼冷！",
+    "topic": "Thời tiết, mùa và cảm nhận",
+    "goals": [
+      "Miêu tả nóng, lạnh, mưa, nắng và gió.",
+      "Nói thời tiết quê nhà và nơi khác.",
+      "Nói mùa yêu thích và hoạt động phù hợp."
+    ],
+    "examples": [
+      {
+        "zh": "今天天氣很好。",
+        "py": "Jīntiān tiānqì hěn hǎo.",
+        "vi": "Hôm nay thời tiết rất đẹp."
+      },
+      {
+        "zh": "外面正在下雨。",
+        "py": "Wàimiàn zhèngzài xià yǔ.",
+        "vi": "Bên ngoài đang mưa."
+      },
+      {
+        "zh": "冬天很冷，夏天很熱。",
+        "py": "Dōngtiān hěn lěng, xiàtiān hěn rè.",
+        "vi": "Mùa đông lạnh, mùa hè nóng."
+      },
+      {
+        "zh": "你喜歡什麼季節？",
+        "py": "Nǐ xǐhuān shénme jìjié?",
+        "vi": "Bạn thích mùa nào?"
+      },
+      {
+        "zh": "今天比昨天冷。",
+        "py": "Jīntiān bǐ zuótiān lěng.",
+        "vi": "Hôm nay lạnh hơn hôm qua."
+      },
+      {
+        "zh": "出門以前，記得帶雨傘。",
+        "py": "Chūmén yǐqián, jìde dài yǔsǎn.",
+        "vi": "Trước khi ra ngoài, nhớ mang ô."
+      },
+      {
+        "zh": "今天氣溫這麼低，出門要穿外套。",
+        "py": "Jīntiān qìwēn zhème dī, chūmén yào chuān wàitào.",
+        "vi": "Hôm nay nhiệt độ thấp thế này, ra ngoài phải mặc áo khoác."
+      },
+      {
+        "zh": "外面正在下雨，記得帶傘。",
+        "py": "Wàimiàn zhèngzài xiàyǔ, jìde dài sǎn.",
+        "vi": "Bên ngoài đang mưa, nhớ mang ô nhé."
+      }
+    ],
+    "paragraph": {
+      "zh": "我住在越南北寧。這裡夏天很熱，有時候常常下雨。冬天比較冷，早上和晚上需要穿外套。我最喜歡秋天，因為天氣不太熱，也不太冷，很適合出去散步。",
+      "py": "Wǒ zhù zài Yuènán Běiníng. Zhèlǐ xiàtiān hěn rè, yǒu shíhou chángcháng xià yǔ. Dōngtiān bǐjiào lěng, zǎoshang hé wǎnshang xūyào chuān wàitào. Wǒ zuì xǐhuān qiūtiān, yīnwèi tiānqì bú tài rè, yě bú tài lěng, hěn shìhé chūqù sànbù.",
+      "vi": "Tôi sống ở Bắc Ninh, Việt Nam. Mùa hè rất nóng và đôi khi mưa nhiều. Mùa đông tương đối lạnh, sáng và tối cần mặc áo khoác. Tôi thích mùa thu nhất vì không quá nóng cũng không quá lạnh, rất thích hợp đi dạo."
+    },
+    "coach": "So sánh hai mùa ở Bắc Ninh và nói mùa mình thích nhất.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "今天外面冷不冷？",
+        "py": "Jīntiān wàimiàn lěng bu lěng?",
+        "vi": "Hôm nay bên ngoài lạnh không?"
+      },
+      {
+        "who": "B",
+        "zh": "有一點兒冷，而且風很大。",
+        "py": "Yǒu yìdiǎnr lěng, érqiě fēng hěn dà.",
+        "vi": "Hơi lạnh, hơn nữa gió rất lớn."
+      },
+      {
+        "who": "A",
+        "zh": "那你出門要穿外套。",
+        "py": "Nà nǐ chūmén yào chuān wàitào.",
+        "vi": "Vậy ra ngoài bạn nên mặc áo khoác."
+      },
+      {
+        "who": "B",
+        "zh": "好，謝謝你提醒我。",
+        "py": "Hǎo, xièxie nǐ tíxǐng wǒ.",
+        "vi": "Được, cảm ơn bạn đã nhắc."
+      }
+    ],
+    "tasks": [
+      "Miêu tả thời tiết hôm nay.",
+      "So sánh hai mùa hoặc hai địa phương.",
+      "Nói một phút về mùa yêu thích.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "天氣",
+        "py": "tiānqì",
+        "vi": "thời tiết"
+      },
+      {
+        "zh": "冷",
+        "py": "lěng",
+        "vi": "lạnh"
+      },
+      {
+        "zh": "熱",
+        "py": "rè",
+        "vi": "nóng"
+      },
+      {
+        "zh": "下雨",
+        "py": "xiàyǔ",
+        "vi": "mưa"
+      },
+      {
+        "zh": "季節",
+        "py": "jìjié",
+        "vi": "mùa"
+      },
+      {
+        "zh": "氣溫",
+        "py": "qìwēn",
+        "vi": "nhiệt độ"
+      },
+      {
+        "zh": "颳風",
+        "py": "guāfēng",
+        "vi": "gió thổi"
+      },
+      {
+        "zh": "外套",
+        "py": "wàitào",
+        "vi": "áo khoác"
+      },
+      {
+        "zh": "帶傘",
+        "py": "dài sǎn",
+        "vi": "mang ô"
+      },
+      {
+        "zh": "晴天",
+        "py": "qíngtiān",
+        "vi": "trời nắng"
+      },
+      {
+        "zh": "颱風",
+        "py": "táifēng",
+        "vi": "bão"
+      },
+      {
+        "zh": "涼快",
+        "py": "liángkuai",
+        "vi": "mát mẻ"
+      },
+      {
+        "zh": "溫度",
+        "py": "wēndù",
+        "vi": "nhiệt độ"
+      }
+    ],
+    "grammar": {
+      "title": "這麼 / 那麼",
+      "explain": "這麼冷 nhấn mạnh mức độ gần người nói; 那麼 dùng mức độ được nhắc đến hoặc ở xa.\n\n【A2 深入補充｜Giải thích mở rộng】\n這麼/那麼 đứng trước tính từ hoặc cụm chỉ mức độ, lần lượt gắn với điều gần người nói hoặc điều được nhắc đến/xa hơn. Ví dụ: 今天怎麼這麼熱？ Tránh dùng thay cho 這個/那個 khi cần chỉ định danh từ.",
+      "pattern": "這麼／那麼 + tính từ."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "今天的天氣很好，早上很涼快，下午卻變得很熱。聽說明天可能下雨，所以我會帶傘。",
+        "py": "Jīntiān de tiānqì hěn hǎo, zǎoshang hěn liángkuai, xiàwǔ què biàn de hěn rè. Tīngshuō míngtiān kěnéng xiàyǔ, suǒyǐ wǒ huì dài sǎn.",
+        "vi": "Thời tiết hôm nay rất đẹp, buổi sáng mát mẻ nhưng buổi chiều lại trở nên nóng. Nghe nói ngày mai có thể mưa nên tôi sẽ mang ô."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "book": 1,
+    "lesson": 15,
+    "title": "我很不舒服",
+    "topic": "Sức khỏe và triệu chứng",
+    "goals": [
+      "Nói cảm giác không khỏe và triệu chứng.",
+      "Chỉ bộ phận cơ thể bị đau.",
+      "Hỏi thăm sức khỏe và khuyên nghỉ ngơi."
+    ],
+    "examples": [
+      {
+        "zh": "我今天不太舒服。",
+        "py": "Wǒ jīntiān bú tài shūfu.",
+        "vi": "Hôm nay tôi không khỏe lắm."
+      },
+      {
+        "zh": "我頭很痛。",
+        "py": "Wǒ tóu hěn tòng.",
+        "vi": "Tôi đau đầu."
+      },
+      {
+        "zh": "我有一點兒發燒。",
+        "py": "Wǒ yǒu yìdiǎnr fāshāo.",
+        "vi": "Tôi hơi bị sốt."
+      },
+      {
+        "zh": "你怎麼了？",
+        "py": "Nǐ zěnme le?",
+        "vi": "Bạn bị làm sao vậy?"
+      },
+      {
+        "zh": "你應該多休息、多喝水。",
+        "py": "Nǐ yīnggāi duō xiūxi, duō hē shuǐ.",
+        "vi": "Bạn nên nghỉ ngơi và uống nhiều nước."
+      },
+      {
+        "zh": "我想去看醫生。",
+        "py": "Wǒ xiǎng qù kàn yīshēng.",
+        "vi": "Tôi muốn đi khám bác sĩ."
+      },
+      {
+        "zh": "我今天頭很痛，可能感冒了。",
+        "py": "Wǒ jīntiān tóu hěn tòng, kěnéng gǎnmào le.",
+        "vi": "Hôm nay tôi đau đầu, có lẽ bị cảm rồi."
+      },
+      {
+        "zh": "如果不舒服，就應該去看醫生。",
+        "py": "Rúguǒ bù shūfu, jiù yīnggāi qù kàn yīshēng.",
+        "vi": "Nếu không khỏe thì nên đi khám."
+      }
+    ],
+    "paragraph": {
+      "zh": "昨天晚上我睡得不太好，今天早上起床以後覺得頭很痛，身體也沒有力氣。我先喝了一些水，休息了一下。如果還是不舒服，我就去看醫生。身體不舒服的時候，應該好好休息，不要太累。",
+      "py": "Zuótiān wǎnshang wǒ shuì de bú tài hǎo, jīntiān zǎoshang qǐchuáng yǐhòu juéde tóu hěn tòng, shēntǐ yě méiyǒu lìqi. Wǒ xiān hē le yìxiē shuǐ, xiūxi le yíxià. Rúguǒ háishi bú shūfu, wǒ jiù qù kàn yīshēng. Shēntǐ bú shūfu de shíhou, yīnggāi hǎohǎo xiūxi, bú yào tài lèi.",
+      "vi": "Tối qua tôi ngủ không ngon. Sáng nay thức dậy tôi đau đầu và cơ thể không có sức. Tôi uống một ít nước rồi nghỉ ngơi. Nếu vẫn không khỏe, tôi sẽ đi khám. Khi không khỏe, nên nghỉ ngơi và đừng quá mệt."
+    },
+    "coach": "Trình bày triệu chứng theo thứ tự: bị gì → từ khi nào → đã làm gì → cần giúp đỡ ra sao.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "你怎麼了？看起來不太舒服。",
+        "py": "Nǐ zěnme le? Kàn qǐlái bú tài shūfu.",
+        "vi": "Bạn bị sao? Trông không khỏe."
+      },
+      {
+        "who": "B",
+        "zh": "我頭痛，而且有一點兒發燒。",
+        "py": "Wǒ tóutòng, érqiě yǒu yìdiǎnr fāshāo.",
+        "vi": "Tôi đau đầu và hơi sốt."
+      },
+      {
+        "who": "A",
+        "zh": "你應該去看醫生。",
+        "py": "Nǐ yīnggāi qù kàn yīshēng.",
+        "vi": "Bạn nên đi khám."
+      },
+      {
+        "who": "B",
+        "zh": "好，我先休息一下，謝謝。",
+        "py": "Hǎo, wǒ xiān xiūxi yíxià, xièxie.",
+        "vi": "Được, tôi nghỉ một lát trước, cảm ơn."
+      }
+    ],
+    "tasks": [
+      "Mô tả ba triệu chứng.",
+      "Hỏi thăm và đưa lời khuyên.",
+      "Đóng vai bệnh nhân và nhân viên phòng khám.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "不舒服",
+        "py": "bù shūfu",
+        "vi": "không khỏe"
+      },
+      {
+        "zh": "頭痛",
+        "py": "tóutòng",
+        "vi": "đau đầu"
+      },
+      {
+        "zh": "發燒",
+        "py": "fāshāo",
+        "vi": "sốt"
+      },
+      {
+        "zh": "休息",
+        "py": "xiūxi",
+        "vi": "nghỉ ngơi"
+      },
+      {
+        "zh": "看醫生",
+        "py": "kàn yīshēng",
+        "vi": "đi khám"
+      },
+      {
+        "zh": "感冒",
+        "py": "gǎnmào",
+        "vi": "cảm cúm"
+      },
+      {
+        "zh": "咳嗽",
+        "py": "késou",
+        "vi": "ho"
+      },
+      {
+        "zh": "藥",
+        "py": "yào",
+        "vi": "thuốc"
+      },
+      {
+        "zh": "健康",
+        "py": "jiànkāng",
+        "vi": "sức khỏe"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      },
+      {
+        "zh": "所以",
+        "py": "suǒyǐ",
+        "vi": "cho nên"
+      },
+      {
+        "zh": "但是",
+        "py": "dànshì",
+        "vi": "nhưng"
+      }
+    ],
+    "grammar": {
+      "title": "身體 + 不舒服",
+      "explain": "我頭痛／我發燒 nêu triệu chứng; 應該去看醫生 đưa lời khuyên.\n\n【A2 深入補充｜Giải thích mở rộng】\n身體不舒服 là cách nói chung khi thấy không khỏe. Mô tả triệu chứng bằng 我頭痛/我發燒; khuyên dùng 應該休息、最好去看醫生. Nội dung này là ngôn ngữ giao tiếp, không thay thế tư vấn y tế.",
+      "pattern": "Chủ ngữ + triệu chứng; 應該 + động từ."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "昨天我有點發燒，也一直咳嗽。醫生叫我多休息、多喝水，還要按時吃藥。",
+        "py": "Zuótiān wǒ yǒudiǎn fāshāo, yě yìzhí késou. Yīshēng jiào wǒ duō xiūxi, duō hē shuǐ, hái yào ànshí chī yào.",
+        "vi": "Hôm qua tôi hơi sốt và ho liên tục. Bác sĩ bảo tôi nghỉ ngơi nhiều, uống nhiều nước và uống thuốc đúng giờ."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "book": 2,
+    "lesson": 1,
+    "title": "請問，到師大怎麼走？",
+    "topic": "Hỏi đường và chỉ đường",
+    "goals": [
+      "Hỏi đường đến địa điểm.",
+      "Chỉ đường bằng đi thẳng, rẽ trái/phải, đi qua.",
+      "Nói khoảng cách và thời gian đi bộ."
+    ],
+    "examples": [
+      {
+        "zh": "請問，師大怎麼走？",
+        "py": "Qǐngwèn, Shīdà zěnme zǒu?",
+        "vi": "Xin hỏi, đi đến Đại học Sư phạm thế nào?"
+      },
+      {
+        "zh": "一直往前走，到路口再左轉。",
+        "py": "Yìzhí wǎng qián zǒu, dào lùkǒu zài zuǒ zhuǎn.",
+        "vi": "Đi thẳng, đến ngã tư rồi rẽ trái."
+      },
+      {
+        "zh": "捷運站在你的右手邊。",
+        "py": "Jiéyùnzhàn zài nǐ de yòushǒubiān.",
+        "vi": "Ga tàu điện ngầm ở bên tay phải bạn."
+      },
+      {
+        "zh": "過了紅綠燈就到了。",
+        "py": "Guò le hónglǜdēng jiù dào le.",
+        "vi": "Qua đèn giao thông là đến."
+      },
+      {
+        "zh": "從這裡走過去大概要十分鐘。",
+        "py": "Cóng zhèlǐ zǒu guòqù dàgài yào shí fēnzhōng.",
+        "vi": "Đi bộ từ đây khoảng 10 phút."
+      },
+      {
+        "zh": "如果找不到，可以再問路人。",
+        "py": "Rúguǒ zhǎo bú dào, kěyǐ zài wèn lùrén.",
+        "vi": "Nếu không tìm thấy, có thể hỏi người đi đường."
+      },
+      {
+        "zh": "一直往前走，到了路口再左轉。",
+        "py": "Yìzhí wǎng qián zǒu, dào le lùkǒu zài zuǒzhuǎn.",
+        "vi": "Cứ đi thẳng, đến ngã tư rồi rẽ trái."
+      },
+      {
+        "zh": "不好意思，附近有沒有便利商店？",
+        "py": "Bù hǎoyìsi, fùjìn yǒu méiyǒu biànlì shāngdiàn?",
+        "vi": "Xin lỗi, gần đây có cửa hàng tiện lợi không?"
+      }
+    ],
+    "paragraph": {
+      "zh": "第一次到一個不熟悉的地方，我常常先用手機看地圖。如果還是不知道怎麼走，我就問附近的人。問路時，我會先說「不好意思」或「請問」。聽到方向以後，我會確認要不要直走、轉彎，以及大概要走多久。",
+      "py": "Dì yī cì dào yí ge bù shúxí de dìfang, wǒ chángcháng xiān yòng shǒujī kàn dìtú. Rúguǒ háishi bù zhīdào zěnme zǒu, wǒ jiù wèn fùjìn de rén. Wèn lù shí, wǒ huì xiān shuō “bù hǎoyìsi” huò “qǐngwèn”. Tīng dào fāngxiàng yǐhòu, wǒ huì quèrèn yào bú yào zhízǒu, zhuǎnwān, yǐjí dàgài yào zǒu duō jiǔ.",
+      "vi": "Lần đầu đến nơi xa lạ, tôi thường dùng điện thoại xem bản đồ. Nếu vẫn không biết đường, tôi hỏi người gần đó. Khi hỏi đường, tôi nói “xin lỗi” hoặc “xin hỏi” trước. Sau khi nghe chỉ dẫn, tôi xác nhận hướng đi và thời gian."
+    },
+    "coach": "Đọc chỉ dẫn, sau đó tự chỉ đường từ nhà đến trường/công ty. Nêu rõ điểm xuất phát, đường đi, chỗ rẽ và thời gian.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "不好意思，請問捷運站怎麼走？",
+        "py": "Bù hǎoyìsi, qǐngwèn jiéyùnzhàn zěnme zǒu?",
+        "vi": "Xin lỗi, đi đến ga tàu điện ngầm thế nào?"
+      },
+      {
+        "who": "B",
+        "zh": "一直往前走，到第二個路口左轉。",
+        "py": "Yìzhí wǎng qián zǒu, dào dì èr ge lùkǒu zuǒ zhuǎn.",
+        "vi": "Đi thẳng, đến ngã tư thứ hai thì rẽ trái."
+      },
+      {
+        "who": "A",
+        "zh": "走路要多久？",
+        "py": "Zǒulù yào duō jiǔ?",
+        "vi": "Đi bộ mất bao lâu?"
+      },
+      {
+        "who": "B",
+        "zh": "大概五分鐘就到了。",
+        "py": "Dàgài wǔ fēnzhōng jiù dào le.",
+        "vi": "Khoảng năm phút là đến."
+      }
+    ],
+    "tasks": [
+      "Chỉ đường từ nhà đến một địa điểm.",
+      "Dùng 往前走、左轉、右轉、經過、對面.",
+      "Nói lại chỉ dẫn để xác nhận mình hiểu đúng.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "怎麼走",
+        "py": "zěnme zǒu",
+        "vi": "đi thế nào"
+      },
+      {
+        "zh": "左轉",
+        "py": "zuǒzhuǎn",
+        "vi": "rẽ trái"
+      },
+      {
+        "zh": "右轉",
+        "py": "yòuzhuǎn",
+        "vi": "rẽ phải"
+      },
+      {
+        "zh": "直走",
+        "py": "zhí zǒu",
+        "vi": "đi thẳng"
+      },
+      {
+        "zh": "路口",
+        "py": "lùkǒu",
+        "vi": "ngã tư"
+      },
+      {
+        "zh": "地圖",
+        "py": "dìtú",
+        "vi": "bản đồ"
+      },
+      {
+        "zh": "紅綠燈",
+        "py": "hónglǜdēng",
+        "vi": "đèn giao thông"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      },
+      {
+        "zh": "所以",
+        "py": "suǒyǐ",
+        "vi": "cho nên"
+      },
+      {
+        "zh": "但是",
+        "py": "dànshì",
+        "vi": "nhưng"
+      },
+      {
+        "zh": "已經",
+        "py": "yǐjīng",
+        "vi": "đã"
+      },
+      {
+        "zh": "可能",
+        "py": "kěnéng",
+        "vi": "có thể/có khả năng"
+      }
+    ],
+    "grammar": {
+      "title": "怎麼走",
+      "explain": "Hỏi đường bằng 請問……怎麼走？; chỉ đường theo thứ tự: 先、再、然後.\n\n【A2 深入補充｜Giải thích mở rộng】\n怎麼走 dùng hỏi đường/cách đi. Chỉ đường theo trình tự: 先直走，再右轉，然後……; dùng 離……遠不遠 hỏi khoảng cách. Phân biệt 往 (hướng về) và 到 (đến nơi).",
+      "pattern": "先 + hành động，再／然後 + hành động."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "請問，從這裡到火車站怎麼走？你先直走，到第二個路口再左轉，就會看到了。",
+        "py": "Qǐngwèn, cóng zhèlǐ dào huǒchēzhàn zěnme zǒu? Nǐ xiān zhí zǒu, dào dì èr ge lùkǒu zài zuǒ zhuǎn, jiù huì kàn dào le.",
+        "vi": "Xin hỏi, từ đây đến ga tàu đi thế nào? Bạn đi thẳng trước, đến ngã tư thứ hai thì rẽ trái, sẽ nhìn thấy ngay."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "book": 2,
+    "lesson": 2,
+    "title": "還是坐捷運吧！",
+    "topic": "Đề xuất, lựa chọn và so sánh phương tiện",
+    "goals": [
+      "Đưa ra đề xuất và lựa chọn phương tiện.",
+      "So sánh nhanh/chậm, tiện/bất tiện, rẻ/đắt.",
+      "Nêu lý do, đồng ý hoặc đề xuất phương án khác."
+    ],
+    "examples": [
+      {
+        "zh": "我們還是坐捷運吧！",
+        "py": "Wǒmen háishi zuò jiéyùn ba!",
+        "vi": "Hay là chúng ta đi tàu điện ngầm đi!"
+      },
+      {
+        "zh": "坐公車比較便宜。",
+        "py": "Zuò gōngchē bǐjiào piányi.",
+        "vi": "Đi xe buýt rẻ hơn."
+      },
+      {
+        "zh": "開車很方便，但是容易塞車。",
+        "py": "Kāichē hěn fāngbiàn, dànshì róngyì sāichē.",
+        "vi": "Lái xe tiện nhưng dễ tắc đường."
+      },
+      {
+        "zh": "我覺得搭捷運比較快。",
+        "py": "Wǒ juéde dā jiéyùn bǐjiào kuài.",
+        "vi": "Tôi thấy đi tàu điện ngầm nhanh hơn."
+      },
+      {
+        "zh": "不如我們坐計程車吧。",
+        "py": "Bùrú wǒmen zuò jìchéngchē ba.",
+        "vi": "Hay là chúng ta đi taxi đi."
+      },
+      {
+        "zh": "如果趕時間，坐高鐵比較好。",
+        "py": "Rúguǒ gǎn shíjiān, zuò gāotiě bǐjiào hǎo.",
+        "vi": "Nếu đang vội thì đi tàu cao tốc tốt hơn."
+      },
+      {
+        "zh": "從這裡坐捷運比較快，還是坐公車比較方便？",
+        "py": "Cóng zhèlǐ zuò jiéyùn bǐjiào kuài, háishi zuò gōngchē bǐjiào fāngbiàn?",
+        "vi": "Từ đây đi tàu điện nhanh hơn hay xe buýt tiện hơn?"
+      },
+      {
+        "zh": "下雨天容易塞車，我們搭捷運吧。",
+        "py": "Xiàyǔ tiān róngyì sāichē, wǒmen dā jiéyùn ba.",
+        "vi": "Ngày mưa dễ tắc đường, chúng ta đi tàu điện nhé."
+      }
+    ],
+    "paragraph": {
+      "zh": "朋友約我去市中心吃飯。我們討論要怎麼去：坐公車比較便宜，但是可能會塞車；坐計程車比較方便，可是費用比較高。最後，我建議坐捷運，因為速度快，也不用擔心塞車。朋友覺得這個方法不錯，就同意了。",
+      "py": "Péngyǒu yuē wǒ qù shì zhōngxīn chīfàn. Wǒmen tǎolùn yào zěnme qù: zuò gōngchē bǐjiào piányi, dànshì kěnéng huì sāichē; zuò jìchéngchē bǐjiào fāngbiàn, kěshì fèiyòng bǐjiào gāo. Zuìhòu, wǒ jiànyì zuò jiéyùn, yīnwèi sùdù kuài, yě bú yòng dānxīn sāichē. Péngyǒu juéde zhège fāngfǎ búcuò, jiù tóngyì le.",
+      "vi": "Bạn hẹn tôi đi ăn ở trung tâm. Chúng tôi bàn cách đi: xe buýt rẻ nhưng có thể tắc đường; taxi tiện nhưng chi phí cao. Cuối cùng tôi đề nghị đi tàu điện ngầm vì nhanh và không phải lo tắc đường. Bạn tôi thấy hợp lý nên đồng ý."
+    },
+    "coach": "Đề xuất ít nhất hai phương án, so sánh ưu/nhược điểm rồi đưa ra lựa chọn.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "我們怎麼去車站？",
+        "py": "Wǒmen zěnme qù chēzhàn?",
+        "vi": "Chúng ta đi nhà ga bằng cách nào?"
+      },
+      {
+        "who": "B",
+        "zh": "坐公車比較便宜。",
+        "py": "Zuò gōngchē bǐjiào piányi.",
+        "vi": "Đi xe buýt rẻ hơn."
+      },
+      {
+        "who": "A",
+        "zh": "可是現在可能會塞車。",
+        "py": "Kěshì xiànzài kěnéng huì sāichē.",
+        "vi": "Nhưng bây giờ có thể tắc đường."
+      },
+      {
+        "who": "B",
+        "zh": "那還是坐捷運吧！",
+        "py": "Nà háishi zuò jiéyùn ba!",
+        "vi": "Vậy hay là đi tàu điện ngầm đi!"
+      }
+    ],
+    "tasks": [
+      "So sánh ba phương tiện.",
+      "Dùng 比較、但是、不如、還是……吧.",
+      "Đóng vai hai người cùng quyết định cách đi.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "還是",
+        "py": "háishi",
+        "vi": "hay là"
+      },
+      {
+        "zh": "方便",
+        "py": "fāngbiàn",
+        "vi": "tiện lợi"
+      },
+      {
+        "zh": "比較",
+        "py": "bǐjiào",
+        "vi": "hơn / tương đối"
+      },
+      {
+        "zh": "選擇",
+        "py": "xuǎnzé",
+        "vi": "lựa chọn"
+      },
+      {
+        "zh": "建議",
+        "py": "jiànyì",
+        "vi": "đề nghị"
+      },
+      {
+        "zh": "捷運",
+        "py": "jiéyùn",
+        "vi": "tàu điện ngầm"
+      },
+      {
+        "zh": "公車",
+        "py": "gōngchē",
+        "vi": "xe buýt"
+      },
+      {
+        "zh": "交通",
+        "py": "jiāotōng",
+        "vi": "giao thông"
+      },
+      {
+        "zh": "塞車",
+        "py": "sāichē",
+        "vi": "kẹt xe"
+      },
+      {
+        "zh": "快",
+        "py": "kuài",
+        "vi": "nhanh"
+      },
+      {
+        "zh": "慢",
+        "py": "màn",
+        "vi": "chậm"
+      },
+      {
+        "zh": "交通工具",
+        "py": "jiāotōng gōngjù",
+        "vi": "phương tiện giao thông"
+      }
+    ],
+    "grammar": {
+      "title": "還是 trong câu hỏi lựa chọn",
+      "explain": "A 還是 B？ yêu cầu người nghe chọn; 還是坐捷運吧 là đề xuất chọn MRT.\n\n【A2 深入補充｜Giải thích mở rộng】\n還是 dùng trong câu hỏi lựa chọn: 你要搭公車還是捷運？ Trong câu kể lựa chọn thường dùng 或者. Đây là điểm dễ nhầm vì cả hai đều có nghĩa gần với “hoặc”.",
+      "pattern": "A 還是 B？／還是 + đề xuất + 吧."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "去市中心可以搭公車，也可以坐捷運。你覺得哪一種比較方便？我想坐捷運，因為比較快。",
+        "py": "Qù shì zhōngxīn kěyǐ dā gōngchē, yě kěyǐ zuò jiéyùn. Nǐ juéde nǎ yì zhǒng bǐjiào fāngbiàn? Wǒ xiǎng zuò jiéyùn, yīnwèi bǐjiào kuài.",
+        "vi": "Đến trung tâm thành phố có thể đi xe buýt hoặc MRT. Bạn thấy loại nào tiện hơn? Tôi muốn đi MRT vì nhanh hơn."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "book": 2,
+    "lesson": 3,
+    "title": "你的中文進步了！",
+    "topic": "Sự tiến bộ và phương pháp học",
+    "goals": [
+      "Nói về quá trình học và sự tiến bộ.",
+      "So sánh khả năng trước đây với hiện tại.",
+      "Giải thích khó khăn, phương pháp và mục tiêu."
+    ],
+    "examples": [
+      {
+        "zh": "你的中文進步了！",
+        "py": "Nǐ de Zhōngwén jìnbù le!",
+        "vi": "Tiếng Trung của bạn tiến bộ rồi!"
+      },
+      {
+        "zh": "我比以前會說多了。",
+        "py": "Wǒ bǐ yǐqián huì shuō duō le.",
+        "vi": "Tôi nói được nhiều hơn trước."
+      },
+      {
+        "zh": "剛開始學的時候，我常常聽不懂。",
+        "py": "Gāng kāishǐ xué de shíhou, wǒ chángcháng tīng bù dǒng.",
+        "vi": "Lúc mới học, tôi thường nghe không hiểu."
+      },
+      {
+        "zh": "現在我可以看懂簡單的文章。",
+        "py": "Xiànzài wǒ kěyǐ kàn dǒng jiǎndān de wénzhāng.",
+        "vi": "Bây giờ tôi có thể đọc hiểu bài đơn giản."
+      },
+      {
+        "zh": "只要每天練習，就會慢慢進步。",
+        "py": "Zhǐyào měitiān liànxí, jiù huì mànmàn jìnbù.",
+        "vi": "Chỉ cần luyện tập mỗi ngày thì sẽ dần tiến bộ."
+      },
+      {
+        "zh": "我還需要加強聽力和口說。",
+        "py": "Wǒ hái xūyào jiāqiáng tīnglì hé kǒushuō.",
+        "vi": "Tôi vẫn cần tăng cường nghe và nói."
+      },
+      {
+        "zh": "只要每天練習，你的發音就會越來越自然。",
+        "py": "Zhǐyào měitiān liànxí, nǐ de fāyīn jiù huì yuèláiyuè zìrán.",
+        "vi": "Chỉ cần luyện tập mỗi ngày, phát âm của bạn sẽ ngày càng tự nhiên."
+      },
+      {
+        "zh": "我覺得自己的聽力比以前進步了。",
+        "py": "Wǒ juéde zìjǐ de tīnglì bǐ yǐqián jìnbù le.",
+        "vi": "Tôi thấy kỹ năng nghe của mình đã tiến bộ hơn trước."
+      }
+    ],
+    "paragraph": {
+      "zh": "剛開始學中文的時候，我覺得發音和漢字都很難，也不敢開口說。後來我每天背生詞、聽課文，還跟朋友練習對話。現在我比以前更敢說了，也能看懂一些短文。不過，我還需要多練習聽力和口說。",
+      "py": "Gāng kāishǐ xué Zhōngwén de shíhou, wǒ juéde fāyīn hé Hànzì dōu hěn nán, yě bù gǎn kāikǒu shuō. Hòulái wǒ měitiān bèi shēngcí, tīng kèwén, hái gēn péngyǒu liànxí duìhuà. Xiànzài wǒ bǐ yǐqián gèng gǎn shuō le, yě néng kàn dǒng yìxiē duǎnwén. Búguò, wǒ hái xūyào duō liànxí tīnglì hé kǒushuō.",
+      "vi": "Lúc mới học tiếng Trung, tôi thấy phát âm và chữ Hán rất khó, cũng không dám nói. Sau đó tôi học từ mới, nghe bài khóa và luyện hội thoại mỗi ngày. Bây giờ tôi tự tin nói hơn và đọc hiểu được một số đoạn ngắn. Tuy nhiên, tôi vẫn cần luyện nghe và nói nhiều hơn."
+    },
+    "coach": "So sánh trước đây – hiện tại – mục tiêu tiếp theo. Giải thích cách học giúp mình tiến bộ.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "你的中文進步了！現在說得很自然。",
+        "py": "Nǐ de Zhōngwén jìnbù le! Xiànzài shuō de hěn zìrán.",
+        "vi": "Tiếng Trung của bạn tiến bộ rồi! Giờ nói tự nhiên lắm."
+      },
+      {
+        "who": "B",
+        "zh": "謝謝！我每天都練習。",
+        "py": "Xièxie! Wǒ měitiān dōu liànxí.",
+        "vi": "Cảm ơn! Ngày nào tôi cũng luyện tập."
+      },
+      {
+        "who": "A",
+        "zh": "你覺得哪一部分最難？",
+        "py": "Nǐ juéde nǎ yí bùfen zuì nán?",
+        "vi": "Bạn thấy phần nào khó nhất?"
+      },
+      {
+        "who": "B",
+        "zh": "我覺得聽力最難，所以我每天聽中文。",
+        "py": "Wǒ juéde tīnglì zuì nán, suǒyǐ wǒ měitiān tīng Zhōngwén.",
+        "vi": "Tôi thấy nghe khó nhất nên ngày nào cũng nghe tiếng Trung."
+      }
+    ],
+    "tasks": [
+      "Nói điều đã tiến bộ.",
+      "Giải thích khó khăn và cách khắc phục.",
+      "Nói 1–2 phút về hành trình học tiếng Trung.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "進步",
+        "py": "jìnbù",
+        "vi": "tiến bộ"
+      },
+      {
+        "zh": "練習",
+        "py": "liànxí",
+        "vi": "luyện tập"
+      },
+      {
+        "zh": "發音",
+        "py": "fāyīn",
+        "vi": "phát âm"
+      },
+      {
+        "zh": "複習",
+        "py": "fùxí",
+        "vi": "ôn tập"
+      },
+      {
+        "zh": "流利",
+        "py": "liúlì",
+        "vi": "lưu loát"
+      },
+      {
+        "zh": "聽力",
+        "py": "tīnglì",
+        "vi": "nghe"
+      },
+      {
+        "zh": "努力",
+        "py": "nǔlì",
+        "vi": "cố gắng"
+      },
+      {
+        "zh": "方法",
+        "py": "fāngfǎ",
+        "vi": "phương pháp"
+      },
+      {
+        "zh": "能力",
+        "py": "nénglì",
+        "vi": "năng lực"
+      },
+      {
+        "zh": "錯誤",
+        "py": "cuòwù",
+        "vi": "lỗi sai"
+      },
+      {
+        "zh": "認真",
+        "py": "rènzhēn",
+        "vi": "chăm chỉ/nghiêm túc"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      }
+    ],
+    "grammar": {
+      "title": "越來越",
+      "explain": "越來越 + tính từ diễn tả thay đổi tăng dần: 中文越來越好了。\n\n【A2 深入補充｜Giải thích mở rộng】\n越來越 + tính từ/động từ trạng thái biểu thị mức độ tăng dần: 中文越來越好. Thường không dùng với một thời điểm đơn lẻ; có thể thêm 了 để nhấn mạnh sự thay đổi đang diễn ra.",
+      "pattern": "Chủ ngữ + 越來越 + tính từ."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "剛開始學中文時，我常常聽不懂。現在我每天練習，發音和閱讀都越來越好了。",
+        "py": "Gāng kāishǐ xué Zhōngwén shí, wǒ chángcháng tīng bù dǒng. Xiànzài wǒ měitiān liànxí, fāyīn hé yuèdú dōu yuèláiyuè hǎo le.",
+        "vi": "Khi mới học tiếng Trung, tôi thường nghe không hiểu. Bây giờ tôi luyện tập mỗi ngày, phát âm và đọc hiểu ngày càng tốt hơn."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "book": 2,
+    "lesson": 4,
+    "title": "我打工，我教法文",
+    "topic": "Công việc, việc làm thêm và nhiệm vụ",
+    "goals": [
+      "Giới thiệu nghề nghiệp và nơi làm việc.",
+      "Nói nhiệm vụ, lịch làm, kỹ năng và kinh nghiệm.",
+      "Hỏi người khác làm nghề gì."
+    ],
+    "examples": [
+      {
+        "zh": "我在一家工廠工作。",
+        "py": "Wǒ zài yì jiā gōngchǎng gōngzuò.",
+        "vi": "Tôi làm việc tại một nhà máy."
+      },
+      {
+        "zh": "我負責機器人的維修。",
+        "py": "Wǒ fùzé jīqìrén de wéixiū.",
+        "vi": "Tôi phụ trách bảo trì robot."
+      },
+      {
+        "zh": "我一個星期工作五天。",
+        "py": "Wǒ yí ge xīngqí gōngzuò wǔ tiān.",
+        "vi": "Một tuần tôi làm năm ngày."
+      },
+      {
+        "zh": "我以前做過技術員。",
+        "py": "Wǒ yǐqián zuò guo jìshùyuán.",
+        "vi": "Trước đây tôi từng làm kỹ thuật viên."
+      },
+      {
+        "zh": "我會看電路圖，也會接電線。",
+        "py": "Wǒ huì kàn diànlùtú, yě huì jiē diànxiàn.",
+        "vi": "Tôi biết đọc sơ đồ điện và đấu dây."
+      },
+      {
+        "zh": "我希望找到跟自動化有關的工作。",
+        "py": "Wǒ xīwàng zhǎodào gēn zìdònghuà yǒuguān de gōngzuò.",
+        "vi": "Tôi hy vọng tìm được việc liên quan tự động hóa."
+      },
+      {
+        "zh": "除了上課以外，我晚上也去餐廳打工。",
+        "py": "Chúle shàngkè yǐwài, wǒ wǎnshang yě qù cāntīng dǎgōng.",
+        "vi": "Ngoài đi học, buổi tối tôi còn đi làm thêm ở nhà hàng."
+      },
+      {
+        "zh": "她會說三種語言，所以可以教外國學生中文。",
+        "py": "Tā huì shuō sān zhǒng yǔyán, suǒyǐ kěyǐ jiāo wàiguó xuéshēng Zhōngwén.",
+        "vi": "Cô ấy biết ba ngôn ngữ nên có thể dạy tiếng Trung cho học sinh nước ngoài."
+      }
+    ],
+    "paragraph": {
+      "zh": "我以前在工廠當技術員，主要負責設備檢查和機器人相關工作。我會看電路圖、接電線，也接觸過PLC和ABB機器人。這份工作讓我學到很多實際經驗。我希望以後能繼續做自動化相關的工作，學習更多控制和機器人技術。",
+      "py": "Wǒ yǐqián zài gōngchǎng dāng jìshùyuán, zhǔyào fùzé shèbèi jiǎnchá hé jīqìrén xiāngguān gōngzuò. Wǒ huì kàn diànlùtú, jiē diànxiàn, yě jiēchù guo PLC hé ABB jīqìrén. Zhè fèn gōngzuò ràng wǒ xué dào hěn duō shíjì jīngyàn. Wǒ xīwàng yǐhòu néng jìxù zuò zìdònghuà xiāngguān de gōngzuò, xuéxí gèng duō kòngzhì hé jīqìrén jìshù.",
+      "vi": "Trước đây tôi làm kỹ thuật viên tại nhà máy, chủ yếu kiểm tra thiết bị và làm việc liên quan robot. Tôi biết đọc sơ đồ điện, đấu dây và từng tiếp xúc với PLC, robot ABB. Công việc giúp tôi có nhiều kinh nghiệm thực tế. Tôi hy vọng tiếp tục làm trong lĩnh vực tự động hóa và học thêm kỹ thuật điều khiển, robot."
+    },
+    "coach": "Giới thiệu công việc theo thứ tự: công ty/ngành → nhiệm vụ → kỹ năng → kinh nghiệm → mục tiêu nghề nghiệp.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "你以前在哪裡工作？",
+        "py": "Nǐ yǐqián zài nǎlǐ gōngzuò?",
+        "vi": "Trước đây bạn làm ở đâu?"
+      },
+      {
+        "who": "Hải",
+        "zh": "我以前在一家工廠當技術員。",
+        "py": "Wǒ yǐqián zài yì jiā gōngchǎng dāng jìshùyuán.",
+        "vi": "Trước đây tôi làm kỹ thuật viên ở nhà máy."
+      },
+      {
+        "who": "A",
+        "zh": "你會使用什麼設備？",
+        "py": "Nǐ huì shǐyòng shénme shèbèi?",
+        "vi": "Bạn biết dùng thiết bị nào?"
+      },
+      {
+        "who": "Hải",
+        "zh": "我會使用PLC，也有ABB機器人的經驗。",
+        "py": "Wǒ huì shǐyòng PLC, yě yǒu ABB jīqìrén de jīngyàn.",
+        "vi": "Tôi biết sử dụng PLC và có kinh nghiệm với robot ABB."
+      }
+    ],
+    "tasks": [
+      "Giới thiệu công việc trước đây.",
+      "Nói ba kỹ năng chuyên môn.",
+      "Tập trả lời phỏng vấn về kinh nghiệm.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "打工",
+        "py": "dǎgōng",
+        "vi": "làm thêm"
+      },
+      {
+        "zh": "工作",
+        "py": "gōngzuò",
+        "vi": "công việc"
+      },
+      {
+        "zh": "教",
+        "py": "jiāo",
+        "vi": "dạy"
+      },
+      {
+        "zh": "同事",
+        "py": "tóngshì",
+        "vi": "đồng nghiệp"
+      },
+      {
+        "zh": "經驗",
+        "py": "jīngyàn",
+        "vi": "kinh nghiệm"
+      },
+      {
+        "zh": "語言",
+        "py": "yǔyán",
+        "vi": "ngôn ngữ"
+      },
+      {
+        "zh": "薪水",
+        "py": "xīnshuǐ",
+        "vi": "tiền lương"
+      },
+      {
+        "zh": "工作時間",
+        "py": "gōngzuò shíjiān",
+        "vi": "giờ làm việc"
+      },
+      {
+        "zh": "負責",
+        "py": "fùzé",
+        "vi": "phụ trách"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      },
+      {
+        "zh": "所以",
+        "py": "suǒyǐ",
+        "vi": "cho nên"
+      },
+      {
+        "zh": "但是",
+        "py": "dànshì",
+        "vi": "nhưng"
+      }
+    ],
+    "grammar": {
+      "title": "除了……以外",
+      "explain": "Ngoài A ra còn B: 除了教法文以外，他也打工。\n\n【A2 深入補充｜Giải thích mở rộng】\n除了……以外 có thể mang nghĩa “ngoài… ra còn…” khi kết hợp 還/也, hoặc “ngoại trừ…” tùy cấu trúc. Cần nhìn từ theo sau để xác định ý bao gồm hay loại trừ.",
+      "pattern": "除了 A 以外，還／也 + B."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "除了上課以外，我星期六也在咖啡店打工。工作雖然有點忙，但是我學到了很多事情。",
+        "py": "Chúle shàngkè yǐwài, wǒ xīngqíliù yě zài kāfēidiàn dǎgōng. Gōngzuò suīrán yǒudiǎn máng, dànshì wǒ xuédào le hěn duō shìqing.",
+        "vi": "Ngoài đi học, thứ Bảy tôi còn làm thêm ở quán cà phê. Công việc tuy hơi bận nhưng tôi học được nhiều điều."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "book": 2,
+    "lesson": 5,
+    "title": "吃喜酒",
+    "topic": "Đám cưới và giao tiếp xã hội",
+    "goals": [
+      "Kể về việc dự tiệc và sự kiện.",
+      "Mời người khác, nhận lời hoặc từ chối lịch sự.",
+      "Giới thiệu phong tục cưới hỏi."
+    ],
+    "examples": [
+      {
+        "zh": "上個星期我去參加朋友的婚禮。",
+        "py": "Shàng ge xīngqí wǒ qù cānjiā péngyǒu de hūnlǐ.",
+        "vi": "Tuần trước tôi đi dự đám cưới bạn."
+      },
+      {
+        "zh": "恭喜你們！",
+        "py": "Gōngxǐ nǐmen!",
+        "vi": "Chúc mừng hai bạn!"
+      },
+      {
+        "zh": "謝謝你來參加。",
+        "py": "Xièxie nǐ lái cānjiā.",
+        "vi": "Cảm ơn bạn đã đến tham dự."
+      },
+      {
+        "zh": "婚禮在星期六晚上舉行。",
+        "py": "Hūnlǐ zài xīngqíliù wǎnshang jǔxíng.",
+        "vi": "Đám cưới tổ chức tối thứ Bảy."
+      },
+      {
+        "zh": "新郎和新娘看起來很開心。",
+        "py": "Xīnláng hé xīnniáng kàn qǐlái hěn kāixīn.",
+        "vi": "Chú rể và cô dâu trông rất vui."
+      },
+      {
+        "zh": "越南婚禮通常會邀請很多親戚和朋友。",
+        "py": "Yuènán hūnlǐ tōngcháng huì yāoqǐng hěn duō qīnqi hé péngyǒu.",
+        "vi": "Đám cưới Việt Nam thường mời nhiều họ hàng và bạn bè."
+      },
+      {
+        "zh": "祝你們新婚快樂，永遠幸福！",
+        "py": "Zhù nǐmen xīnhūn kuàilè, yǒngyuǎn xìngfú!",
+        "vi": "Chúc hai bạn tân hôn vui vẻ, hạnh phúc mãi mãi!"
+      },
+      {
+        "zh": "參加婚禮時，我們通常會送紅包。",
+        "py": "Cānjiā hūnlǐ shí, wǒmen tōngcháng huì sòng hóngbāo.",
+        "vi": "Khi dự đám cưới, chúng tôi thường tặng phong bao đỏ."
+      }
+    ],
+    "paragraph": {
+      "zh": "上個月，我去參加一位朋友的婚禮。婚禮在餐廳舉行，來了很多親戚和朋友。大家一起吃飯、聊天，也向新人說恭喜。在越南，結婚是很重要的事情，家人通常會準備很多菜，邀請大家一起慶祝。",
+      "py": "Shàng ge yuè, wǒ qù cānjiā yí wèi péngyǒu de hūnlǐ. Hūnlǐ zài cāntīng jǔxíng, lái le hěn duō qīnqi hé péngyǒu. Dàjiā yìqǐ chīfàn, liáotiān, yě xiàng xīnrén shuō gōngxǐ. Zài Yuènán, jiéhūn shì hěn zhòngyào de shìqing, jiārén tōngcháng huì zhǔnbèi hěn duō cài, yāoqǐng dàjiā yìqǐ qìngzhù.",
+      "vi": "Tháng trước tôi dự đám cưới của bạn. Tiệc tổ chức tại nhà hàng với nhiều họ hàng và bạn bè. Mọi người ăn uống, trò chuyện và chúc mừng cô dâu chú rể. Ở Việt Nam, kết hôn là việc quan trọng, gia đình thường chuẩn bị nhiều món và mời mọi người cùng chúc mừng."
+    },
+    "coach": "Kể một sự kiện theo thời gian, địa điểm, người tham dự, hoạt động và cảm nhận.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "這個星期六你有空嗎？",
+        "py": "Zhège xīngqíliù nǐ yǒu kòng ma?",
+        "vi": "Thứ Bảy này bạn rảnh không?"
+      },
+      {
+        "who": "B",
+        "zh": "應該有，怎麼了？",
+        "py": "Yīnggāi yǒu, zěnme le?",
+        "vi": "Chắc có, sao vậy?"
+      },
+      {
+        "who": "A",
+        "zh": "我要去參加朋友的婚禮，你要一起去嗎？",
+        "py": "Wǒ yào qù cānjiā péngyǒu de hūnlǐ, nǐ yào yìqǐ qù ma?",
+        "vi": "Tôi đi dự đám cưới bạn, bạn đi cùng không?"
+      },
+      {
+        "who": "B",
+        "zh": "好啊！幾點開始？",
+        "py": "Hǎo a! Jǐ diǎn kāishǐ?",
+        "vi": "Được! Mấy giờ bắt đầu?"
+      }
+    ],
+    "tasks": [
+      "Kể về đám cưới từng tham dự.",
+      "Mời bạn tham dự sự kiện.",
+      "So sánh một phong tục cưới hỏi Việt Nam – Đài Loan.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "喜酒",
+        "py": "xǐjiǔ",
+        "vi": "tiệc cưới"
+      },
+      {
+        "zh": "新郎",
+        "py": "xīnláng",
+        "vi": "chú rể"
+      },
+      {
+        "zh": "新娘",
+        "py": "xīnniáng",
+        "vi": "cô dâu"
+      },
+      {
+        "zh": "祝福",
+        "py": "zhùfú",
+        "vi": "chúc phúc"
+      },
+      {
+        "zh": "參加",
+        "py": "cānjiā",
+        "vi": "tham gia"
+      },
+      {
+        "zh": "婚禮",
+        "py": "hūnlǐ",
+        "vi": "đám cưới"
+      },
+      {
+        "zh": "紅包",
+        "py": "hóngbāo",
+        "vi": "bao lì xì"
+      },
+      {
+        "zh": "賓客",
+        "py": "bīnkè",
+        "vi": "khách mời"
+      },
+      {
+        "zh": "恭喜",
+        "py": "gōngxǐ",
+        "vi": "chúc mừng"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      },
+      {
+        "zh": "所以",
+        "py": "suǒyǐ",
+        "vi": "cho nên"
+      },
+      {
+        "zh": "但是",
+        "py": "dànshì",
+        "vi": "nhưng"
+      }
+    ],
+    "grammar": {
+      "title": "把 / 祝",
+      "explain": "把 có thể đưa tân ngữ lên trước động từ trong ngữ cảnh xử lý; 祝你幸福 là lời chúc.\n\n【A2 深入補充｜Giải thích mở rộng】\n把 đưa tân ngữ xác định lên trước động từ để nhấn mạnh cách xử lý: 把紅包放在桌上. 祝 + người + lời chúc: 祝你幸福. Không dùng 把 nếu tân ngữ chưa xác định hoặc cấu trúc động từ không phù hợp.",
+      "pattern": "把 + tân ngữ + động từ; 祝 + người + lời chúc."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "朋友下個月要結婚，我收到婚禮的邀請。我要準備紅包，也想對新郎和新娘說幾句祝福的話。",
+        "py": "Péngyǒu xià ge yuè yào jiéhūn, wǒ shōudào hūnlǐ de yāoqǐng. Wǒ yào zhǔnbèi hóngbāo, yě xiǎng duì xīnláng hé xīnniáng shuō jǐ jù zhùfú de huà.",
+        "vi": "Tháng sau bạn tôi kết hôn, tôi nhận được thiệp mời đám cưới. Tôi phải chuẩn bị lì xì và muốn nói vài lời chúc phúc với cô dâu chú rể."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "book": 2,
+    "lesson": 6,
+    "title": "我打算搬到學校附近",
+    "topic": "Chuyển nhà và lựa chọn nơi ở",
+    "goals": [
+      "Nói dự định chuyển nhà và lý do.",
+      "Nêu tiêu chí chọn nơi ở.",
+      "So sánh nơi ở hiện tại và nơi muốn chuyển."
+    ],
+    "examples": [
+      {
+        "zh": "我打算搬到學校附近。",
+        "py": "Wǒ dǎsuàn bān dào xuéxiào fùjìn.",
+        "vi": "Tôi dự định chuyển đến gần trường."
+      },
+      {
+        "zh": "現在住的地方離公司太遠。",
+        "py": "Xiànzài zhù de dìfang lí gōngsī tài yuǎn.",
+        "vi": "Nơi ở hiện tại cách công ty quá xa."
+      },
+      {
+        "zh": "搬家以後，上班會方便一點兒。",
+        "py": "Bānjiā yǐhòu, shàngbān huì fāngbiàn yìdiǎnr.",
+        "vi": "Sau khi chuyển nhà, đi làm sẽ tiện hơn."
+      },
+      {
+        "zh": "我想找一間有廚房的房子。",
+        "py": "Wǒ xiǎng zhǎo yì jiān yǒu chúfáng de fángzi.",
+        "vi": "Tôi muốn tìm nhà có bếp."
+      },
+      {
+        "zh": "附近最好有公車站和超市。",
+        "py": "Fùjìn zuì hǎo yǒu gōngchēzhàn hé chāoshì.",
+        "vi": "Gần đó tốt nhất có trạm xe buýt và siêu thị."
+      },
+      {
+        "zh": "等找到合適的房子，我就搬過去。",
+        "py": "Děng zhǎodào héshì de fángzi, wǒ jiù bān guòqù.",
+        "vi": "Đợi tìm được nhà phù hợp, tôi sẽ chuyển qua."
+      },
+      {
+        "zh": "我打算下個月搬到學校附近。",
+        "py": "Wǒ dǎsuàn xià ge yuè bān dào xuéxiào fùjìn.",
+        "vi": "Tôi dự định tháng sau chuyển đến gần trường."
+      },
+      {
+        "zh": "這棟大樓有電梯，搬家具比較方便。",
+        "py": "Zhè dòng dàlóu yǒu diàntī, bān jiājù bǐjiào fāngbiàn.",
+        "vi": "Tòa nhà này có thang máy, chuyển đồ nội thất khá thuận tiện."
+      }
+    ],
+    "paragraph": {
+      "zh": "我現在住的地方離公司有一點兒遠，每天通勤要花很多時間，所以我打算搬到公司附近。我希望找到一間乾淨、安靜的房子，附近最好有超市和公車站。找到合適的房子以後，我會先整理東西，再安排搬家的時間。",
+      "py": "Wǒ xiànzài zhù de dìfang lí gōngsī yǒu yìdiǎnr yuǎn, měitiān tōngqín yào huā hěn duō shíjiān, suǒyǐ wǒ dǎsuàn bān dào gōngsī fùjìn. Wǒ xīwàng zhǎodào yì jiān gānjìng, ānjìng de fángzi, fùjìn zuì hǎo yǒu chāoshì hé gōngchēzhàn. Zhǎodào héshì de fángzi yǐhòu, wǒ huì xiān zhěnglǐ dōngxi, zài ānpái bānjiā de shíjiān.",
+      "vi": "Nơi tôi ở hơi xa công ty, đi lại hằng ngày mất nhiều thời gian nên tôi dự định chuyển đến gần công ty. Tôi muốn tìm nhà sạch, yên tĩnh, gần siêu thị và trạm xe buýt. Tìm được nhà phù hợp rồi tôi sẽ sắp xếp đồ đạc và lịch chuyển nhà."
+    },
+    "coach": "Nêu lý do chuyển nhà, tiêu chí tìm nhà và các bước sẽ thực hiện.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "你最近怎麼一直在看房子？",
+        "py": "Nǐ zuìjìn zěnme yìzhí zài kàn fángzi?",
+        "vi": "Sao gần đây bạn cứ xem nhà?"
+      },
+      {
+        "who": "B",
+        "zh": "我打算搬到學校附近。",
+        "py": "Wǒ dǎsuàn bān dào xuéxiào fùjìn.",
+        "vi": "Tôi dự định chuyển đến gần trường."
+      },
+      {
+        "who": "A",
+        "zh": "為什麼？現在住的地方不好嗎？",
+        "py": "Wèishénme? Xiànzài zhù de dìfang bù hǎo ma?",
+        "vi": "Tại sao? Chỗ hiện tại không tốt à?"
+      },
+      {
+        "who": "B",
+        "zh": "不是，只是離學校太遠了。",
+        "py": "Bú shì, zhǐshì lí xuéxiào tài yuǎn le.",
+        "vi": "Không phải, chỉ là quá xa trường."
+      }
+    ],
+    "tasks": [
+      "Nêu năm tiêu chí thuê nhà.",
+      "Dùng 打算、因為、所以、以後.",
+      "Đóng vai hỏi bạn về kế hoạch chuyển nhà.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "搬家",
+        "py": "bānjiā",
+        "vi": "chuyển nhà"
+      },
+      {
+        "zh": "附近",
+        "py": "fùjìn",
+        "vi": "gần"
+      },
+      {
+        "zh": "交通",
+        "py": "jiāotōng",
+        "vi": "giao thông"
+      },
+      {
+        "zh": "安靜",
+        "py": "ānjìng",
+        "vi": "yên tĩnh"
+      },
+      {
+        "zh": "方便",
+        "py": "fāngbiàn",
+        "vi": "thuận tiện"
+      },
+      {
+        "zh": "家具",
+        "py": "jiājù",
+        "vi": "đồ nội thất"
+      },
+      {
+        "zh": "電梯",
+        "py": "diàntī",
+        "vi": "thang máy"
+      },
+      {
+        "zh": "房東",
+        "py": "fángdōng",
+        "vi": "chủ nhà"
+      },
+      {
+        "zh": "地址",
+        "py": "dìzhǐ",
+        "vi": "địa chỉ"
+      },
+      {
+        "zh": "行李",
+        "py": "xíngli",
+        "vi": "hành lý"
+      },
+      {
+        "zh": "整理",
+        "py": "zhěnglǐ",
+        "vi": "sắp xếp"
+      },
+      {
+        "zh": "新家",
+        "py": "xīnjiā",
+        "vi": "nhà mới"
+      }
+    ],
+    "grammar": {
+      "title": "打算搬到",
+      "explain": "到 chỉ điểm đến; 搬到學校附近 = chuyển đến gần trường.\n\n【A2 深入補充｜Giải thích mở rộng】\n打算搬到 + địa điểm diễn tả dự định chuyển đến nơi nào. 搬家 là chuyển nhà; 搬到台北 là chuyển đến Đài Bắc. Sau 到 thường là điểm đến, không phải phương tiện.",
+      "pattern": "搬 + 到 + địa điểm."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "我們下個月打算搬到新家。搬家以前，要先整理家具和行李，也要通知朋友新的地址。",
+        "py": "Wǒmen xià ge yuè dǎsuàn bān dào xīnjiā. Bānjiā yǐqián, yào xiān zhěnglǐ jiājù hé xíngli, yě yào tōngzhī péngyǒu xīn de dìzhǐ.",
+        "vi": "Tháng sau chúng tôi dự định chuyển đến nhà mới. Trước khi chuyển nhà, phải sắp xếp đồ nội thất và hành lý, cũng phải báo địa chỉ mới cho bạn bè."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "book": 2,
+    "lesson": 7,
+    "title": "垃圾車來了！",
+    "topic": "Rác thải, phân loại và môi trường",
+    "goals": [
+      "Nói về thu gom và phân loại rác.",
+      "Giải thích thói quen bảo vệ môi trường.",
+      "Nêu quy tắc nên/không nên làm."
+    ],
+    "examples": [
+      {
+        "zh": "垃圾車來了！",
+        "py": "Lājīchē lái le!",
+        "vi": "Xe chở rác đến rồi!"
+      },
+      {
+        "zh": "我們要把垃圾分類。",
+        "py": "Wǒmen yào bǎ lājī fēnlèi.",
+        "vi": "Chúng ta phải phân loại rác."
+      },
+      {
+        "zh": "紙類和塑膠要分開。",
+        "py": "Zhǐ lèi hé sùjiāo yào fēnkāi.",
+        "vi": "Giấy và nhựa phải để riêng."
+      },
+      {
+        "zh": "不要把垃圾丟在地上。",
+        "py": "Bú yào bǎ lājī diū zài dìshàng.",
+        "vi": "Đừng vứt rác xuống đất."
+      },
+      {
+        "zh": "我們應該減少使用塑膠袋。",
+        "py": "Wǒmen yīnggāi jiǎnshǎo shǐyòng sùjiāo dài.",
+        "vi": "Chúng ta nên giảm dùng túi nhựa."
+      },
+      {
+        "zh": "每個人都可以為環境做一點事。",
+        "py": "Měi ge rén dōu kěyǐ wèi huánjìng zuò yìdiǎn shì.",
+        "vi": "Mỗi người đều có thể làm một việc nhỏ vì môi trường."
+      },
+      {
+        "zh": "丟垃圾以前，先把紙和塑膠分開。",
+        "py": "Diū lājī yǐqián, xiān bǎ zhǐ hé sùjiāo fēnkāi.",
+        "vi": "Trước khi vứt rác, hãy phân loại giấy và nhựa."
+      },
+      {
+        "zh": "做好垃圾分類，可以減少環境污染。",
+        "py": "Zuò hǎo lājī fēnlèi, kěyǐ jiǎnshǎo huánjìng wūrǎn.",
+        "vi": "Phân loại rác tốt có thể giảm ô nhiễm môi trường."
+      }
+    ],
+    "paragraph": {
+      "zh": "在我住的地方，大家通常把垃圾放在垃圾桶裡，等垃圾車來的時候再拿出去。有些垃圾可以回收，例如紙、塑膠和金屬。我覺得保護環境很重要，所以我們應該少用塑膠袋，也不要亂丟垃圾。",
+      "py": "Zài wǒ zhù de dìfang, dàjiā tōngcháng bǎ lājī fàng zài lājītǒng lǐ, děng lājīchē lái de shíhou zài ná chūqù. Yǒuxiē lājī kěyǐ huíshōu, lìrú zhǐ, sùjiāo hé jīnshǔ. Wǒ juéde bǎohù huánjìng hěn zhòngyào, suǒyǐ wǒmen yīnggāi shǎo yòng sùjiāo dài, yě bú yào luàn diū lājī.",
+      "vi": "Ở nơi tôi sống, mọi người bỏ rác vào thùng và mang ra khi xe rác đến. Một số loại rác có thể tái chế như giấy, nhựa và kim loại. Tôi thấy bảo vệ môi trường quan trọng nên chúng ta nên dùng ít túi nhựa và không vứt rác bừa bãi."
+    },
+    "coach": "Trình bày cách xử lý rác ở nơi mày sống, sau đó đề xuất ba hành động bảo vệ môi trường.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "你們家怎麼分類垃圾？",
+        "py": "Nǐmen jiā zěnme fēnlèi lājī?",
+        "vi": "Nhà bạn phân loại rác thế nào?"
+      },
+      {
+        "who": "B",
+        "zh": "我們把紙、塑膠和一般垃圾分開。",
+        "py": "Wǒmen bǎ zhǐ, sùjiāo hé yìbān lājī fēnkāi.",
+        "vi": "Chúng tôi phân riêng giấy, nhựa và rác thường."
+      },
+      {
+        "who": "A",
+        "zh": "這樣做很麻煩嗎？",
+        "py": "Zhèyàng zuò hěn máfan ma?",
+        "vi": "Làm vậy có phiền không?"
+      },
+      {
+        "who": "B",
+        "zh": "一開始有一點兒，但是習慣以後就很簡單。",
+        "py": "Yì kāishǐ yǒu yìdiǎnr, dànshì xíguàn yǐhòu jiù hěn jiǎndān.",
+        "vi": "Ban đầu hơi phiền, quen rồi thì đơn giản."
+      }
+    ],
+    "tasks": [
+      "Giải thích cách phân loại rác.",
+      "Nêu ba hành động bảo vệ môi trường.",
+      "Nói một phút về môi trường.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "垃圾",
+        "py": "lājī",
+        "vi": "rác"
+      },
+      {
+        "zh": "垃圾車",
+        "py": "lājīchē",
+        "vi": "xe rác"
+      },
+      {
+        "zh": "分類",
+        "py": "fēnlèi",
+        "vi": "phân loại"
+      },
+      {
+        "zh": "回收",
+        "py": "huíshōu",
+        "vi": "tái chế"
+      },
+      {
+        "zh": "環保",
+        "py": "huánbǎo",
+        "vi": "bảo vệ môi trường"
+      },
+      {
+        "zh": "塑膠",
+        "py": "sùjiāo",
+        "vi": "nhựa"
+      },
+      {
+        "zh": "紙類",
+        "py": "zhǐlèi",
+        "vi": "giấy"
+      },
+      {
+        "zh": "資源",
+        "py": "zīyuán",
+        "vi": "tài nguyên"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      },
+      {
+        "zh": "所以",
+        "py": "suǒyǐ",
+        "vi": "cho nên"
+      },
+      {
+        "zh": "但是",
+        "py": "dànshì",
+        "vi": "nhưng"
+      },
+      {
+        "zh": "已經",
+        "py": "yǐjīng",
+        "vi": "đã"
+      }
+    ],
+    "grammar": {
+      "title": "把 + đồ vật + phân loại",
+      "explain": "把垃圾分成…… nhấn mạnh xử lý đối tượng; phân loại rác theo loại.\n\n【A2 深入補充｜Giải thích mở rộng】\n把 + đồ vật + phân loại/xử lý: 把垃圾分成紙類和塑膠. Có thể dùng 應該/要 để nói trách nhiệm môi trường. Lưu ý trật tự: 把 + tân ngữ + động từ + kết quả/nơi chốn.",
+      "pattern": "把 + tân ngữ + động từ + kết quả."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "我們每天都會製造垃圾，所以要做好分類。紙類和塑膠可以回收，這樣能減少浪費，也能保護環境。",
+        "py": "Wǒmen měitiān dōu huì zhìzào lājī, suǒyǐ yào zuò hǎo fēnlèi. Zhǐlèi hé sùjiāo kěyǐ huíshōu, zhèyàng néng jiǎnshǎo làngfèi, yě néng bǎohù huánjìng.",
+        "vi": "Mỗi ngày chúng ta đều tạo ra rác nên cần phân loại tốt. Giấy và nhựa có thể tái chế, như vậy có thể giảm lãng phí và bảo vệ môi trường."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "book": 2,
+    "lesson": 8,
+    "title": "學功夫",
+    "topic": "Học kỹ năng và luyện tập",
+    "goals": [
+      "Nói về học một môn/kỹ năng mới.",
+      "Miêu tả quá trình luyện tập và tiến bộ.",
+      "Nói điều khó và cách kiên trì."
+    ],
+    "examples": [
+      {
+        "zh": "我想學功夫。",
+        "py": "Wǒ xiǎng xué gōngfu.",
+        "vi": "Tôi muốn học võ thuật."
+      },
+      {
+        "zh": "我從去年開始學游泳。",
+        "py": "Wǒ cóng qùnián kāishǐ xué yóuyǒng.",
+        "vi": "Tôi bắt đầu học bơi từ năm ngoái."
+      },
+      {
+        "zh": "剛開始的時候很不習慣。",
+        "py": "Gāng kāishǐ de shíhou hěn bù xíguàn.",
+        "vi": "Lúc đầu tôi chưa quen."
+      },
+      {
+        "zh": "每天練習一點兒，就會慢慢進步。",
+        "py": "Měitiān liànxí yìdiǎnr, jiù huì mànmàn jìnbù.",
+        "vi": "Mỗi ngày luyện một chút thì sẽ dần tiến bộ."
+      },
+      {
+        "zh": "學會這個動作需要時間。",
+        "py": "Xuéhuì zhège dòngzuò xūyào shíjiān.",
+        "vi": "Học được động tác này cần thời gian."
+      },
+      {
+        "zh": "只要不放棄，就有機會成功。",
+        "py": "Zhǐyào bú fàngqì, jiù yǒu jīhuì chénggōng.",
+        "vi": "Chỉ cần không bỏ cuộc thì có cơ hội thành công."
+      },
+      {
+        "zh": "我每個星期去學校附近學功夫。",
+        "py": "Wǒ měi ge xīngqí qù xuéxiào fùjìn xué gōngfu.",
+        "vi": "Mỗi tuần tôi đến gần trường học võ."
+      },
+      {
+        "zh": "老師說，學新的動作要有耐心。",
+        "py": "Lǎoshī shuō, xué xīn de dòngzuò yào yǒu nàixīn.",
+        "vi": "Thầy nói học động tác mới cần có kiên nhẫn."
+      }
+    ],
+    "paragraph": {
+      "zh": "我以前學過一些電腦和機器人的技術。剛開始學的時候，有很多地方不懂，常常需要問老師或同學。後來我把大問題分成小步驟，每天練習一點兒。現在我比以前熟悉多了，也更有信心繼續學新的技術。",
+      "py": "Wǒ yǐqián xué guo yìxiē diànnǎo hé jīqìrén de jìshù. Gāng kāishǐ xué de shíhou, yǒu hěn duō dìfang bù dǒng, chángcháng xūyào wèn lǎoshī huò tóngxué. Hòulái wǒ bǎ dà wèntí fēn chéng xiǎo bùzhòu, měitiān liànxí yìdiǎnr. Xiànzài wǒ bǐ yǐqián shúxī duō le, yě gèng yǒu xìnxīn jìxù xué xīn de jìshù.",
+      "vi": "Trước đây tôi học một số kỹ thuật máy tính và robot. Lúc đầu có nhiều chỗ không hiểu nên phải hỏi giáo viên hoặc bạn học. Sau đó tôi chia vấn đề lớn thành bước nhỏ và luyện mỗi ngày. Bây giờ tôi quen thuộc hơn và tự tin tiếp tục học kỹ thuật mới."
+    },
+    "coach": "Kể quá trình học một kỹ năng: bắt đầu khi nào, khó ở đâu, luyện thế nào, hiện tại ra sao.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "你最近在學什麼？",
+        "py": "Nǐ zuìjìn zài xué shénme?",
+        "vi": "Gần đây bạn học gì?"
+      },
+      {
+        "who": "B",
+        "zh": "我在學游泳。",
+        "py": "Wǒ zài xué yóuyǒng.",
+        "vi": "Tôi đang học bơi."
+      },
+      {
+        "who": "A",
+        "zh": "學得怎麼樣？",
+        "py": "Xué de zěnmeyàng?",
+        "vi": "Học thế nào rồi?"
+      },
+      {
+        "who": "B",
+        "zh": "剛開始很難，不過我每天練習，現在進步很多。",
+        "py": "Gāng kāishǐ hěn nán, búguò wǒ měitiān liànxí, xiànzài jìnbù hěn duō.",
+        "vi": "Lúc đầu khó, nhưng luyện mỗi ngày nên giờ tiến bộ nhiều."
+      }
+    ],
+    "tasks": [
+      "Kể quá trình học kỹ năng.",
+      "Nêu khó khăn và cách vượt qua.",
+      "Nói vì sao muốn học thêm kỹ năng mới.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "功夫",
+        "py": "gōngfu",
+        "vi": "võ thuật"
+      },
+      {
+        "zh": "學習",
+        "py": "xuéxí",
+        "vi": "học tập"
+      },
+      {
+        "zh": "動作",
+        "py": "dòngzuò",
+        "vi": "động tác"
+      },
+      {
+        "zh": "練習",
+        "py": "liànxí",
+        "vi": "luyện tập"
+      },
+      {
+        "zh": "老師",
+        "py": "lǎoshī",
+        "vi": "giáo viên"
+      },
+      {
+        "zh": "身體",
+        "py": "shēntǐ",
+        "vi": "cơ thể"
+      },
+      {
+        "zh": "技能",
+        "py": "jìnéng",
+        "vi": "kỹ năng"
+      },
+      {
+        "zh": "課程",
+        "py": "kèchéng",
+        "vi": "khóa học"
+      },
+      {
+        "zh": "學生",
+        "py": "xuéshēng",
+        "vi": "học sinh/sinh viên"
+      },
+      {
+        "zh": "練習題",
+        "py": "liànxítí",
+        "vi": "bài tập"
+      },
+      {
+        "zh": "熟練",
+        "py": "shúliàn",
+        "vi": "thành thạo"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      }
+    ],
+    "grammar": {
+      "title": "學 + kỹ năng",
+      "explain": "跟 + người + 學 + kỹ năng: 我跟老師學功夫。\n\n【A2 深入補充｜Giải thích mở rộng】\n學 + kỹ năng/môn học: 學游泳、學中文. Muốn nêu cách học dùng 跟老師學 hoặc 先看示範再練習. Phân biệt 學 (tiếp thu kiến thức/kỹ năng) với 練習 (luyện cho thành thạo).",
+      "pattern": "跟 + người + 學 + môn/kỹ năng."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "我想學做菜，也想學一種新的運動。老師先示範動作，再讓學生自己練習，這個方法很有效。",
+        "py": "Wǒ xiǎng xué zuòcài, yě xiǎng xué yì zhǒng xīn de yùndòng. Lǎoshī xiān shìfàn dòngzuò, zài ràng xuéshēng zìjǐ liànxí, zhège fāngfǎ hěn yǒuxiào.",
+        "vi": "Tôi muốn học nấu ăn và cũng muốn học một môn thể thao mới. Giáo viên làm mẫu động tác trước rồi để học sinh tự luyện tập, phương pháp này rất hiệu quả."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "book": 2,
+    "lesson": 9,
+    "title": "那個城市好漂亮",
+    "topic": "Miêu tả thành phố và môi trường sống",
+    "goals": [
+      "Miêu tả cảnh quan, khí hậu, giao thông và nhịp sống.",
+      "Nêu điểm mình thích/không thích.",
+      "So sánh hai thành phố hoặc thành thị – nông thôn."
+    ],
+    "examples": [
+      {
+        "zh": "那個城市好漂亮！",
+        "py": "Nà ge chéngshì hǎo piàoliang!",
+        "vi": "Thành phố đó đẹp quá!"
+      },
+      {
+        "zh": "河內是一個很熱鬧的城市。",
+        "py": "Hénèi shì yí ge hěn rènào de chéngshì.",
+        "vi": "Hà Nội là thành phố rất nhộn nhịp."
+      },
+      {
+        "zh": "這裡的交通很方便。",
+        "py": "Zhèlǐ de jiāotōng hěn fāngbiàn.",
+        "vi": "Giao thông ở đây rất thuận tiện."
+      },
+      {
+        "zh": "跟大城市比起來，鄉下比較安靜。",
+        "py": "Gēn dà chéngshì bǐ qǐlái, xiāngxià bǐjiào ānjìng.",
+        "vi": "So với thành phố lớn, nông thôn yên tĩnh hơn."
+      },
+      {
+        "zh": "這裡不但有很多餐廳，而且有很多公園。",
+        "py": "Zhèlǐ búdàn yǒu hěn duō cāntīng, érqiě yǒu hěn duō gōngyuán.",
+        "vi": "Ở đây không chỉ có nhà hàng mà còn có nhiều công viên."
+      },
+      {
+        "zh": "我覺得住在這裡很舒服。",
+        "py": "Wǒ juéde zhù zài zhèlǐ hěn shūfu.",
+        "vi": "Tôi thấy sống ở đây rất thoải mái."
+      },
+      {
+        "zh": "這個城市又乾淨又方便。",
+        "py": "Zhège chéngshì yòu gānjìng yòu fāngbiàn.",
+        "vi": "Thành phố này vừa sạch sẽ vừa thuận tiện."
+      },
+      {
+        "zh": "我喜歡這裡，因為晚上很安靜。",
+        "py": "Wǒ xǐhuān zhèlǐ, yīnwèi wǎnshang hěn ānjìng.",
+        "vi": "Tôi thích nơi này vì buổi tối rất yên tĩnh."
+      }
+    ],
+    "paragraph": {
+      "zh": "我來自越南北寧。北寧不是很大的城市，但是生活很方便，也有一些地方可以參觀。跟河內比起來，北寧比較安靜，交通也沒有那麼忙。我喜歡這裡，因為我的家人和很多朋友都住在這裡。",
+      "py": "Wǒ láizì Yuènán Běiníng. Běiníng bú shì hěn dà de chéngshì, dànshì shēnghuó hěn fāngbiàn, yě yǒu yìxiē dìfang kěyǐ cānguān. Gēn Hénèi bǐ qǐlái, Běiníng bǐjiào ānjìng, jiāotōng yě méiyǒu nàme máng. Wǒ xǐhuān zhèlǐ, yīnwèi wǒ de jiārén hé hěn duō péngyǒu dōu zhù zài zhèlǐ.",
+      "vi": "Tôi đến từ Bắc Ninh. Bắc Ninh không quá lớn nhưng cuộc sống tiện lợi và có một số nơi tham quan. So với Hà Nội, Bắc Ninh yên tĩnh hơn và giao thông không bận rộn bằng. Tôi thích nơi này vì gia đình và nhiều bạn bè sống ở đây."
+    },
+    "coach": "Giới thiệu quê hương theo thứ tự: vị trí → cảnh quan → giao thông → con người → cảm nhận.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "你覺得北寧是一個怎麼樣的地方？",
+        "py": "Nǐ juéde Běiníng shì yí ge zěnmeyàng de dìfang?",
+        "vi": "Bạn thấy Bắc Ninh là nơi thế nào?"
+      },
+      {
+        "who": "B",
+        "zh": "我覺得那裡很方便，也比較安靜。",
+        "py": "Wǒ juéde nàlǐ hěn fāngbiàn, yě bǐjiào ānjìng.",
+        "vi": "Tôi thấy nơi đó tiện lợi và khá yên tĩnh."
+      },
+      {
+        "who": "A",
+        "zh": "那裡有什麼好玩的地方？",
+        "py": "Nàlǐ yǒu shénme hǎowán de dìfang?",
+        "vi": "Ở đó có nơi nào thú vị?"
+      },
+      {
+        "who": "B",
+        "zh": "有一些寺廟和傳統文化景點。",
+        "py": "Yǒu yìxiē sìmiào hé chuántǒng wénhuà jǐngdiǎn.",
+        "vi": "Có một số ngôi chùa và điểm văn hóa truyền thống."
+      }
+    ],
+    "tasks": [
+      "Giới thiệu quê hương trong 8–10 câu.",
+      "So sánh quê hương với một thành phố khác.",
+      "Nói 1–2 phút về nơi mình thích sống.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "城市",
+        "py": "chéngshì",
+        "vi": "thành phố"
+      },
+      {
+        "zh": "漂亮",
+        "py": "piàoliang",
+        "vi": "đẹp"
+      },
+      {
+        "zh": "乾淨",
+        "py": "gānjìng",
+        "vi": "sạch"
+      },
+      {
+        "zh": "熱鬧",
+        "py": "rènào",
+        "vi": "náo nhiệt"
+      },
+      {
+        "zh": "生活",
+        "py": "shēnghuó",
+        "vi": "cuộc sống"
+      },
+      {
+        "zh": "安靜",
+        "py": "ānjìng",
+        "vi": "yên tĩnh"
+      },
+      {
+        "zh": "鄉下",
+        "py": "xiāngxià",
+        "vi": "nông thôn"
+      },
+      {
+        "zh": "空氣",
+        "py": "kōngqì",
+        "vi": "không khí"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      },
+      {
+        "zh": "所以",
+        "py": "suǒyǐ",
+        "vi": "cho nên"
+      },
+      {
+        "zh": "但是",
+        "py": "dànshì",
+        "vi": "nhưng"
+      },
+      {
+        "zh": "已經",
+        "py": "yǐjīng",
+        "vi": "đã"
+      }
+    ],
+    "grammar": {
+      "title": "又……又……",
+      "explain": "又 A 又 B nối hai đặc điểm cùng tồn tại: 又漂亮又乾淨。\n\n【A2 深入補充｜Giải thích mở rộng】\n又……又…… nối hai đặc điểm cùng tồn tại: 這個城市又方便又熱鬧. Hai vế thường có cấu trúc song song; tránh nối hai ý trái ngược không cùng tính chất trong mẫu cơ bản.",
+      "pattern": "又 + tính từ + 又 + tính từ."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "我住的城市又方便又熱鬧，但是市中心的車很多。假日我喜歡去安靜的公園散步。",
+        "py": "Wǒ zhù de chéngshì yòu fāngbiàn yòu rènào, dànshì shì zhōngxīn de chē hěn duō. Jiàrì wǒ xǐhuān qù ānjìng de gōngyuán sànbù.",
+        "vi": "Thành phố tôi sống vừa tiện lợi vừa náo nhiệt, nhưng xe cộ ở trung tâm rất đông. Ngày nghỉ tôi thích đi dạo ở công viên yên tĩnh."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "book": 2,
+    "lesson": 10,
+    "title": "歡迎到我家來包餃子",
+    "topic": "Mời khách, nấu ăn và hướng dẫn quy trình",
+    "goals": [
+      "Mời bạn đến nhà và sắp xếp thời gian.",
+      "Nói về chuẩn bị nguyên liệu và nấu ăn.",
+      "Hướng dẫn các bước theo trình tự."
+    ],
+    "examples": [
+      {
+        "zh": "歡迎到我家來玩！",
+        "py": "Huānyíng dào wǒ jiā lái wán!",
+        "vi": "Hoan nghênh bạn đến nhà chơi!"
+      },
+      {
+        "zh": "星期天你有空嗎？",
+        "py": "Xīngqítiān nǐ yǒu kòng ma?",
+        "vi": "Chủ nhật bạn rảnh không?"
+      },
+      {
+        "zh": "我們一起包餃子吧！",
+        "py": "Wǒmen yìqǐ bāo jiǎozi ba!",
+        "vi": "Chúng ta cùng gói sủi cảo nhé!"
+      },
+      {
+        "zh": "先把菜洗乾淨，再切成小塊。",
+        "py": "Xiān bǎ cài xǐ gānjìng, zài qiē chéng xiǎo kuài.",
+        "vi": "Đầu tiên rửa rau sạch rồi cắt nhỏ."
+      },
+      {
+        "zh": "你可以幫我準備材料嗎？",
+        "py": "Nǐ kěyǐ bāng wǒ zhǔnbèi cáiliào ma?",
+        "vi": "Bạn có thể giúp tôi chuẩn bị nguyên liệu không?"
+      },
+      {
+        "zh": "吃完以後，我們一起洗碗。",
+        "py": "Chī wán yǐhòu, wǒmen yìqǐ xǐ wǎn.",
+        "vi": "Ăn xong chúng ta cùng rửa bát."
+      },
+      {
+        "zh": "我們先準備材料，再一起包餃子。",
+        "py": "Wǒmen xiān zhǔnbèi cáiliào, zài yìqǐ bāo jiǎozi.",
+        "vi": "Chúng ta chuẩn bị nguyên liệu trước, sau đó cùng gói sủi cảo."
+      },
+      {
+        "zh": "餃子煮好了，大家快來吃吧！",
+        "py": "Jiǎozi zhǔ hǎo le, dàjiā kuài lái chī ba!",
+        "vi": "Sủi cảo chín rồi, mọi người mau đến ăn đi!"
+      }
+    ],
+    "paragraph": {
+      "zh": "星期天我想請幾個朋友來家裡吃飯。我們打算一起做越南春捲。先去市場買肉、蔬菜和米紙，再回家準備材料。有人洗菜，有人切菜，我負責準備醬料。大家一起做飯、聊天，應該會很開心。",
+      "py": "Xīngqítiān wǒ xiǎng qǐng jǐ ge péngyǒu lái jiālǐ chīfàn. Wǒmen dǎsuàn yìqǐ zuò Yuènán chūnjuǎn. Xiān qù shìchǎng mǎi ròu, shūcài hé mǐzhǐ, zài huí jiā zhǔnbèi cáiliào. Yǒu rén xǐ cài, yǒu rén qiē cài, wǒ fùzé zhǔnbèi jiàngliào. Dàjiā yìqǐ zuòfàn, liáotiān, yīnggāi huì hěn kāixīn.",
+      "vi": "Chủ nhật tôi muốn mời vài người bạn đến nhà ăn. Chúng tôi định cùng làm gỏi cuốn Việt Nam. Trước tiên đi chợ mua thịt, rau và bánh tráng, sau đó về nhà chuẩn bị. Người rửa rau, người cắt rau, tôi làm nước chấm. Cùng nấu ăn và trò chuyện chắc sẽ rất vui."
+    },
+    "coach": "Hướng dẫn một món ăn bằng các bước: chuẩn bị → rửa/cắt → nấu/làm → hoàn thành → thưởng thức.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "星期天你要不要來我家？",
+        "py": "Xīngqítiān nǐ yào bú yào lái wǒ jiā?",
+        "vi": "Chủ nhật bạn muốn đến nhà tôi không?"
+      },
+      {
+        "who": "B",
+        "zh": "好啊！我們要做什麼？",
+        "py": "Hǎo a! Wǒmen yào zuò shénme?",
+        "vi": "Được! Chúng ta làm gì?"
+      },
+      {
+        "who": "A",
+        "zh": "我們一起包餃子，也可以聊天。",
+        "py": "Wǒmen yìqǐ bāo jiǎozi, yě kěyǐ liáotiān.",
+        "vi": "Chúng ta cùng gói sủi cảo và trò chuyện."
+      },
+      {
+        "who": "B",
+        "zh": "太好了！我可以帶水果過去。",
+        "py": "Tài hǎo le! Wǒ kěyǐ dài shuǐguǒ guòqù.",
+        "vi": "Tuyệt! Tôi có thể mang trái cây qua."
+      }
+    ],
+    "tasks": [
+      "Mời bạn đến nhà và nói rõ thời gian.",
+      "Hướng dẫn làm món ăn bằng 先、再、然後、最後.",
+      "Nói quy trình làm món Việt Nam.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "歡迎",
+        "py": "huānyíng",
+        "vi": "hoan nghênh"
+      },
+      {
+        "zh": "包餃子",
+        "py": "bāo jiǎozi",
+        "vi": "gói sủi cảo"
+      },
+      {
+        "zh": "準備",
+        "py": "zhǔnbèi",
+        "vi": "chuẩn bị"
+      },
+      {
+        "zh": "先",
+        "py": "xiān",
+        "vi": "trước tiên"
+      },
+      {
+        "zh": "然後",
+        "py": "ránhòu",
+        "vi": "sau đó"
+      },
+      {
+        "zh": "餃子",
+        "py": "jiǎozi",
+        "vi": "sủi cảo"
+      },
+      {
+        "zh": "包",
+        "py": "bāo",
+        "vi": "gói"
+      },
+      {
+        "zh": "煮",
+        "py": "zhǔ",
+        "vi": "luộc/nấu"
+      },
+      {
+        "zh": "材料",
+        "py": "cáiliào",
+        "vi": "nguyên liệu"
+      },
+      {
+        "zh": "餡",
+        "py": "xiàn",
+        "vi": "nhân"
+      },
+      {
+        "zh": "客人",
+        "py": "kèrén",
+        "vi": "khách"
+      },
+      {
+        "zh": "洗",
+        "py": "xǐ",
+        "vi": "rửa"
+      },
+      {
+        "zh": "切",
+        "py": "qiē",
+        "vi": "cắt"
+      }
+    ],
+    "grammar": {
+      "title": "先……再……",
+      "explain": "Trình bày trình tự nấu ăn hoặc thao tác: 先準備材料，再包餃子。\n\n【A2 深入補充｜Giải thích mở rộng】\n先……再…… diễn tả trình tự hành động: 先洗菜，再切菜. Nếu có bước tiếp theo có thể thêm 然後. Trật tự thời gian trong câu cần phản ánh đúng thứ tự thực hiện.",
+      "pattern": "先 + hành động，再 + hành động."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "朋友來我家吃飯，我先去市場買材料，再洗菜和切菜。最後大家一起吃飯，聊天很開心。",
+        "py": "Péngyǒu lái wǒ jiā chīfàn, wǒ xiān qù shìchǎng mǎi cáiliào, zài xǐ cài hé qiē cài. Zuìhòu dàjiā yìqǐ chīfàn, liáotiān hěn kāixīn.",
+        "vi": "Bạn đến nhà tôi ăn cơm, tôi đi chợ mua nguyên liệu trước, sau đó rửa và cắt rau. Cuối cùng mọi người cùng ăn uống, trò chuyện rất vui."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "book": 2,
+    "lesson": 11,
+    "title": "台灣好玩的地方真多",
+    "topic": "Du lịch Đài Loan và trải nghiệm",
+    "goals": [
+      "Giới thiệu địa điểm du lịch.",
+      "Nói về nơi từng đến và trải nghiệm.",
+      "Đưa lời khuyên và lên kế hoạch du lịch."
+    ],
+    "examples": [
+      {
+        "zh": "臺灣好玩的地方真多。",
+        "py": "Táiwān hǎowán de dìfang zhēn duō.",
+        "vi": "Đài Loan có thật nhiều nơi thú vị."
+      },
+      {
+        "zh": "我去過日月潭。",
+        "py": "Wǒ qù guo Rìyuètán.",
+        "vi": "Tôi đã từng đến Nhật Nguyệt Đàm."
+      },
+      {
+        "zh": "那裡的風景很漂亮。",
+        "py": "Nàlǐ de fēngjǐng hěn piàoliang.",
+        "vi": "Phong cảnh ở đó rất đẹp."
+      },
+      {
+        "zh": "你有沒有去過臺灣？",
+        "py": "Nǐ yǒu méiyǒu qù guo Táiwān?",
+        "vi": "Bạn từng đến Đài Loan chưa?"
+      },
+      {
+        "zh": "我最想去花蓮看海。",
+        "py": "Wǒ zuì xiǎng qù Huālián kàn hǎi.",
+        "vi": "Tôi muốn đến Hoa Liên ngắm biển nhất."
+      },
+      {
+        "zh": "旅行以前最好先查資料。",
+        "py": "Lǚxíng yǐqián zuì hǎo xiān chá zīliào.",
+        "vi": "Trước khi đi du lịch nên tìm thông tin trước."
+      },
+      {
+        "zh": "如果你來臺灣，我最推薦你去夜市。",
+        "py": "Rúguǒ nǐ lái Táiwān, wǒ zuì tuījiàn nǐ qù yèshì.",
+        "vi": "Nếu bạn đến Đài Loan, tôi đề xuất bạn đi chợ đêm nhất."
+      },
+      {
+        "zh": "這個博物館是很受歡迎的觀光景點。",
+        "py": "Zhège bówùguǎn shì hěn shòu huānyíng de guānguāng jǐngdiǎn.",
+        "vi": "Bảo tàng này là điểm tham quan rất được yêu thích."
+      }
+    ],
+    "paragraph": {
+      "zh": "我很喜歡旅行，因為可以看到不同的風景，也可以認識不同的文化。臺灣有很多好玩的地方，例如臺北、臺南和花蓮。我最想去花蓮看海，也想吃當地的小吃。旅行以前，我會先查交通和住宿，這樣玩起來比較方便。",
+      "py": "Wǒ hěn xǐhuān lǚxíng, yīnwèi kěyǐ kàn dào bùtóng de fēngjǐng, yě kěyǐ rènshi bùtóng de wénhuà. Táiwān yǒu hěn duō hǎowán de dìfang, lìrú Táiběi, Táinán hé Huālián. Wǒ zuì xiǎng qù Huālián kàn hǎi, yě xiǎng chī dāngdì de xiǎochī. Lǚxíng yǐqián, wǒ huì xiān chá jiāotōng hé zhùsù, zhèyàng wán qǐlái bǐjiào fāngbiàn.",
+      "vi": "Tôi thích du lịch vì có thể ngắm cảnh đẹp và tìm hiểu văn hóa khác nhau. Đài Loan có nhiều nơi thú vị như Đài Bắc, Đài Nam và Hoa Liên. Tôi muốn đến Hoa Liên ngắm biển và ăn đồ ăn địa phương. Trước chuyến đi tôi sẽ tìm hiểu giao thông và chỗ ở để thuận tiện hơn."
+    },
+    "coach": "Kể một chuyến đi hoặc nơi muốn đến: lý do, cảnh đẹp, món ăn, hoạt động và cảm nhận.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "你去過臺灣哪些地方？",
+        "py": "Nǐ qù guo Táiwān nǎxiē dìfang?",
+        "vi": "Bạn từng đi những nơi nào ở Đài Loan?"
+      },
+      {
+        "who": "B",
+        "zh": "我去過臺北和臺南。",
+        "py": "Wǒ qù guo Táiběi hé Táinán.",
+        "vi": "Tôi từng đến Đài Bắc và Đài Nam."
+      },
+      {
+        "who": "A",
+        "zh": "你最喜歡哪裡？",
+        "py": "Nǐ zuì xǐhuān nǎlǐ?",
+        "vi": "Bạn thích nơi nào nhất?"
+      },
+      {
+        "who": "B",
+        "zh": "我最喜歡臺南，因為那裡的小吃很多。",
+        "py": "Wǒ zuì xǐhuān Táinán, yīnwèi nàlǐ de xiǎochī hěn duō.",
+        "vi": "Tôi thích Đài Nam nhất vì ở đó có nhiều đồ ăn vặt."
+      }
+    ],
+    "tasks": [
+      "Giới thiệu địa điểm du lịch.",
+      "Kể một trải nghiệm đã từng có.",
+      "Lên lịch trình chuyến đi ba ngày.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "地方",
+        "py": "dìfang",
+        "vi": "địa điểm"
+      },
+      {
+        "zh": "景點",
+        "py": "jǐngdiǎn",
+        "vi": "điểm tham quan"
+      },
+      {
+        "zh": "參觀",
+        "py": "cānguān",
+        "vi": "tham quan"
+      },
+      {
+        "zh": "文化",
+        "py": "wénhuà",
+        "vi": "văn hóa"
+      },
+      {
+        "zh": "值得",
+        "py": "zhídé",
+        "vi": "đáng"
+      },
+      {
+        "zh": "博物館",
+        "py": "bówùguǎn",
+        "vi": "bảo tàng"
+      },
+      {
+        "zh": "夜市",
+        "py": "yèshì",
+        "vi": "chợ đêm"
+      },
+      {
+        "zh": "推薦",
+        "py": "tuījiàn",
+        "vi": "giới thiệu"
+      },
+      {
+        "zh": "車票",
+        "py": "chēpiào",
+        "vi": "vé xe"
+      },
+      {
+        "zh": "護照",
+        "py": "hùzhào",
+        "vi": "hộ chiếu"
+      },
+      {
+        "zh": "拍照",
+        "py": "pāizhào",
+        "vi": "chụp ảnh"
+      },
+      {
+        "zh": "紀念品",
+        "py": "jìniànpǐn",
+        "vi": "quà lưu niệm"
+      }
+    ],
+    "grammar": {
+      "title": "最 + tính từ",
+      "explain": "最 biểu thị mức cao nhất trong nhóm: 這裡是我最喜歡的地方。\n\n【A2 深入補充｜Giải thích mở rộng】\n最 + tính từ tạo so sánh nhất trong một phạm vi: 這是我最喜歡的地方. Có thể thêm 在……裡/當中 để nêu phạm vi. Không cần thêm 比 trong mẫu 最 cơ bản.",
+      "pattern": "最 + tính từ."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "第一次去臺灣旅行時，我最想去夜市和海邊。每天拍照、吃小吃，還買了一些紀念品送給家人。",
+        "py": "Dì yī cì qù Táiwān lǚxíng shí, wǒ zuì xiǎng qù yèshì hé hǎibiān. Měitiān pāizhào, chī xiǎochī, hái mǎi le yìxiē jìniànpǐn sòng gěi jiārén.",
+        "vi": "Lần đầu du lịch Đài Loan, tôi muốn đến chợ đêm và bờ biển nhất. Mỗi ngày chụp ảnh, ăn món vặt và mua vài món quà lưu niệm cho gia đình."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "book": 2,
+    "lesson": 12,
+    "title": "怎麼吃才健康？",
+    "topic": "Ăn uống, sức khỏe và lời khuyên",
+    "goals": [
+      "Nói thói quen ăn uống và sinh hoạt.",
+      "Đưa lời khuyên về dinh dưỡng, vận động và nghỉ ngơi.",
+      "Giải thích nguyên nhân và kết quả."
+    ],
+    "examples": [
+      {
+        "zh": "每天應該吃一些蔬菜和水果。",
+        "py": "Měitiān yīnggāi chī yìxiē shūcài hé shuǐguǒ.",
+        "vi": "Mỗi ngày nên ăn rau và trái cây."
+      },
+      {
+        "zh": "不要吃太多油炸的東西。",
+        "py": "Bú yào chī tài duō yóuzhá de dōngxi.",
+        "vi": "Đừng ăn quá nhiều đồ chiên."
+      },
+      {
+        "zh": "我每天喝很多水。",
+        "py": "Wǒ měitiān hē hěn duō shuǐ.",
+        "vi": "Mỗi ngày tôi uống nhiều nước."
+      },
+      {
+        "zh": "除了吃得健康，也要多運動。",
+        "py": "Chúle chī de jiànkāng, yě yào duō yùndòng.",
+        "vi": "Ngoài ăn lành mạnh, cũng cần vận động."
+      },
+      {
+        "zh": "如果常常熬夜，身體容易累。",
+        "py": "Rúguǒ chángcháng áoyè, shēntǐ róngyì lèi.",
+        "vi": "Nếu thường thức khuya, cơ thể dễ mệt."
+      },
+      {
+        "zh": "健康比什麼都重要。",
+        "py": "Jiànkāng bǐ shénme dōu zhòngyào.",
+        "vi": "Sức khỏe quan trọng hơn mọi thứ."
+      },
+      {
+        "zh": "想要身體健康，應該多吃蔬菜。",
+        "py": "Xiǎng yào shēntǐ jiànkāng, yīnggāi duō chī shūcài.",
+        "vi": "Muốn cơ thể khỏe mạnh thì nên ăn nhiều rau."
+      },
+      {
+        "zh": "不要常常熬夜，也要記得喝水。",
+        "py": "Bú yào chángcháng áoyè, yě yào jìde hē shuǐ.",
+        "vi": "Đừng thường xuyên thức khuya, cũng nhớ uống nước."
+      }
+    ],
+    "paragraph": {
+      "zh": "我以前常常熬夜，也不太注意吃飯的時間。後來我發現這樣很容易累，所以現在我盡量早一點兒睡覺，也會多喝水、多吃蔬菜和水果。除了飲食以外，我也想每天運動。對我來說，健康的生活需要慢慢養成習慣。",
+      "py": "Wǒ yǐqián chángcháng áoyè, yě bú tài zhùyì chīfàn de shíjiān. Hòulái wǒ fāxiàn zhèyàng hěn róngyì lèi, suǒyǐ xiànzài wǒ jǐnliàng zǎo yìdiǎnr shuìjiào, yě huì duō hē shuǐ, duō chī shūcài hé shuǐguǒ. Chúle yǐnshí yǐwài, wǒ yě xiǎng měitiān yùndòng. Duì wǒ lái shuō, jiànkāng de shēnghuó xūyào mànmàn yǎngchéng xíguàn.",
+      "vi": "Trước đây tôi thường thức khuya và không chú ý giờ ăn. Sau đó tôi nhận ra như vậy dễ mệt nên cố gắng ngủ sớm hơn, uống nhiều nước và ăn nhiều rau quả. Ngoài ăn uống, tôi cũng muốn vận động mỗi ngày. Lối sống lành mạnh cần được hình thành dần thành thói quen."
+    },
+    "coach": "Đưa lời khuyên theo cấu trúc: vấn đề → nguyên nhân → việc nên làm → kết quả mong muốn.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "你覺得怎麼吃才健康？",
+        "py": "Nǐ juéde zěnme chī cái jiànkāng?",
+        "vi": "Bạn nghĩ ăn thế nào mới khỏe mạnh?"
+      },
+      {
+        "who": "B",
+        "zh": "要少吃油炸的東西，多吃蔬菜。",
+        "py": "Yào shǎo chī yóuzhá de dōngxi, duō chī shūcài.",
+        "vi": "Nên ăn ít đồ chiên, ăn nhiều rau."
+      },
+      {
+        "who": "A",
+        "zh": "除了飲食，還要注意什麼？",
+        "py": "Chúle yǐnshí, hái yào zhùyì shénme?",
+        "vi": "Ngoài ăn uống còn chú ý gì?"
+      },
+      {
+        "who": "B",
+        "zh": "也要運動，早一點兒睡覺。",
+        "py": "Yě yào yùndòng, zǎo yìdiǎnr shuìjiào.",
+        "vi": "Cũng cần vận động và ngủ sớm."
+      }
+    ],
+    "tasks": [
+      "Nêu ba thói quen tốt và ba thói quen chưa tốt.",
+      "Đưa lời khuyên cho người thường thức khuya.",
+      "Nói một phút về lối sống khỏe mạnh.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "健康",
+        "py": "jiànkāng",
+        "vi": "sức khỏe"
+      },
+      {
+        "zh": "應該",
+        "py": "yīnggāi",
+        "vi": "nên"
+      },
+      {
+        "zh": "少",
+        "py": "shǎo",
+        "vi": "ít"
+      },
+      {
+        "zh": "運動",
+        "py": "yùndòng",
+        "vi": "vận động"
+      },
+      {
+        "zh": "習慣",
+        "py": "xíguàn",
+        "vi": "thói quen"
+      },
+      {
+        "zh": "營養",
+        "py": "yíngyǎng",
+        "vi": "dinh dưỡng"
+      },
+      {
+        "zh": "蔬菜",
+        "py": "shūcài",
+        "vi": "rau"
+      },
+      {
+        "zh": "熬夜",
+        "py": "áoyè",
+        "vi": "thức khuya"
+      },
+      {
+        "zh": "多喝水",
+        "py": "duō hē shuǐ",
+        "vi": "uống nhiều nước"
+      },
+      {
+        "zh": "少吃",
+        "py": "shǎo chī",
+        "vi": "ăn ít"
+      },
+      {
+        "zh": "醫生",
+        "py": "yīshēng",
+        "vi": "bác sĩ"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      }
+    ],
+    "grammar": {
+      "title": "應該 / 不要",
+      "explain": "應該 đưa lời khuyên nên làm; 不要 khuyên không nên làm.\n\n【A2 深入補充｜Giải thích mở rộng】\n應該 biểu thị lời khuyên/điều nên làm; 不要 dùng khuyên hoặc yêu cầu tránh làm. Mẫu: 你應該多喝水；不要太晚睡. Phân biệt 不要 (đừng) với 不用 (không cần).",
+      "pattern": "應該／不要 + động từ."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "醫生說我應該每天運動，也要有規律的生活。不要常常吃太多甜食，還要記得多喝水。",
+        "py": "Yīshēng shuō wǒ yīnggāi měitiān yùndòng, yě yào yǒu guīlǜ de shēnghuó. Bú yào chángcháng chī tài duō tiánshí, hái yào jìde duō hē shuǐ.",
+        "vi": "Bác sĩ nói tôi nên vận động mỗi ngày và có lối sống điều độ. Đừng thường xuyên ăn quá nhiều đồ ngọt, cũng cần nhớ uống nhiều nước."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "book": 2,
+    "lesson": 13,
+    "title": "我的手機掉了",
+    "topic": "Sự cố, mất đồ và kể lại sự việc",
+    "goals": [
+      "Kể sự việc theo trình tự thời gian.",
+      "Nói đồ vật bị mất, rơi hoặc hỏng.",
+      "Mô tả nơi xảy ra và cách xử lý.",
+      "Nhờ người khác hỗ trợ."
+    ],
+    "examples": [
+      {
+        "zh": "我的手機掉了。",
+        "py": "Wǒ de shǒujī diào le.",
+        "vi": "Điện thoại của tôi bị rơi/mất rồi."
+      },
+      {
+        "zh": "我找不到我的錢包。",
+        "py": "Wǒ zhǎo bú dào wǒ de qiánbāo.",
+        "vi": "Tôi không tìm thấy ví."
+      },
+      {
+        "zh": "我可能把手機忘在餐廳了。",
+        "py": "Wǒ kěnéng bǎ shǒujī wàng zài cāntīng le.",
+        "vi": "Có thể tôi để quên điện thoại ở nhà hàng."
+      },
+      {
+        "zh": "你最後一次看到它是什麼時候？",
+        "py": "Nǐ zuìhòu yí cì kàn dào tā shì shénme shíhou?",
+        "vi": "Lần cuối bạn thấy nó là khi nào?"
+      },
+      {
+        "zh": "我回去找了，但是沒有找到。",
+        "py": "Wǒ huíqù zhǎo le, dànshì méiyǒu zhǎodào.",
+        "vi": "Tôi quay lại tìm nhưng không thấy."
+      },
+      {
+        "zh": "幸好最後找到了。",
+        "py": "Xìnghǎo zuìhòu zhǎodào le.",
+        "vi": "May mà cuối cùng tìm thấy."
+      },
+      {
+        "zh": "我的手機剛才掉在公車上了。",
+        "py": "Wǒ de shǒujī gāngcái diào zài gōngchē shàng le.",
+        "vi": "Điện thoại của tôi vừa rơi trên xe buýt."
+      },
+      {
+        "zh": "我找了很久，還是找不到我的鑰匙。",
+        "py": "Wǒ zhǎo le hěn jiǔ, háishi zhǎo bú dào wǒ de yàoshi.",
+        "vi": "Tôi tìm rất lâu mà vẫn không tìm thấy chìa khóa."
+      }
+    ],
+    "paragraph": {
+      "zh": "昨天我去咖啡店看書，離開的時候沒有注意手機放在哪裡。回到家以後，我才發現手機不見了。我先打電話給朋友，再回咖啡店找。店員說有人把手機交給他們，所以最後我找到了手機。這次經驗提醒我，以後離開以前一定要檢查自己的東西。",
+      "py": "Zuótiān wǒ qù kāfēidiàn kàn shū, líkāi de shíhou méiyǒu zhùyì shǒujī fàng zài nǎlǐ. Huí dào jiā yǐhòu, wǒ cái fāxiàn shǒujī bú jiàn le. Wǒ xiān dǎ diànhuà gěi péngyǒu, zài huí kāfēidiàn zhǎo. Diànyuán shuō yǒu rén bǎ shǒujī jiāo gěi tāmen, suǒyǐ zuìhòu wǒ zhǎodào le shǒujī. Zhè cì jīngyàn tíxǐng wǒ, yǐhòu líkāi yǐqián yídìng yào jiǎnchá zìjǐ de dōngxi.",
+      "vi": "Hôm qua tôi đến quán cà phê đọc sách, lúc rời đi không để ý điện thoại ở đâu. Về nhà tôi mới phát hiện bị mất. Tôi gọi cho bạn rồi quay lại quán tìm. Nhân viên nói có người giao điện thoại cho họ nên cuối cùng tôi tìm lại được. Trải nghiệm này nhắc tôi phải kiểm tra đồ trước khi rời đi."
+    },
+    "coach": "Kể sự cố theo bốn bước: trước đó → chuyện xảy ra → xử lý → kết quả/bài học.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "你的手機怎麼了？",
+        "py": "Nǐ de shǒujī zěnme le?",
+        "vi": "Điện thoại bạn bị sao?"
+      },
+      {
+        "who": "B",
+        "zh": "我不小心把手機弄丟了。",
+        "py": "Wǒ bù xiǎoxīn bǎ shǒujī nòng diū le.",
+        "vi": "Tôi vô ý làm mất điện thoại."
+      },
+      {
+        "who": "A",
+        "zh": "你在哪裡不見的？",
+        "py": "Nǐ zài nǎlǐ bú jiàn de?",
+        "vi": "Bạn mất ở đâu?"
+      },
+      {
+        "who": "B",
+        "zh": "我想可能在公車上。我要打電話問問。",
+        "py": "Wǒ xiǎng kěnéng zài gōngchē shàng. Wǒ yào dǎ diànhuà wènwen.",
+        "vi": "Có thể ở trên xe buýt. Tôi sẽ gọi hỏi thử."
+      }
+    ],
+    "tasks": [
+      "Kể một sự cố theo trình tự.",
+      "Dùng 以後、才、馬上、最後.",
+      "Nói cách nhờ người khác giúp đỡ.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "手機",
+        "py": "shǒujī",
+        "vi": "điện thoại"
+      },
+      {
+        "zh": "掉",
+        "py": "diào",
+        "vi": "rơi"
+      },
+      {
+        "zh": "找",
+        "py": "zhǎo",
+        "vi": "tìm"
+      },
+      {
+        "zh": "忘記",
+        "py": "wàngjì",
+        "vi": "quên"
+      },
+      {
+        "zh": "報警",
+        "py": "bàojǐng",
+        "vi": "báo cảnh sát"
+      },
+      {
+        "zh": "遺失",
+        "py": "yíshī",
+        "vi": "thất lạc"
+      },
+      {
+        "zh": "丟失",
+        "py": "diūshī",
+        "vi": "làm mất"
+      },
+      {
+        "zh": "錢包",
+        "py": "qiánbāo",
+        "vi": "ví tiền"
+      },
+      {
+        "zh": "找到",
+        "py": "zhǎodào",
+        "vi": "tìm thấy"
+      },
+      {
+        "zh": "昨天",
+        "py": "zuótiān",
+        "vi": "hôm qua"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      },
+      {
+        "zh": "所以",
+        "py": "suǒyǐ",
+        "vi": "cho nên"
+      }
+    ],
+    "grammar": {
+      "title": "了",
+      "explain": "了 có thể đánh dấu sự việc đã xảy ra hoặc tình huống mới: 我的手機掉了。\n\n【A2 深入補充｜Giải thích mở rộng】\n了 có thể đánh dấu hành động đã hoàn thành sau động từ hoặc sự thay đổi tình huống ở cuối câu. Không phải cứ câu quá khứ là bắt buộc có 了; cần xét ý nghĩa hoàn tất/thay đổi.",
+      "pattern": "Chủ ngữ + động từ + 了."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "昨天我在公車上找不到錢包，裡面有身分證和一些錢。我先問司機，後來也去警察局報案。",
+        "py": "Zuótiān wǒ zài gōngchē shàng zhǎo bú dào qiánbāo, lǐmiàn yǒu shēnfènzhèng hé yìxiē qián. Wǒ xiān wèn sījī, hòulái yě qù jǐngchá jú bào'àn.",
+        "vi": "Hôm qua tôi không tìm thấy ví trên xe buýt, bên trong có chứng minh thư và một ít tiền. Tôi hỏi tài xế trước, sau đó cũng đến đồn cảnh sát trình báo."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "book": 2,
+    "lesson": 14,
+    "title": "我要開始找工作了",
+    "topic": "Tìm việc, năng lực và phỏng vấn",
+    "goals": [
+      "Nói kế hoạch tìm việc và lý do chọn công việc.",
+      "Giới thiệu học vấn, kỹ năng và kinh nghiệm.",
+      "Trả lời câu hỏi phỏng vấn cơ bản."
+    ],
+    "examples": [
+      {
+        "zh": "我快要畢業了，所以要開始找工作。",
+        "py": "Wǒ kuài yào bìyè le, suǒyǐ yào kāishǐ zhǎo gōngzuò.",
+        "vi": "Tôi sắp tốt nghiệp nên bắt đầu tìm việc."
+      },
+      {
+        "zh": "我主修自動化工程。",
+        "py": "Wǒ zhǔxiū zìdònghuà gōngchéng.",
+        "vi": "Tôi học chuyên ngành tự động hóa."
+      },
+      {
+        "zh": "我有工廠工作的經驗。",
+        "py": "Wǒ yǒu gōngchǎng gōngzuò de jīngyàn.",
+        "vi": "Tôi có kinh nghiệm làm việc ở nhà máy."
+      },
+      {
+        "zh": "我會使用PLC和機器人。",
+        "py": "Wǒ huì shǐyòng PLC hé jīqìrén.",
+        "vi": "Tôi biết sử dụng PLC và robot."
+      },
+      {
+        "zh": "我的優點是認真、有耐心。",
+        "py": "Wǒ de yōudiǎn shì rènzhēn, yǒu nàixīn.",
+        "vi": "Ưu điểm của tôi là nghiêm túc và kiên nhẫn."
+      },
+      {
+        "zh": "我希望找到可以學習新技術的工作。",
+        "py": "Wǒ xīwàng zhǎodào kěyǐ xuéxí xīn jìshù de gōngzuò.",
+        "vi": "Tôi hy vọng tìm công việc có thể học kỹ thuật mới."
+      },
+      {
+        "zh": "我開始準備履歷，想找一份工作。",
+        "py": "Wǒ kāishǐ zhǔnbèi lǚlì, xiǎng zhǎo yí fèn gōngzuò.",
+        "vi": "Tôi bắt đầu chuẩn bị CV, muốn tìm một công việc."
+      },
+      {
+        "zh": "下星期我要去一家公司面試。",
+        "py": "Xià xīngqí wǒ yào qù yì jiā gōngsī miànshì.",
+        "vi": "Tuần sau tôi sẽ đến một công ty phỏng vấn."
+      }
+    ],
+    "paragraph": {
+      "zh": "大家好，我叫阮玉海，來自越南北寧。我主修自動化工程，曾經在工廠擔任技術員。我會看電路圖、接控制線，也有PLC和ABB機器人的實際經驗。我做事認真，願意學習新技術。希望有機會加入貴公司，繼續提升自己的專業能力。",
+      "py": "Dàjiā hǎo, wǒ jiào Ruǎn Yù Hǎi, láizì Yuènán Běiníng. Wǒ zhǔxiū zìdònghuà gōngchéng, céngjīng zài gōngchǎng dānrèn jìshùyuán. Wǒ huì kàn diànlùtú, jiē kòngzhìxiàn, yě yǒu PLC hé ABB jīqìrén de shíjì jīngyàn. Wǒ zuòshì rènzhēn, yuànyì xuéxí xīn jìshù. Xīwàng yǒu jīhuì jiārù guì gōngsī, jìxù tíshēng zìjǐ de zhuānyè nénglì.",
+      "vi": "Xin chào, tôi tên Nguyễn Ngọc Hải, đến từ Bắc Ninh. Tôi học tự động hóa, từng làm kỹ thuật viên tại nhà máy. Tôi biết đọc sơ đồ điện, đấu dây điều khiển và có kinh nghiệm thực tế với PLC, robot ABB. Tôi làm việc nghiêm túc và sẵn sàng học kỹ thuật mới. Tôi hy vọng có cơ hội gia nhập công ty và nâng cao năng lực chuyên môn."
+    },
+    "coach": "Trình bày theo thứ tự: tên/quê quán → học vấn → kinh nghiệm → kỹ năng → ưu điểm → mục tiêu.",
+    "dialogue": [
+      {
+        "who": "面試官",
+        "zh": "請你簡單介紹一下自己。",
+        "py": "Qǐng nǐ jiǎndān jièshào yíxià zìjǐ.",
+        "vi": "Hãy giới thiệu ngắn gọn về bản thân."
+      },
+      {
+        "who": "Hải",
+        "zh": "我叫阮玉海，主修自動化工程，有工廠技術員的工作經驗。",
+        "py": "Wǒ jiào Ruǎn Yù Hǎi, zhǔxiū zìdònghuà gōngchéng, yǒu gōngchǎng jìshùyuán de gōngzuò jīngyàn.",
+        "vi": "Tôi tên Nguyễn Ngọc Hải, học tự động hóa và có kinh nghiệm kỹ thuật viên nhà máy."
+      },
+      {
+        "who": "面試官",
+        "zh": "你會使用哪些設備？",
+        "py": "Nǐ huì shǐyòng nǎxiē shèbèi?",
+        "vi": "Bạn biết sử dụng thiết bị nào?"
+      },
+      {
+        "who": "Hải",
+        "zh": "我會使用PLC，也接觸過ABB機器人和電氣控制系統。",
+        "py": "Wǒ huì shǐyòng PLC, yě jiēchù guo ABB jīqìrén hé diànqì kòngzhì xìtǒng.",
+        "vi": "Tôi biết PLC, từng tiếp xúc robot ABB và hệ thống điều khiển điện."
+      }
+    ],
+    "tasks": [
+      "Giới thiệu chuyên ngành, kinh nghiệm và kỹ năng.",
+      "Trả lời 為什麼想應徵這個職位？你的優點是什麼？",
+      "Thực hiện phỏng vấn mô phỏng năm câu.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "找工作",
+        "py": "zhǎo gōngzuò",
+        "vi": "tìm việc"
+      },
+      {
+        "zh": "履歷",
+        "py": "lǚlì",
+        "vi": "CV"
+      },
+      {
+        "zh": "面試",
+        "py": "miànshì",
+        "vi": "phỏng vấn"
+      },
+      {
+        "zh": "能力",
+        "py": "nénglì",
+        "vi": "năng lực"
+      },
+      {
+        "zh": "應徵",
+        "py": "yìngzhēng",
+        "vi": "ứng tuyển"
+      },
+      {
+        "zh": "公司",
+        "py": "gōngsī",
+        "vi": "công ty"
+      },
+      {
+        "zh": "準備",
+        "py": "zhǔnbèi",
+        "vi": "chuẩn bị"
+      },
+      {
+        "zh": "履歷表",
+        "py": "lǚlìbiǎo",
+        "vi": "CV/sơ yếu lý lịch"
+      },
+      {
+        "zh": "自我介紹",
+        "py": "zìwǒ jièshào",
+        "vi": "tự giới thiệu"
+      },
+      {
+        "zh": "錄取",
+        "py": "lùqǔ",
+        "vi": "được tuyển"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      },
+      {
+        "zh": "所以",
+        "py": "suǒyǐ",
+        "vi": "cho nên"
+      }
+    ],
+    "grammar": {
+      "title": "開始 + động từ",
+      "explain": "開始找工作了 diễn tả bắt đầu một giai đoạn mới; 了 nhấn mạnh thay đổi tình trạng.\n\n【A2 深入補充｜Giải thích mở rộng】\n開始 + động từ/cụm động từ chỉ thời điểm bắt đầu hành động: 我下個月開始工作. Có thể dùng 從……開始 nêu mốc. Phân biệt 開始 (bắt đầu) với 已經 (đã).",
+      "pattern": "開始 + động từ + 了."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "面試以前，我先準備履歷表，也練習自我介紹。面試時要說清楚自己的經驗和能力。",
+        "py": "Miànshì yǐqián, wǒ xiān zhǔnbèi lǚlìbiǎo, yě liànxí zìwǒ jièshào. Miànshì shí yào shuō qīngchu zìjǐ de jīngyàn hé nénglì.",
+        "vi": "Trước buổi phỏng vấn, tôi chuẩn bị CV và luyện giới thiệu bản thân. Khi phỏng vấn cần nói rõ kinh nghiệm và năng lực của mình."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "book": 2,
+    "lesson": 15,
+    "title": "過春節",
+    "topic": "Tết Nguyên đán và phong tục",
+    "goals": [
+      "Nói hoạt động trước, trong và sau Tết.",
+      "Giới thiệu phong tục, món ăn và lời chúc.",
+      "Kể Tết năm trước và so sánh văn hóa."
+    ],
+    "examples": [
+      {
+        "zh": "過年的時候，我們全家一起回老家。",
+        "py": "Guònián de shíhou, wǒmen quánjiā yìqǐ huí lǎojiā.",
+        "vi": "Dịp Tết, cả nhà cùng về quê."
+      },
+      {
+        "zh": "除夕晚上，我們一起吃年夜飯。",
+        "py": "Chúxì wǎnshang, wǒmen yìqǐ chī niányèfàn.",
+        "vi": "Tối giao thừa, chúng tôi ăn cơm tất niên."
+      },
+      {
+        "zh": "過年以前，大家會打掃房子。",
+        "py": "Guònián yǐqián, dàjiā huì dǎsǎo fángzi.",
+        "vi": "Trước Tết, mọi người dọn dẹp nhà cửa."
+      },
+      {
+        "zh": "我們會去親戚家拜年。",
+        "py": "Wǒmen huì qù qīnqi jiā bàinián.",
+        "vi": "Chúng tôi đến nhà họ hàng chúc Tết."
+      },
+      {
+        "zh": "祝你新年快樂、身體健康！",
+        "py": "Zhù nǐ xīnnián kuàilè, shēntǐ jiànkāng!",
+        "vi": "Chúc bạn năm mới vui vẻ, sức khỏe dồi dào!"
+      },
+      {
+        "zh": "我們一邊吃飯，一邊聊天。",
+        "py": "Wǒmen yìbiān chīfàn, yìbiān liáotiān.",
+        "vi": "Chúng tôi vừa ăn vừa trò chuyện."
+      },
+      {
+        "zh": "過年的時候，我們全家一起吃年夜飯。",
+        "py": "Guònián de shíhou, wǒmen quánjiā yìqǐ chī niányèfàn.",
+        "vi": "Vào dịp Tết, cả nhà tôi cùng ăn cơm tất niên."
+      },
+      {
+        "zh": "收到紅包時，要記得向長輩說謝謝。",
+        "py": "Shōudào hóngbāo shí, yào jìde xiàng zhǎngbèi shuō xièxie.",
+        "vi": "Khi nhận lì xì, nhớ nói cảm ơn người lớn tuổi."
+      }
+    ],
+    "paragraph": {
+      "zh": "春節是越南很重要的節日。過年以前，我們會打掃房子、買新衣服，也準備很多食物。除夕晚上，全家一起吃年夜飯。新年的時候，我們去親戚家拜年，給長輩祝福。我最喜歡春節，因為可以跟家人團聚，也能休息幾天。",
+      "py": "Chūnjié shì Yuènán hěn zhòngyào de jiérì. Guònián yǐqián, wǒmen huì dǎsǎo fángzi, mǎi xīn yīfu, yě zhǔnbèi hěn duō shíwù. Chúxì wǎnshang, quánjiā yìqǐ chī niányèfàn. Xīnnián de shíhou, wǒmen qù qīnqi jiā bàinián, gěi zhǎngbèi zhùfú. Wǒ zuì xǐhuān Chūnjié, yīnwèi kěyǐ gēn jiārén tuánjù, yě néng xiūxi jǐ tiān.",
+      "vi": "Tết là ngày lễ rất quan trọng ở Việt Nam. Trước Tết, chúng tôi dọn nhà, mua quần áo mới và chuẩn bị thức ăn. Tối giao thừa, cả nhà ăn cơm tất niên. Dịp năm mới, chúng tôi đến nhà họ hàng chúc Tết và gửi lời chúc đến người lớn. Tôi thích Tết vì được đoàn tụ và nghỉ ngơi vài ngày."
+    },
+    "coach": "Kể Tết theo ba giai đoạn: chuẩn bị trước Tết → giao thừa → những ngày đầu năm.",
+    "dialogue": [
+      {
+        "who": "A",
+        "zh": "你們越南人怎麼過春節？",
+        "py": "Nǐmen Yuènán rén zěnme guò Chūnjié?",
+        "vi": "Người Việt Nam đón Tết thế nào?"
+      },
+      {
+        "who": "B",
+        "zh": "我們會回老家，跟家人一起吃年夜飯。",
+        "py": "Wǒmen huì huí lǎojiā, gēn jiārén yìqǐ chī niányèfàn.",
+        "vi": "Chúng tôi về quê và ăn tất niên cùng gia đình."
+      },
+      {
+        "who": "A",
+        "zh": "過年時會做什麼特別的事？",
+        "py": "Guònián shí huì zuò shénme tèbié de shì?",
+        "vi": "Dịp Tết có hoạt động gì đặc biệt?"
+      },
+      {
+        "who": "B",
+        "zh": "我們會拜年、包紅包，也會吃傳統食物。",
+        "py": "Wǒmen huì bàinián, bāo hóngbāo, yě huì chī chuántǒng shíwù.",
+        "vi": "Chúng tôi chúc Tết, lì xì và ăn món truyền thống."
+      }
+    ],
+    "tasks": [
+      "Kể hoạt động trước, trong và sau Tết.",
+      "Giới thiệu ba phong tục Tết Việt Nam.",
+      "So sánh Tết Việt Nam với một ngày lễ khác.",
+      "Tự đặt thêm 3 câu mới bằng từ vựng của bài và đọc thành tiếng, không nhìn pinyin."
+    ],
+    "vocabulary": [
+      {
+        "zh": "春節",
+        "py": "chūnjié",
+        "vi": "Tết Nguyên đán"
+      },
+      {
+        "zh": "過年",
+        "py": "guònián",
+        "vi": "ăn Tết"
+      },
+      {
+        "zh": "紅包",
+        "py": "hóngbāo",
+        "vi": "lì xì"
+      },
+      {
+        "zh": "團圓",
+        "py": "tuányuán",
+        "vi": "đoàn viên"
+      },
+      {
+        "zh": "習俗",
+        "py": "xísú",
+        "vi": "phong tục"
+      },
+      {
+        "zh": "年菜",
+        "py": "niáncài",
+        "vi": "món ăn ngày Tết"
+      },
+      {
+        "zh": "年夜飯",
+        "py": "niányèfàn",
+        "vi": "bữa cơm tất niên"
+      },
+      {
+        "zh": "拜年",
+        "py": "bàinián",
+        "vi": "chúc Tết"
+      },
+      {
+        "zh": "傳統",
+        "py": "chuántǒng",
+        "vi": "truyền thống"
+      },
+      {
+        "zh": "因為",
+        "py": "yīnwèi",
+        "vi": "bởi vì"
+      },
+      {
+        "zh": "所以",
+        "py": "suǒyǐ",
+        "vi": "cho nên"
+      },
+      {
+        "zh": "但是",
+        "py": "dànshì",
+        "vi": "nhưng"
+      }
+    ],
+    "grammar": {
+      "title": "過年時 / 的時候",
+      "explain": "過年時／過年的時候 nêu thời điểm; thường theo sau là hoạt động phong tục.\n\n【A2 深入補充｜Giải thích mở rộng】\n過年時/……的時候 nêu khoảng thời gian xảy ra hành động: 過年時，我們會回家. 的時候 thường theo sau cụm thời gian/hành động: 放假的時候. Có thể đặt cụm thời gian ở đầu câu hoặc trước động từ.",
+      "pattern": "Thời gian + 的時候 + hành động."
+    },
+    "studySteps": [
+      "Đọc mục tiêu để xác định đầu ra của bài.",
+      "Đọc từ và câu mẫu thành tiếng 2–3 lượt; che nghĩa tiếng Việt để tự nhớ.",
+      "Đọc phần ngữ pháp, sau đó tự đặt ít nhất 3 câu mới.",
+      "Đóng vai cả hai người trong hội thoại; chú ý ngữ điệu.",
+      "Đọc đoạn văn: lượt 1 nhìn Pinyin, lượt 2 chỉ nhìn chữ Hán, lượt 3 không nhìn bản dịch.",
+      "Hoàn thành nhiệm vụ nói/viết rồi đánh dấu đã học.",
+      "Ôn lại từ mới bằng cách che pinyin và nghĩa; tự đọc chữ Phồn thể rồi kiểm tra lại."
+    ],
+    "selfCheck": [
+      "Tôi hiểu chủ đề và có thể nói ít nhất 5 câu liên quan.",
+      "Tôi nhớ nghĩa và cách đọc của các từ trọng tâm.",
+      "Tôi tự tạo được câu theo cấu trúc ngữ pháp.",
+      "Tôi có thể đọc hiểu đoạn văn mà không phụ thuộc hoàn toàn vào bản dịch."
+    ],
+    "extendedReadings": [
+      {
+        "zh": "過年時，我們全家會回家團圓。除夕晚上一起吃年夜飯，長輩也會給小朋友紅包。",
+        "py": "Guònián shí, wǒmen quánjiā huì huí jiā tuányuán. Chúxī wǎnshàng yìqǐ chī niányèfàn, zhǎngbèi yě huì gěi xiǎopéngyǒu hóngbāo.",
+        "vi": "Dịp Tết, cả gia đình chúng tôi sẽ về nhà đoàn tụ. Tối giao thừa cùng ăn cơm tất niên, người lớn cũng lì xì cho trẻ nhỏ."
+      }
+    ]
+  }
+]

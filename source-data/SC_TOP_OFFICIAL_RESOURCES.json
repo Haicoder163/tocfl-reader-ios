@@ -1,0 +1,19 @@
+{
+  "publisher": "Steering Committee for the Test Of Proficiency-Huayu (SC-TOP)",
+  "collection": "TOCFL Mock Test Series 5 - Band A - Traditional Chinese / Vietnamese",
+  "retrieved": "2026-12-01",
+  "rights_note": "Links point to SC-TOP-hosted resources. The app does not re-host or modify the official test PDFs or audio. Use according to SC-TOP's published learning-only terms.",
+  "listening": {
+    "pdf": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock5_test_BandA_vie_t.pdf",
+    "online_audio": "https://eapi.sc-top.org.tw/video/NABC.php?lang=AV&lv=A5",
+    "audio_archive": "https://tocfl.edu.tw/tocfl/assets/files/mock/mock5_BandA_mp3_vie.rar",
+    "script": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock5_test_BandA_listen.pdf",
+    "answer_key": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock5_test_BandA_answer.pdf"
+  },
+  "reading": {
+    "pdf": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock5_test_BandA_vie_t.pdf",
+    "answer_key": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock5_test_BandA_answer.pdf"
+  },
+  "catalog": "https://tocfl.edu.tw/tocfl/index.php/teach/test/page/1",
+  "cat_information": "https://tocfl.edu.tw/tocfl/index.php/test/cat/list/1"
+}
