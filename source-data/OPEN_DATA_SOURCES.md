@@ -1,6 +1,14 @@
-# Public data and open-source review — Build 15
+# Public data and open-source review — Build 28
 
 This file records reviewed candidates and their redistribution constraints. It is not a claim that every source has already been imported into the app.
+
+## SC-TOP Band A Vietnamese mock-test PDFs (Build 28)
+
+- Source catalogue and official materials: https://tocfl.edu.tw/tocfl/ (SC-TOP, mock-test resources).
+- Bundled materials: Series 3–5 listening and reading question PDFs, separate answer PDFs, and listening-script PDFs. The files retain their original source filenames and open locally in the app.
+- Series 4 and 5 audio archives and per-track provenance/checksums are documented in `source-data/OPEN_AUDIO_LICENSES.md`.
+- Redistribution authorization was confirmed by the project owner for this project. This is project-specific authorization; these materials are not described as openly licensed.
+- These mock papers are practice resources and are not represented as a complete, calibrated CAT bank or official score predictor.
 
 ## TOCFL and TBCL vocabulary
 

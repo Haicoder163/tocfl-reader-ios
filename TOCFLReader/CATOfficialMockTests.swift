@@ -4,10 +4,27 @@ import AVFoundation
 
 private struct CATMockSet: Identifiable {
     let number: Int
-    var id: Int { number }
-    var title: String { "模擬試題 \(number) · Đề số \(number)" }
-    var folder: String { "Set\(number)" }
+    let officialSeries: Int?
+    var id: String { officialSeries.map { "official-\($0)" } ?? "offline-\(number)" }
+    var title: String {
+        if let officialSeries {
+            return "模擬試題 \(officialSeries) · SC-TOP Band A · Tập \(officialSeries)"
+        }
+        return "模擬試題 \(number) · Đề số \(number)"
+    }
+    var navigationTitle: String {
+        officialSeries.map { "SC-TOP · Tập \($0)" } ?? "Đề số \(number)"
+    }
+    var folder: String { officialSeries.map { "SC-TOP-Series\($0)" } ?? "Set\(number)" }
+    var audioFolder: String {
+        officialSeries == 3 ? "Set3" : folder
+    }
     var audioCount: Int { 56 }
+
+    static var all: [CATMockSet] {
+        (1...3).map { CATMockSet(number: $0, officialSeries: nil) }
+            + (3...5).map { CATMockSet(number: $0, officialSeries: $0) }
+    }
 }
 
 private enum CATMockDocument: String, Identifiable {
@@ -18,6 +35,18 @@ private enum CATMockDocument: String, Identifiable {
     case listeningPaper = "ListeningPaper"
 
     var id: String { rawValue }
+
+    func filename(for set: CATMockSet) -> String {
+        guard let series = set.officialSeries else { return rawValue }
+        switch self {
+        case .listeningQuestions: return "ls_mock\(series)_test_BandA_vie_t"
+        case .readingQuestions: return "rd_mock\(series)_test_BandA_vie_t"
+        case .listeningAnswers: return "ls_mock\(series)_test_BandA_answer"
+        case .readingAnswers: return "rd_mock\(series)_test_BandA_answer"
+        case .listeningPaper: return "ls_mock\(series)_test_BandA_listen"
+        }
+    }
+
     var title: String {
         switch self {
         case .listeningQuestions: return "聽力試題 · Đề nghe"
@@ -32,19 +61,89 @@ private enum CATMockDocument: String, Identifiable {
 private func catMockResourceURL(
     named name: String,
     fileExtension: String,
-    set: CATMockSet
+    folder: String
 ) -> URL? {
-    let subdirectory = "CATResources/\(set.folder)"
+    let subdirectory = "CATResources/\(folder)"
     if let url = Bundle.main.url(forResource: name, withExtension: fileExtension, subdirectory: subdirectory) {
         return url
     }
 
     guard let resourceURL = Bundle.main.resourceURL else { return nil }
-    let fallbackURL = resourceURL
+    var fallbackURL = resourceURL.appendingPathComponent("CATResources", isDirectory: true)
+    for component in folder.split(separator: "/") {
+        fallbackURL.appendPathComponent(String(component), isDirectory: true)
+    }
+    fallbackURL.appendPathComponent("\(name).\(fileExtension)")
+    return FileManager.default.fileExists(atPath: fallbackURL.path) ? fallbackURL : nil
+}
+
+private struct CATMockAudioManifestEntry: Decodable {
+    let file: String
+    let source: String
+}
+
+private func officialAudioTrackOrder(for file: URL) -> (section: Int, item: Int)? {
+    let name = file.deletingPathExtension().lastPathComponent
+    guard let separator = name.firstIndex(of: "-"),
+          let section = Int(name[..<separator]) else {
+        return nil
+    }
+    let itemText = name[name.index(after: separator)...].prefix { $0 >= "0" && $0 <= "9" }
+    guard let item = Int(itemText) else { return nil }
+    return (section, item)
+}
+
+private func catMockAudioURL(set: CATMockSet, track: Int) -> URL? {
+    if let manifestURL = catMockResourceURL(named: "audio_manifest", fileExtension: "json", folder: set.audioFolder),
+       let data = try? Data(contentsOf: manifestURL),
+       let manifest = try? JSONDecoder().decode([CATMockAudioManifestEntry].self, from: data),
+       manifest.indices.contains(track - 1) {
+        let components = manifest[track - 1].file.split(separator: "/")
+        guard !components.isEmpty, !components.contains("..") else { return nil }
+        let filename = String(components[components.count - 1])
+        let fileURL = URL(fileURLWithPath: filename)
+        guard fileURL.pathExtension.lowercased() == "mp3" else { return nil }
+        let folder = ([set.audioFolder] + components.dropLast().map(String.init))
+            .joined(separator: "/")
+        if let url = catMockResourceURL(
+            named: fileURL.deletingPathExtension().lastPathComponent,
+            fileExtension: fileURL.pathExtension,
+            folder: folder
+        ) {
+            return url
+        }
+    }
+
+    guard let series = set.officialSeries, series >= 4,
+          let resourceURL = Bundle.main.resourceURL else { return nil }
+    let audioDirectory = resourceURL
         .appendingPathComponent("CATResources", isDirectory: true)
         .appendingPathComponent(set.folder, isDirectory: true)
-        .appendingPathComponent("\(name).\(fileExtension)")
-    return FileManager.default.fileExists(atPath: fallbackURL.path) ? fallbackURL : nil
+        .appendingPathComponent("mock\(series)_BandA_mp3_vie", isDirectory: true)
+    guard let files = try? FileManager.default.contentsOfDirectory(
+        at: audioDirectory,
+        includingPropertiesForKeys: nil
+    ) else {
+        return nil
+    }
+    let orderedFiles = files.compactMap { file -> (url: URL, order: (section: Int, item: Int))? in
+        guard file.pathExtension.lowercased() == "mp3",
+              let order = officialAudioTrackOrder(for: file) else {
+            return nil
+        }
+        return (url: file, order: order)
+    }
+    guard orderedFiles.count == set.audioCount else {
+        return nil
+    }
+    let sortedFiles = orderedFiles.sorted { left, right in
+        if left.order.section == right.order.section {
+            return left.order.item < right.order.item
+        }
+        return left.order.section < right.order.section
+    }
+    guard sortedFiles.indices.contains(track - 1) else { return nil }
+    return sortedFiles[track - 1].url
 }
 
 struct CATOfficialMockTestsView: View {
@@ -56,10 +155,10 @@ struct CATOfficialMockTestsView: View {
                 VStack(alignment: .leading, spacing: 16) {
                     VStack(alignment: .leading, spacing: 6) {
                         Text("CAT 真題練習").font(.largeTitle.bold())
-                        Text("Ba bộ đề Band A được đóng gói offline: PDF đề thi, đáp án và audio MP3.")
+                        Text("Ba bộ offline hiện có và đề SC-TOP Band A tập 3–5: PDF, đáp án, lời thoại và 56 audio mỗi tập.")
                             .font(.subheadline).foregroundStyle(.secondary)
                     }
-                    ForEach((1...3).map { CATMockSet(number: $0) }) { set in
+                    ForEach(CATMockSet.all) { set in
                         Button { selectedSet = set } label: {
                             HStack(spacing: 14) {
                                 Image(systemName: "doc.text.magnifyingglass")
@@ -105,7 +204,9 @@ private struct CATMockSetDetailView: View {
                 VStack(alignment: .leading, spacing: 18) {
                     VStack(alignment: .leading, spacing: 5) {
                         Text(set.title).font(.title2.bold())
-                        Text("離線真題資料 · Offline exam materials")
+                        Text(set.officialSeries == nil
+                             ? "離線真題資料 · Offline exam materials"
+                             : "SC-TOP Band A · Tài liệu offline chính thức")
                             .font(.caption).foregroundStyle(.secondary)
                     }
                     sectionCard(title: "聽力測驗 · Listening", subtitle: "Mở đề nghe và phát audio gốc theo từng track") {
@@ -147,7 +248,7 @@ private struct CATMockSetDetailView: View {
                 }.padding(16)
             }
             .background(Color(uiColor: .systemGroupedBackground))
-            .navigationTitle("Đề số \(set.number)")
+            .navigationTitle(set.navigationTitle)
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .navigationBarTrailing) { Button("Đóng") { audio.stop(); dismiss() } } }
             .sheet(item: $selectedDocument) { document in
@@ -192,14 +293,14 @@ private struct CATPDFDocumentView: View {
     var body: some View {
         NavigationStack {
             Group {
-                if let url = catMockResourceURL(named: document.rawValue, fileExtension: "pdf", set: set),
+                if let url = catMockResourceURL(named: document.filename(for: set), fileExtension: "pdf", folder: set.folder),
                    let pdf = PDFDocument(url: url) {
                     CATPDFKitView(url: url, document: pdf)
                 } else {
                     VStack(spacing: 10) {
                         Image(systemName: "doc.questionmark").font(.largeTitle)
                         Text("Không mở được PDF").font(.headline)
-                        Text("Tệp \(document.rawValue).pdf của bộ đề \(set.number) bị thiếu hoặc không hợp lệ trong ứng dụng.")
+                        Text("Tệp \(document.filename(for: set)).pdf của bộ đề \(set.number) bị thiếu hoặc không hợp lệ trong ứng dụng.")
                             .font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center)
                     }
                     .padding()
@@ -245,13 +346,12 @@ private final class CATMockAudioPlayer: ObservableObject {
     func load(set: CATMockSet, track: Int, autoplay: Bool = false) {
         currentSet = set.number
         currentTrack = min(56, max(1, track))
-        let filename = String(format: "audio_%03d", currentTrack)
-        guard let url = catMockResourceURL(named: filename, fileExtension: "mp3", set: set) else {
+        guard let url = catMockAudioURL(set: set, track: currentTrack) else {
             player = nil
             isPlaying = false
             duration = 0
             currentTime = 0
-            loadError = "Không tìm thấy \(filename).mp3 trong bộ đề \(set.number)."
+            loadError = "Không tìm thấy audio track \(currentTrack) trong bộ đề \(set.number)."
             return
         }
         let next: AVAudioPlayer

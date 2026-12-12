@@ -5,7 +5,7 @@ import WebKit
 /// Official SC-TOP resources are displayed in-app; the app does not re-host or modify them.
 struct OfficialTOCFLResourcesView: View {
     @Environment(\.dismiss) private var dismiss
-    @State private var selectedResource: ResourceLink?
+    @State private var selectedPresentation: OfficialResourcePresentation?
 
     private let resources: [ResourceGroup] = [
         ResourceGroup(
@@ -78,8 +78,15 @@ struct OfficialTOCFLResourcesView: View {
                     VStack(alignment: .leading, spacing: 7) {
                         Label("Nguồn chính thức SC-TOP", systemImage: "checkmark.seal.fill")
                             .font(.headline).foregroundStyle(.green)
-                        Text("Tài liệu và audio mở ngay trong ứng dụng, lấy trực tiếp từ máy chủ SC-TOP; ứng dụng không lưu trữ hoặc sửa nội dung gốc.")
+                        Text("Đề Band A tập 3–5 đã có sẵn trong mục offline. Các liên kết bên dưới vẫn mở tài liệu trực tiếp từ nguồn SC-TOP.")
                             .font(.footnote).foregroundStyle(.secondary)
+                        Button {
+                            selectedPresentation = .offlineTests
+                        } label: {
+                            Label("Mở bộ đề đã tải sẵn", systemImage: "internaldrive")
+                                .frame(maxWidth: .infinity)
+                        }
+                        .buttonStyle(.borderedProminent)
                     }
                     .padding(.vertical, 4)
                 }
@@ -87,7 +94,7 @@ struct OfficialTOCFLResourcesView: View {
                     Section {
                         ForEach(group.items) { item in
                             Button {
-                                selectedResource = item
+                                selectedPresentation = .resource(item)
                             } label: {
                                 HStack(spacing: 12) {
                                     Image(systemName: item.symbol)
@@ -119,8 +126,13 @@ struct OfficialTOCFLResourcesView: View {
             }
             .navigationTitle("SC-TOP 官方題庫")
             .navigationBarTitleDisplayMode(.inline)
-            .sheet(item: $selectedResource) { resource in
-                OfficialResourceViewer(resource: resource)
+            .sheet(item: $selectedPresentation) { presentation in
+                switch presentation {
+                case .resource(let resource):
+                    OfficialResourceViewer(resource: resource)
+                case .offlineTests:
+                    CATOfficialMockTestsView()
+                }
             }
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {
@@ -144,6 +156,18 @@ private struct ResourceLink: Identifiable {
     let detail: String
     let symbol: String
     let url: String
+}
+
+private enum OfficialResourcePresentation: Identifiable {
+    case resource(ResourceLink)
+    case offlineTests
+
+    var id: String {
+        switch self {
+        case .resource(let resource): return "resource-\(resource.id.uuidString)"
+        case .offlineTests: return "offline-tests"
+        }
+    }
 }
 
 private struct OfficialResourceViewer: View {

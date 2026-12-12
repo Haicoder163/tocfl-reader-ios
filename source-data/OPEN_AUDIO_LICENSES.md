@@ -1,6 +1,16 @@
-# Listening Lab — audio source and license register (Build 16)
+# TOCFL Reader — audio source and license register
 
-Review date: 2026-12-01
+Review date: 2026-12-12
+
+## Bundled official SC-TOP mock-test audio (Build 28)
+
+- Source: SC-TOP official Band A Vietnamese audio archives for Series 4 and 5:
+  - https://tocfl.edu.tw/tocfl/assets/files/mock/mock4_BandA_mp3_vie.rar
+  - https://tocfl.edu.tw/tocfl/assets/files/mock/mock5_BandA_mp3_vie.rar
+- Series 3 audio is not duplicated: its 56 tracks are byte-identical to the audio already bundled in `TOCFLReader/CATResources/Set3`.
+- The Series 4 and 5 MP3 files retain their original filenames and are bundled for offline playback. Build 28's workflow generates a manifest for every track with source URL, series/version, original filename, project-owner redistribution authorization, attribution, and SHA-256 checksum. The workflow verifies each checksum against the bundled file.
+- Redistribution authorization was confirmed by the project owner for this project. This is a project-specific authorization record, not a claim that the material has an open license.
+- The build adds about 200 MB of audio resources. See `source-data/OPEN_DATA_SOURCES.md` for the related PDF materials and the SC-TOP catalog source.
 
 ## Used in the app now
 
@@ -33,7 +43,7 @@ Review date: 2026-12-01
 ## Integration rules
 
 1. No official TOCFL audio or third-party website audio is bundled without explicit redistribution permission.
-2. Every imported audio file must have a manifest entry with source, version, original filename, license, attribution, and checksum.
+2. Every imported audio file must have a manifest entry with source, version, original filename, license/authorization, attribution, and checksum.
 3. Preserve Apache-2.0 license and NOTICE requirements for any THCHS-30 subset.
 4. Separate Taiwan Mandarin and mainland Mandarin content in UI and progress analytics.
 5. Never label generated TTS or community corpus recordings as official TOCFL test audio.

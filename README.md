@@ -1,4 +1,4 @@
-# TOCFL Reader iOS — Build 21
+# TOCFL Reader iOS — Build 28
 
 Ứng dụng đọc và ôn tập tiếng Trung Phồn thể, chạy offline trên iPhone.
 
@@ -250,3 +250,13 @@ The Exam Center now includes an in-app resource hub linking to SC-TOP's official
 The CAT Exam Center now contains **CAT 真題題庫** with three offline Band A mock-test packs. Each pack includes Listening and Reading question PDFs, separate answer PDFs, a Listening script PDF, and 56 MP3 audio tracks. PDF documents open in the app using PDFKit; audio tracks can be selected and played in the built-in player. Answer sheets remain hidden until the learner chooses to reveal them.
 
 The supplied source documents are retained as PDF/audio resources. They are not yet parsed into per-question interactive items, so this release does not claim automatic answer scoring for these three packs. Build number 27; Bundle ID `vn.hai.tocflreader`; iOS 16.0 deployment target.
+
+## Build 28 — Offline SC-TOP mock-test packs
+
+- Bundles SC-TOP Band A Vietnamese Series 3–5 PDFs, including listening and reading papers, answer sheets, and listening scripts. PDFs open inside the app.
+- Bundles 56 original MP3 tracks for Series 4 and 5. Series 3 uses its byte-identical audio already included in offline Set 3.
+- The mock-test screen plays audio in-app and keeps answer PDFs separate until selected. The materials can be opened and played without a network connection.
+- Original SC-TOP PDF and MP3 filenames are preserved. The build workflow generates per-track source, permission, and SHA-256 manifest entries, then verifies the files inside the compiled app before packaging.
+- The additional official resources are approximately 212 MB; the unsigned IPA will be substantially larger.
+- Redistribution permission was confirmed by the project owner. This confirmation is recorded as project authorization, not as an open-source license.
+- Build number: 28. Bundle ID `vn.hai.tocflreader`; minimum iOS: 16.0.

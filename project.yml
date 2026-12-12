@@ -21,10 +21,9 @@ targets:
       - path: TOCFLReader
         excludes:
           - CATResources/**
-
-    resources:
       - path: TOCFLReader/CATResources
         type: folder
+        buildPhase: resources
 
     settings:
       base:
@@ -32,7 +31,7 @@ targets:
         PRODUCT_NAME: TOCFLReader
         INFOPLIST_KEY_CFBundleDisplayName: TOCFL Reader
         INFOPLIST_KEY_CFBundleShortVersionString: "1.0"
-        INFOPLIST_KEY_CFBundleVersion: "27"
+        INFOPLIST_KEY_CFBundleVersion: "28"
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         GENERATE_INFOPLIST_FILE: YES
         SWIFT_EMIT_LOC_STRINGS: YES
