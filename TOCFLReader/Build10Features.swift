@@ -1,31 +1,8 @@
 import SwiftUI
 
-private enum ThemePalette {
-    static func color(_ choice: Int) -> Color {
-        switch choice {
-        case 1: return Color(red: 0.73, green: 0.31, blue: 0.43)
-        case 2: return Color(red: 0.20, green: 0.34, blue: 0.57)
-        case 3: return Color(red: 0.77, green: 0.40, blue: 0.20)
-        default: return Color(red: 0.12, green: 0.42, blue: 0.38)
-        }
-    }
-}
-
 struct StudyBackdrop: View {
     var body: some View {
-        ZStack(alignment: .topTrailing) {
-            Color(uiColor: .systemGroupedBackground)
-            Circle()
-                .fill(Color.accentColor.opacity(0.07))
-                .frame(width: 250, height: 250)
-                .blur(radius: 45)
-                .offset(x: 100, y: -110)
-            Circle()
-                .fill(Color(red: 0.18, green: 0.57, blue: 0.49).opacity(0.045))
-                .frame(width: 210, height: 210)
-                .blur(radius: 40)
-                .offset(x: -150, y: 250)
-        }
+        WarmPaperTheme.canvas
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .ignoresSafeArea()
         .accessibilityHidden(true)
@@ -33,15 +10,25 @@ struct StudyBackdrop: View {
 }
 
 private enum MainTab: Hashable {
-    case home, lessons, review, notebook, tutor, settings
+    case home, lessons, review, notebook
+}
+
+private enum AppSheet: String, Identifiable {
+    case more, textbook, practice, listening, exam, stats, tutor, settings
+    var id: String { rawValue }
+}
+
+private enum MoreAction: Equatable {
+    case bookOne, bookTwo, textbook, practice, listening, exam, notebook, stats, tutor, settings
 }
 
 struct ContentView: View {
     @StateObject private var store = LessonStore()
-    @AppStorage("tocfl.darkMode") private var darkMode = false
     @AppStorage("tocfl.fontScale") private var fontScale = 2
-    @AppStorage("tocfl.themeChoice") private var themeChoice = 0
+    @AppStorage(WarmPaperTheme.selectionKey) private var selectedTheme = WarmPaperPalette.cobalt.rawValue
+    @AppStorage("tocfl.colorTheme.migrated") private var didMigrateTheme = false
     @State private var selection: MainTab = .home
+    @State private var activeSheet: AppSheet?
 
     private var selectedDynamicType: DynamicTypeSize {
         switch fontScale {
@@ -54,40 +41,310 @@ struct ContentView: View {
     }
 
     var body: some View {
-        TabView(selection: $selection) {
+        ZStack {
             HomeDashboardView(
                 store: store,
                 continueLearning: { selection = .lessons },
                 openLessons: { selection = .lessons },
                 openReview: { selection = .review },
-                openNotebook: { selection = .notebook }
+                openNotebook: { selection = .notebook },
+                openListening: { activeSheet = .listening },
+                openCAT: { activeSheet = .exam }
             )
-            .tabItem { Label("Trang chủ", systemImage: "house.fill") }
-            .tag(MainTab.home)
+            .opacity(selection == .home ? 1 : 0)
+            .allowsHitTesting(selection == .home)
+            .accessibilityHidden(selection != .home)
 
             ReaderTabView(store: store)
-                .tabItem { Label("Bài học", systemImage: "book.closed.fill") }
-                .tag(MainTab.lessons)
+                .opacity(selection == .lessons ? 1 : 0)
+                .allowsHitTesting(selection == .lessons)
+                .accessibilityHidden(selection != .lessons)
 
             ReviewHubView(store: store)
-                .tabItem { Label("Ôn tập", systemImage: "brain.head.profile") }
-                .tag(MainTab.review)
+                .opacity(selection == .review ? 1 : 0)
+                .allowsHitTesting(selection == .review)
+                .accessibilityHidden(selection != .review)
 
             NotebookView(store: store)
-                .tabItem { Label("Sổ tay", systemImage: "bookmark.fill") }
-                .tag(MainTab.notebook)
-
-            AITutorView()
-                .tabItem { Label("AI Tutor", systemImage: "sparkles") }
-                .tag(MainTab.tutor)
-
-            StudySettingsView(store: store)
-                .tabItem { Label("Cài đặt", systemImage: "slider.horizontal.3") }
-                .tag(MainTab.settings)
+                .opacity(selection == .notebook ? 1 : 0)
+                .allowsHitTesting(selection == .notebook)
+                .accessibilityHidden(selection != .notebook)
         }
-        .tint(ThemePalette.color(themeChoice))
-        .preferredColorScheme(darkMode ? .dark : .light)
+        .background(WarmPaperTheme.canvas)
+        .safeAreaInset(edge: .bottom, spacing: 0) { bottomNavigation }
+        .tint(WarmPaperPalette(rawValue: selectedTheme)?.accent ?? WarmPaperPalette.cobalt.accent)
+        .preferredColorScheme(.dark)
+        .environment(\.font, WarmPaperTheme.bodyFont(size: 15))
         .environment(\.dynamicTypeSize, selectedDynamicType)
+        .sheet(item: $activeSheet) { sheet in
+            switch sheet {
+            case .more:
+                MoreMenuSheet(open: openMoreAction)
+                    .presentationDetents([.height(620), .large])
+                    .presentationDragIndicator(.visible)
+            case .textbook: TextbookStudyView(store: store)
+            case .practice: PracticeView(store: store)
+            case .listening: ListeningLabView(store: store)
+            case .exam: CATExamCenterView(store: store)
+            case .stats: StudyStatsView(store: store)
+            case .tutor: AITutorView()
+            case .settings: StudySettingsView(store: store)
+            }
+        }
+        .onAppear(perform: migrateThemeSelection)
+    }
+
+    private var bottomNavigation: some View {
+        HStack(spacing: 4) {
+            navigationButton("Trang chủ", icon: "house.fill", tab: .home)
+            navigationButton("Bài học", icon: "books.vertical.fill", tab: .lessons)
+            navigationButton("Ôn tập", icon: "rectangle.stack.fill", tab: .review)
+            navigationButton("Sổ tay", icon: "bookmark.fill", tab: .notebook)
+            Button { activeSheet = .more } label: {
+                navigationLabel("Thêm", icon: "square.grid.2x2.fill", active: activeSheet == .more)
+            }
+            .buttonStyle(.plain)
+        }
+        .padding(.horizontal, 10)
+        .padding(.top, 8)
+        .padding(.bottom, 4)
+        .background {
+            WarmPaperTheme.card
+                .ignoresSafeArea(edges: .bottom)
+                .overlay(alignment: .top) { WarmPaperTheme.border.frame(height: 1) }
+        }
+    }
+
+    private func navigationButton(_ title: String, icon: String, tab: MainTab) -> some View {
+        Button { selection = tab } label: {
+            navigationLabel(title, icon: icon, active: selection == tab)
+        }
+        .buttonStyle(.plain)
+    }
+
+    private func navigationLabel(_ title: String, icon: String, active: Bool) -> some View {
+        VStack(spacing: 4) {
+            Image(systemName: icon).font(.system(size: 19, weight: .semibold))
+            Text(title)
+                .font(.system(size: 10, weight: .semibold))
+                .lineLimit(1)
+                .minimumScaleFactor(0.85)
+        }
+        .foregroundStyle(active ? WarmPaperTheme.accent : WarmPaperTheme.muted)
+        .frame(maxWidth: .infinity, minHeight: 46)
+        .background(active ? WarmPaperTheme.accentSoft : .clear, in: RoundedRectangle(cornerRadius: 14))
+        .contentShape(RoundedRectangle(cornerRadius: 14))
+    }
+
+    private func migrateThemeSelection() {
+        guard !didMigrateTheme else { return }
+        if UserDefaults.standard.object(forKey: WarmPaperTheme.selectionKey) == nil {
+            if let legacyThemeChoice = UserDefaults.standard.object(forKey: "tocfl.themeChoice") as? Int {
+                switch legacyThemeChoice {
+                case 0: selectedTheme = WarmPaperPalette.jade.rawValue
+                case 1, 3: selectedTheme = WarmPaperPalette.vermilion.rawValue
+                case 2: selectedTheme = WarmPaperPalette.cobalt.rawValue
+                default: selectedTheme = WarmPaperPalette.cobalt.rawValue
+                }
+            }
+        }
+        didMigrateTheme = true
+    }
+
+    private func openMoreAction(_ action: MoreAction) {
+        switch action {
+        case .bookOne, .bookTwo:
+            let book = action == .bookOne ? 1 : 2
+            if let lesson = store.lessons.first(where: { $0.book == book }) {
+                store.select(lesson.id)
+            }
+            selection = .lessons
+            activeSheet = nil
+        case .notebook:
+            selection = .notebook
+            activeSheet = nil
+        case .textbook: activeSheet = .textbook
+        case .practice: activeSheet = .practice
+        case .listening: activeSheet = .listening
+        case .exam: activeSheet = .exam
+        case .stats: activeSheet = .stats
+        case .tutor: activeSheet = .tutor
+        case .settings: activeSheet = .settings
+        }
+    }
+}
+
+private struct MoreMenuSheet: View {
+    let open: (MoreAction) -> Void
+    @AppStorage(WarmPaperTheme.selectionKey) private var selectedTheme = WarmPaperPalette.cobalt.rawValue
+
+    private let columns = [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)]
+    private let items: [(String, String, MoreAction)] = [
+        ("Quyển 1", "book.closed.fill", .bookOne),
+        ("Quyển 2", "books.vertical.fill", .bookTwo),
+        ("Học theo bài", "character.book.closed.fill", .textbook),
+        ("Luyện tập", "checkmark.circle.fill", .practice),
+        ("Listening Lab", "headphones", .listening),
+        ("Thi CAT", "list.bullet.clipboard.fill", .exam),
+        ("Sổ tay", "bookmark.fill", .notebook),
+        ("Thống kê", "chart.bar.fill", .stats)
+    ]
+
+    var body: some View {
+        ScrollView(showsIndicators: false) {
+            VStack(alignment: .leading, spacing: 18) {
+                HStack(alignment: .firstTextBaseline) {
+                    Text("Khám phá").font(.title2.bold()).foregroundStyle(WarmPaperTheme.ink)
+                    Spacer()
+                    Text("Công cụ học tập").font(.caption).foregroundStyle(WarmPaperTheme.muted)
+                }
+                LazyVGrid(columns: columns, spacing: 12) {
+                    ForEach(Array(items.enumerated()), id: \.offset) { _, item in
+                        Button { open(item.2) } label: {
+                            HStack(spacing: 11) {
+                                Image(systemName: item.1)
+                                    .font(.system(size: 18, weight: .semibold))
+                                    .foregroundStyle(WarmPaperTheme.accent)
+                                    .frame(width: 38, height: 38)
+                                    .background(WarmPaperTheme.accentSoft, in: RoundedRectangle(cornerRadius: 12))
+                                Text(item.0).font(.subheadline.weight(.semibold)).foregroundStyle(WarmPaperTheme.ink)
+                                Spacer(minLength: 0)
+                            }
+                            .padding(12)
+                            .frame(maxWidth: .infinity, minHeight: 64)
+                            .warmCard(radius: 16)
+                        }
+                        .buttonStyle(.plain)
+                    }
+                }
+                VStack(alignment: .leading, spacing: 9) {
+                    Text("GIAO DIỆN")
+                        .font(.caption2.weight(.bold))
+                        .tracking(1)
+                        .foregroundStyle(WarmPaperTheme.muted)
+                    HStack(spacing: 8) {
+                        ForEach(WarmPaperPalette.allCases) { palette in
+                            Button { selectedTheme = palette.rawValue } label: {
+                                HStack(spacing: 7) {
+                                    Circle().fill(palette.accent).frame(width: 14, height: 14)
+                                    Text(palette.title).font(.caption2.weight(.semibold)).lineLimit(1)
+                                }
+                                .foregroundStyle(selectedTheme == palette.rawValue ? WarmPaperTheme.ink : WarmPaperTheme.muted)
+                                .frame(maxWidth: .infinity, minHeight: 40)
+                                .background(WarmPaperTheme.secondaryCard, in: RoundedRectangle(cornerRadius: 12))
+                                .overlay {
+                                    RoundedRectangle(cornerRadius: 12)
+                                        .stroke(selectedTheme == palette.rawValue ? palette.accent : WarmPaperTheme.border, lineWidth: 1)
+                                }
+                            }
+                            .buttonStyle(.plain)
+                            .accessibilityLabel(selectedTheme == palette.rawValue ? "\(palette.title), đang chọn" : palette.title)
+                        }
+                    }
+                }
+                HStack(spacing: 12) {
+                    footerButton("AI Tutor", icon: "sparkles", action: .tutor)
+                    footerButton("Cài đặt", icon: "slider.horizontal.3", action: .settings)
+                }
+            }
+            .padding(.horizontal, 20)
+            .padding(.top, 24)
+            .padding(.bottom, 20)
+        }
+        .background(WarmPaperTheme.canvas.ignoresSafeArea())
+    }
+
+    private func footerButton(_ title: String, icon: String, action: MoreAction) -> some View {
+        Button { open(action) } label: {
+            Label(title, systemImage: icon)
+                .font(.subheadline.weight(.semibold))
+                .foregroundStyle(WarmPaperTheme.muted)
+                .frame(maxWidth: .infinity, minHeight: 42)
+                .background(WarmPaperTheme.card, in: RoundedRectangle(cornerRadius: 13))
+                .overlay(RoundedRectangle(cornerRadius: 13).stroke(WarmPaperTheme.border, lineWidth: 1))
+        }
+        .buttonStyle(.plain)
+    }
+}
+
+private struct TaiwanNightScene: View {
+    var body: some View {
+        Canvas { context, size in
+            let width = size.width
+            let height = size.height
+            let palette = WarmPaperTheme.palette
+            let stars: [CGPoint] = [
+                CGPoint(x: 0.08, y: 0.16), CGPoint(x: 0.19, y: 0.28),
+                CGPoint(x: 0.34, y: 0.12), CGPoint(x: 0.47, y: 0.23),
+                CGPoint(x: 0.61, y: 0.11), CGPoint(x: 0.84, y: 0.18)
+            ]
+            for point in stars {
+                let rect = CGRect(x: point.x * width, y: point.y * height, width: 2, height: 2)
+                context.fill(Path(ellipseIn: rect), with: .color(.white.opacity(0.7)))
+            }
+
+            let moon = CGRect(x: width * 0.77, y: height * 0.16, width: 25, height: 25)
+            context.fill(Path(ellipseIn: moon.insetBy(dx: -10, dy: -10)), with: .color(.white.opacity(0.12)))
+            context.fill(Path(ellipseIn: moon), with: .color(Color(red: 1, green: 0.91, blue: 0.72)))
+
+            var mountain = Path()
+            mountain.move(to: CGPoint(x: 0, y: height * 0.75))
+            mountain.addCurve(
+                to: CGPoint(x: width, y: height * 0.71),
+                control1: CGPoint(x: width * 0.3, y: height * 0.43),
+                control2: CGPoint(x: width * 0.65, y: height * 0.92)
+            )
+            mountain.addLine(to: CGPoint(x: width, y: height))
+            mountain.addLine(to: CGPoint(x: 0, y: height))
+            mountain.closeSubpath()
+            context.fill(mountain, with: .color(palette.accent.opacity(0.18)))
+
+            var skyline = Path()
+            skyline.addRect(CGRect(x: 0, y: height * 0.86, width: width, height: height * 0.14))
+            context.fill(skyline, with: .color(Color(red: 8.0 / 255, green: 12.0 / 255, blue: 20.0 / 255).opacity(0.8)))
+
+            switch palette {
+            case .cobalt:
+                let center = width * 0.72
+                var spire = Path()
+                spire.move(to: CGPoint(x: center, y: height * 0.25))
+                spire.addLine(to: CGPoint(x: center, y: height * 0.40))
+                context.stroke(spire, with: .color(palette.accent), lineWidth: 1.5)
+                for level in 0..<7 {
+                    let tierWidth = width * (0.12 - CGFloat(level) * 0.007)
+                    let tierHeight = height * 0.04
+                    context.fill(
+                        Path(roundedRect: CGRect(
+                            x: center - tierWidth / 2,
+                            y: height * 0.40 + CGFloat(level) * tierHeight,
+                            width: tierWidth,
+                            height: tierHeight * 0.75
+                        ), cornerRadius: 2),
+                        with: .color(palette.accent.opacity(0.82))
+                    )
+                }
+            case .jade:
+                var roof = Path()
+                roof.move(to: CGPoint(x: width * 0.14, y: height * 0.72))
+                roof.addQuadCurve(to: CGPoint(x: width * 0.48, y: height * 0.72), control: CGPoint(x: width * 0.31, y: height * 0.54))
+                roof.addLine(to: CGPoint(x: width * 0.31, y: height * 0.64))
+                roof.closeSubpath()
+                context.fill(roof, with: .color(palette.accent.opacity(0.86)))
+            case .vermilion:
+                for x in [CGFloat(0.2), 0.43, 0.82] {
+                    let center = width * x
+                    context.fill(
+                        Path(ellipseIn: CGRect(x: center - 7, y: height * 0.48, width: 14, height: 20)),
+                        with: .color(palette.accent.opacity(0.86))
+                    )
+                    var cord = Path()
+                    cord.move(to: CGPoint(x: center, y: height * 0.36))
+                    cord.addLine(to: CGPoint(x: center, y: height * 0.48))
+                    context.stroke(cord, with: .color(palette.accent.opacity(0.86)), lineWidth: 1)
+                }
+            }
+        }
+        .background(LinearGradient(colors: WarmPaperTheme.heroGradient, startPoint: .top, endPoint: .bottom))
     }
 }
 
@@ -97,6 +354,8 @@ struct HomeDashboardView: View {
     let openLessons: () -> Void
     let openReview: () -> Void
     let openNotebook: () -> Void
+    let openListening: () -> Void
+    let openCAT: () -> Void
 
     private var progress: Double {
         Double(store.completed.count) / 30.0
@@ -137,69 +396,46 @@ struct HomeDashboardView: View {
     }
 
     private var welcomeHeader: some View {
-        VStack(alignment: .leading, spacing: 9) {
-            HStack {
-                Label(Date.now.formatted(.dateTime.weekday(.wide).day().month(.wide)), systemImage: "calendar")
-                    .font(.caption.weight(.semibold))
-                    .foregroundStyle(.white.opacity(0.88))
-                Spacer()
-                Text("繁體中文")
-                    .font(.caption2.weight(.bold))
-                    .padding(.horizontal, 10)
-                    .padding(.vertical, 6)
-                    .background(.white.opacity(0.15), in: Capsule())
-            }
-            Text("Hôm nay học một chút nhé!")
-                .font(.system(size: 25, weight: .bold, design: .rounded))
-                .foregroundStyle(.white)
-                .fixedSize(horizontal: false, vertical: true)
-            Text("每一天進步一點點")
-                .font(.system(size: 17, weight: .semibold))
-                .foregroundStyle(.white.opacity(0.95))
-            Text("Mỗi ngày tiến bộ một chút.")
-                .font(.subheadline)
-                .foregroundStyle(.white.opacity(0.82))
-            HStack(spacing: 7) {
-                Image(systemName: "headphones")
-                Text("Nghe")
-                Circle().fill(.white.opacity(0.6)).frame(width: 3, height: 3)
-                Image(systemName: "book.open")
-                Text("Đọc")
-                Circle().fill(.white.opacity(0.6)).frame(width: 3, height: 3)
-                Image(systemName: "brain.head.profile")
-                Text("Ghi nhớ")
-            }
-            .font(.caption.weight(.semibold))
-            .foregroundStyle(.white.opacity(0.9))
-            .padding(.top, 3)
-        }
-        .padding(20)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background {
-            GeometryReader { proxy in
-                ZStack {
-                    LinearGradient(
-                        colors: [Color(red: 0.035, green: 0.20, blue: 0.19), Color(red: 0.10, green: 0.43, blue: 0.38)],
-                        startPoint: .topLeading,
-                        endPoint: .bottomTrailing
-                    )
-                    Image("TaiwanStudyBackgroundRefresh")
-                        .resizable()
-                        .scaledToFill()
-                        .frame(width: proxy.size.width, height: proxy.size.height)
-                        .clipped()
-                        .opacity(0.28)
-                    LinearGradient(
-                        colors: [Color.black.opacity(0.30), Color.black.opacity(0.08)],
-                        startPoint: .leading,
-                        endPoint: .trailing
-                    )
+        ZStack(alignment: .bottomLeading) {
+            TaiwanNightScene()
+            LinearGradient(
+                colors: [.clear, WarmPaperTheme.canvas.opacity(0.18), WarmPaperTheme.canvas.opacity(0.92)],
+                startPoint: .center,
+                endPoint: .bottom
+            )
+            VStack(alignment: .leading, spacing: 7) {
+                HStack {
+                    Label(Date.now.formatted(.dateTime.weekday(.wide).day().month(.wide)), systemImage: "calendar")
+                        .font(.caption.weight(.semibold))
+                        .foregroundStyle(.white.opacity(0.82))
+                    Spacer()
+                    Text("臺灣 · TAIWAN")
+                        .font(.caption2.weight(.bold))
+                        .tracking(0.7)
+                        .foregroundStyle(.white.opacity(0.9))
+                        .padding(.horizontal, 10)
+                        .padding(.vertical, 6)
+                        .background(.white.opacity(0.12), in: Capsule())
                 }
+                Spacer(minLength: 0)
+                Text("Hôm nay học một chút nhé.")
+                    .font(.system(size: 25, weight: .bold, design: .rounded))
+                    .foregroundStyle(.white)
+                    .fixedSize(horizontal: false, vertical: true)
+                Text("每一天進步一點點")
+                    .font(.system(size: 18, weight: .semibold))
+                    .foregroundStyle(.white.opacity(0.94))
+                Text("Mỗi ngày tiến bộ một chút.")
+                    .font(.subheadline)
+                    .foregroundStyle(.white.opacity(0.78))
             }
+            .padding(20)
         }
+        .frame(maxWidth: .infinity)
+        .frame(height: 285)
         .clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous).stroke(.white.opacity(0.12), lineWidth: 1))
-        .shadow(color: Color(red: 0.04, green: 0.25, blue: 0.22).opacity(0.18), radius: 16, y: 8)
+        .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous).stroke(WarmPaperTheme.border, lineWidth: 1))
+        .shadow(color: .black.opacity(0.28), radius: 18, y: 8)
     }
 
     private var continueLearningCard: some View {
@@ -207,37 +443,36 @@ struct HomeDashboardView: View {
             HStack(spacing: 14) {
                 ZStack {
                     RoundedRectangle(cornerRadius: 16, style: .continuous)
-                        .fill(.white.opacity(0.16))
+                        .fill(WarmPaperTheme.accentSoft)
                         .frame(width: 54, height: 54)
                     Image(systemName: "book.pages.fill")
                         .font(.system(size: 25, weight: .semibold))
-                        .foregroundStyle(.white)
+                        .foregroundStyle(WarmPaperTheme.accent)
                 }
                 VStack(alignment: .leading, spacing: 5) {
                     Text("TIẾP TỤC HỌC")
                         .font(.caption2.weight(.bold))
                         .tracking(1.1)
-                        .foregroundStyle(.white.opacity(0.76))
+                        .foregroundStyle(WarmPaperTheme.accent)
                     Text(store.selected?.title ?? "Chọn bài học")
                         .font(.headline.weight(.bold))
-                        .foregroundStyle(.white)
+                        .foregroundStyle(WarmPaperTheme.ink)
                         .multilineTextAlignment(.leading)
                     Text("Quyển \(store.selected?.book ?? 1) · Bài \(store.selected?.lesson ?? 1)")
                         .font(.caption)
-                        .foregroundStyle(.white.opacity(0.82))
+                        .foregroundStyle(WarmPaperTheme.muted)
                 }
                 Spacer(minLength: 4)
                 Image(systemName: "arrow.up.right")
                     .font(.headline.weight(.bold))
-                    .foregroundStyle(.white)
+                    .foregroundStyle(WarmPaperTheme.accent)
                     .padding(10)
-                    .background(.white.opacity(0.14), in: Circle())
+                    .background(WarmPaperTheme.accentSoft, in: Circle())
             }
             .padding(16)
             .background(
-                LinearGradient(colors: [Color(red: 0.10, green: 0.43, blue: 0.38), Color(red: 0.18, green: 0.57, blue: 0.49)], startPoint: .topLeading, endPoint: .bottomTrailing),
-                in: RoundedRectangle(cornerRadius: 22, style: .continuous)
-            )
+            .background(WarmPaperTheme.card, in: RoundedRectangle(cornerRadius: 22, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).stroke(WarmPaperTheme.border, lineWidth: 1))
         }
         .buttonStyle(.plain)
         .accessibilityLabel("Tiếp tục bài học hiện tại")
@@ -247,21 +482,22 @@ struct HomeDashboardView: View {
         VStack(alignment: .leading, spacing: 11) {
             sectionHeading("Truy cập nhanh", subtitle: "Các khu vực học tập")
             LazyVGrid(columns: quickActionColumns, spacing: 10) {
-                quickAction(title: "Bài học", subtitle: "30 bài · 2 quyển", icon: "books.vertical.fill", tint: .teal, action: openLessons)
-                quickAction(title: "Ôn tập", subtitle: "Flashcard & SRS", icon: "brain.head.profile", tint: .indigo, action: openReview)
-                quickAction(title: "Sổ tay", subtitle: "Từ đã lưu", icon: "bookmark.fill", tint: .orange, action: openNotebook)
+                quickAction(title: "Bài học", subtitle: "30 bài · 2 quyển", icon: "books.vertical.fill", action: openLessons)
+                quickAction(title: "Ôn tập", subtitle: "Flashcard & SRS", icon: "rectangle.stack.fill", action: openReview)
+                quickAction(title: "Listening Lab", subtitle: "Luyện nghe mỗi ngày", icon: "headphones", action: openListening)
+                quickAction(title: "Thi CAT", subtitle: "Luyện đề có tính giờ", icon: "list.bullet.clipboard.fill", action: openCAT)
             }
         }
     }
 
-    private func quickAction(title: String, subtitle: String, icon: String, tint: Color, action: @escaping () -> Void) -> some View {
+    private func quickAction(title: String, subtitle: String, icon: String, action: @escaping () -> Void) -> some View {
         Button(action: action) {
             HStack(spacing: 10) {
                 Image(systemName: icon)
                     .font(.system(size: 17, weight: .semibold))
-                    .foregroundStyle(tint)
+                    .foregroundStyle(WarmPaperTheme.accent)
                     .frame(width: 38, height: 38)
-                    .background(tint.opacity(0.12), in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+                    .background(WarmPaperTheme.accentSoft, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
                 VStack(alignment: .leading, spacing: 3) {
                     Text(title).font(.subheadline.weight(.bold)).foregroundStyle(.primary)
                     Text(subtitle).font(.caption2).foregroundStyle(.secondary).lineLimit(1)
@@ -270,8 +506,8 @@ struct HomeDashboardView: View {
             }
             .padding(12)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(Color(uiColor: .secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 17, style: .continuous))
-            .overlay(RoundedRectangle(cornerRadius: 17, style: .continuous).stroke(Color.primary.opacity(0.045), lineWidth: 1))
+            .background(WarmPaperTheme.card, in: RoundedRectangle(cornerRadius: 17, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: 17, style: .continuous).stroke(WarmPaperTheme.border, lineWidth: 1))
         }
         .buttonStyle(.plain)
     }
@@ -329,7 +565,7 @@ struct HomeDashboardView: View {
                     .foregroundStyle(.tint)
             }
             ProgressView(value: min(Double(store.todayActivityCount), Double(max(store.dailyGoal, 1))), total: Double(max(store.dailyGoal, 1)))
-                .tint(.green)
+                .tint(WarmPaperTheme.accent)
             Text("Học đều mỗi ngày: ôn từ, luyện bài tập hoặc hoàn thành bài học.")
                 .font(.caption)
                 .foregroundStyle(.secondary)
@@ -727,31 +963,38 @@ struct ReviewHubView: View {
 
 struct StudySettingsView: View {
     @ObservedObject var store: LessonStore
-    @AppStorage("tocfl.darkMode") private var darkMode = false
     @AppStorage("tocfl.fontScale") private var fontScale = 2
-    @AppStorage("tocfl.themeChoice") private var themeChoice = 0
+    @AppStorage(WarmPaperTheme.selectionKey) private var selectedTheme = WarmPaperPalette.cobalt.rawValue
 
     var body: some View {
         NavigationStack {
             Form {
                 Section("Giao diện") {
-                    Picker("Bảng màu", selection: $themeChoice) {
-                        Text("Ngọc bích").tag(0)
-                        Text("Hoa anh đào").tag(1)
-                        Text("Mực lam").tag(2)
-                        Text("Hoàng hôn").tag(3)
-                    }
-                    .pickerStyle(.menu)
-                    .animation(.spring(response: 0.35, dampingFraction: 0.8), value: themeChoice)
-                    HStack(spacing: 8) {
-                        ForEach(0..<4, id: \.self) { choice in
-                            Capsule().fill(ThemePalette.color(choice)).frame(height: 9)
-                                .overlay(Capsule().stroke(Color.primary.opacity(themeChoice == choice ? 0.35 : 0), lineWidth: 2))
-                                .scaleEffect(themeChoice == choice ? 1.08 : 1.0)
-                                .animation(.spring(response: 0.3, dampingFraction: 0.7), value: themeChoice)
+                    ForEach(WarmPaperPalette.allCases) { palette in
+                        Button {
+                            selectedTheme = palette.rawValue
+                        } label: {
+                            HStack(spacing: 12) {
+                                Circle()
+                                    .fill(palette.accent)
+                                    .frame(width: 30, height: 30)
+                                    .overlay {
+                                        Image(systemName: palette.icon)
+                                            .font(.caption.weight(.semibold))
+                                            .foregroundStyle(palette.accentInk)
+                                    }
+                                VStack(alignment: .leading, spacing: 3) {
+                                    Text(palette.title).font(.subheadline.weight(.semibold))
+                                    Text(palette.subtitle).font(.caption).foregroundStyle(WarmPaperTheme.muted)
+                                }
+                                Spacer()
+                                if selectedTheme == palette.rawValue {
+                                    Image(systemName: "checkmark.circle.fill").foregroundStyle(palette.accent)
+                                }
+                            }
                         }
+                        .buttonStyle(.plain)
                     }
-                    Toggle("Chế độ tối", isOn: $darkMode)
                     VStack(alignment: .leading, spacing: 10) {
                         HStack {
                             Text("Cỡ chữ")
