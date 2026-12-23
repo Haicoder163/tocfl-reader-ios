@@ -43,6 +43,7 @@ targets:
         INFOPLIST_KEY_CFBundleIconName: AppIcon
         CODE_SIGNING_ALLOWED: NO
     info:
+      path: TOCFLReader/Info.plist
       properties:
         UIAppFonts:
           - Fonts/Fraunces.ttf
