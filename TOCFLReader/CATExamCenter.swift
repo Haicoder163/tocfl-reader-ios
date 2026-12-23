@@ -88,7 +88,7 @@ private struct A2TrainingView: View {
                     Text(selectedMode == .exam ? "尚未作答的題目將列為未作答。確定要結束嗎？" : "Câu chưa trả lời sẽ được tính là bỏ qua. Mày có chắc muốn kết thúc?")
                 }
         }
-        .tint(Color(red: 0.12, green: 0.38, blue: 0.34))
+        .tint(WarmPaperTheme.accent)
     }
 
     @ViewBuilder
@@ -785,7 +785,10 @@ struct CATExamCenterView: View {
                         }
                         .foregroundStyle(.white)
                         .padding(18)
-                        .background(Color(red: 0.10, green: 0.31, blue: 0.34), in: RoundedRectangle(cornerRadius: 20))
+                        .background(
+                            LinearGradient(colors: WarmPaperTheme.heroGradient, startPoint: .topLeading, endPoint: .bottomTrailing),
+                            in: RoundedRectangle(cornerRadius: 20)
+                        )
                     }.buttonStyle(.plain)
 
                     Button { showOfficialMockTests = true } label: {

@@ -300,7 +300,7 @@ struct ListeningLabView: View {
                 }
             }
         }
-        .tint(Color(red: 0.12, green: 0.38, blue: 0.34))
+        .tint(WarmPaperTheme.accent)
     }
 
     private var header: some View {
